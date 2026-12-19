@@ -15,7 +15,6 @@ export function h(type, props, ...kids) {
 
 export const NAV_LINKS = [
   ["Field Notes", "/field-notes"],
-  ["Sea Log", "/sea-log"],
   ["Kitchen", "/kitchen/recipes"],
   ["Contact", "/contact"],
 ];
