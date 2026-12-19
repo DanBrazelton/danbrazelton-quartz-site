@@ -3,11 +3,11 @@ title: Recipes
 publish: true
 generated: true
 created: 2026-12-19T17:18:07.000Z
-modified: 2026-12-19T17:18:07.000Z
+modified: 2026-12-19T18:20:43.000Z
 ---
 # Recipes
 
-117 recipes. Drag the servings slider on any recipe to scale it.
+138 recipes. Drag the servings slider on any recipe to scale it.
 
 ## Breakfast
 
@@ -24,11 +24,17 @@ modified: 2026-12-19T17:18:07.000Z
 - [[kitchen/recipes/Sourdough-Cinnamon-Rolls|Sourdough Cinnamon Rolls]]
 - [[kitchen/recipes/Waffle|Waffle]]
 
+## Lunch
+
+- [[kitchen/recipes/BLT-Sandwich|BLT Sandwich]]
+
 ## Dinner
 
 - [[kitchen/recipes/40-Clove-Chicken|40 Clove Chicken]]
+- [[kitchen/recipes/Al-Limone-with-Cream|Al Limone with Cream]]
+- [[kitchen/recipes/Basmati-and-Wild-Rice-with-Chickpeas|Basmati and Wild Rice with Chickpeas]]
+- [[kitchen/recipes/Beef-and-broccoli|Beef and broccoli]]
 - [[kitchen/recipes/Beef-Cheeks|Beef Cheeks]]
-- [[kitchen/recipes/Bibb-Salad|Bibb Salad]]
 - [[kitchen/recipes/Cavetalli-Le-Noci|Cavetalli Le Noci]]
 - [[kitchen/recipes/Chicken-Cardamom|Chicken Cardamom]]
 - [[kitchen/recipes/Chicken-Paprikash|Chicken Paprikash]]
@@ -44,21 +50,28 @@ modified: 2026-12-19T17:18:07.000Z
 - [[kitchen/recipes/Gnocchi|Gnocchi]]
 - [[kitchen/recipes/Greek-Stew|Greek Stew]]
 - [[kitchen/recipes/Hamburger|Hamburger]]
+- [[kitchen/recipes/Indian-Pumpkin-Curry|Indian Pumpkin Curry]]
 - [[kitchen/recipes/Jambalaya|Jambalaya]]
 - [[kitchen/recipes/Jasmine-Rice-Balls-with-Pork-and-Lettuce-Wrap|Jasmine Rice Balls with Pork and Lettuce Wrap]]
 - [[kitchen/recipes/Kawarma|Kawarma]]
 - [[kitchen/recipes/Lamb-Shanks-Braised|Lamb Shanks Braised]]
 - [[kitchen/recipes/Lasagna|Lasagna]]
 - [[kitchen/recipes/Leek-Pasta|Leek Pasta]]
+- [[kitchen/recipes/Makhani|Makhani]]
+- [[kitchen/recipes/Maltagliati|Maltagliati]]
 - [[kitchen/recipes/Meatloaf|Meatloaf]]
+- [[kitchen/recipes/Mexican-Shrimp|Mexican Shrimp]]
 - [[kitchen/recipes/Miso-butter-pasta|Miso butter pasta]]
 - [[kitchen/recipes/Miso-Cod|Miso Cod]]
 - [[kitchen/recipes/Miso-Salmon|Miso Salmon]]
 - [[kitchen/recipes/Muhammara|Muhammara]]
+- [[kitchen/recipes/Musakhan-Make-Ahead|Musakhan Make Ahead]]
 - [[kitchen/recipes/Nam-Khao-Tod|Nam Khao Tod]]
+- [[kitchen/recipes/Nobu-Miso-Black-Cod|Nobu Miso Black Cod]]
 - [[kitchen/recipes/Pan-fry-fish|Pan fry fish]]
 - [[kitchen/recipes/Panang-Curry|Panang Curry]]
 - [[kitchen/recipes/Pasta|Pasta]]
+- [[kitchen/recipes/Pasta-e-Fagioli-with-Maltagliati|Pasta e Fagioli with Maltagliati]]
 - [[kitchen/recipes/Peanut-Soup|Peanut Soup]]
 - [[kitchen/recipes/Pork-Sugo|Pork Sugo]]
 - [[kitchen/recipes/Radicchio-Salad|Radicchio Salad]]
@@ -87,13 +100,21 @@ modified: 2026-12-19T17:18:07.000Z
 
 - [[kitchen/recipes/Asparagus-Fallow|Asparagus Fallow]]
 - [[kitchen/recipes/Broccoli-Rabe-Ottolenghi|Broccoli Rabe Ottolenghi]]
+- [[kitchen/recipes/Corn-and-Black-Bean-Salad|Corn and Black Bean Salad]]
 - [[kitchen/recipes/Improved-Biscuits|Improved Biscuits]]
+- [[kitchen/recipes/Japanese-Steamed-Rice|Japanese Steamed Rice]]
 - [[kitchen/recipes/Lamb-pilaf|Lamb pilaf]]
+- [[kitchen/recipes/Pan-Seared-Brussels-Sprouts|Pan-Seared Brussels Sprouts]]
 - [[kitchen/recipes/PitaActiveYeast|PitaActiveYeast]]
 - [[kitchen/recipes/Pommes-Boulangère|Pommes Boulangère]]
+- [[kitchen/recipes/Rice-Pilaf|Rice Pilaf]]
+- [[kitchen/recipes/Roasted-Brussels-Sprouts|Roasted Brussels Sprouts]]
 - [[kitchen/recipes/Roasted-Cabbage|Roasted Cabbage]]
+- [[kitchen/recipes/Roasted-Carrot-Salad-with-Chamoy|Roasted Carrot Salad with Chamoy]]
+- [[kitchen/recipes/Sauteed-Bok-Choy|Sauteed Bok Choy]]
 - [[kitchen/recipes/Smashed-Potatoes|Smashed Potatoes]]
 - [[kitchen/recipes/Sweet-Potato-with-Tahini-Sauce|Sweet Potato with Tahini Sauce]]
+- [[kitchen/recipes/Tuscan-Panzanella|Tuscan Panzanella]]
 
 ## Bread
 
@@ -154,6 +175,15 @@ modified: 2026-12-19T17:18:07.000Z
 - [[kitchen/recipes/How-to-Make-Black-Limes|How to Make Black Limes]]
 - [[kitchen/recipes/Lemon-Curd|Lemon Curd]]
 - [[kitchen/recipes/Pie-Dough|Pie Dough]]
+
+## Beverage
+
+- [[kitchen/recipes/Cranberry-Five-Spice-Syrup|Cranberry Five Spice Syrup]]
+
+## Condiment
+
+- [[kitchen/recipes/Five-Spice-Blend|Five Spice Blend]]
+- [[kitchen/recipes/Marinara-Sauce|Marinara Sauce]]
 
 ## Other
 

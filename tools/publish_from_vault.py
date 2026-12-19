@@ -7,6 +7,7 @@ The vault is the source. Every .md under the given folder with `publish: true`
 is written to content/, with these changes (the same ones Syncer made):
   - the vault prefix "Websites/danbrazelton/" is stripped from links and embeds
   - frontmatter keys with empty values are dropped
+  - Hawser change markers ([^hw1] and their footnotes) are removed
   - `created` and `modified` are kept from the repo copy; `modified` moves to
     today only when the note's body changed
 Images that a published note embeds are copied beside it. HTML under static/
@@ -68,6 +69,13 @@ def git_date(path):
 def render(src_text, old_text, today, dst=None):
     fm, body = split(src_text.replace("\r\n", "\n"))
     body = PREFIX.sub("", body)
+    # Hawser's change markers are vault bookkeeping, not for readers
+    body = re.sub(r"(?m)^\[\^hw\d+\]:.*\n?", "", body)
+    body = re.sub(r"\[\^hw\d+\]", "", body)
+    body = re.sub(r"(?m)^\*(Created|Changed) through Hawser\b.*\n?", "", body)
+    # a link to a recipe's vault source points at its published page instead
+    body = re.sub(r"\[\[Cooking/Recipes/([^\]|#\\]+)",
+                  lambda m: "[[kitchen/recipes/" + m.group(1).replace(" ", "-"), body)
     fm = drop_empty(fm)
     ofm, obody = split(old_text) if old_text is not None else (None, "")
     created = fm_get(fm, "created") or fm_get(ofm, "created") or fm_get(fm, "date") or fm_get(fm, "created_date") or today
