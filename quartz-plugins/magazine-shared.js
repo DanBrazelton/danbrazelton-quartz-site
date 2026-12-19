@@ -35,9 +35,9 @@ export const COVERS = {
     dek: "Everybody likes cake. Especially marketing. The customer wants cake, but wants to pay for rolls.",
   },
   "field-notes/ive-seen-this-movie": {
-    src: "/static/photos/alaska-barge.jpg",
-    alt: "A container barge under tow past a snow-covered volcano",
-    caption: "Under tow, Alaska, 2008.",
+    src: "/static/photos/film-set-crew.jpg",
+    alt: "A film crew grinning around a 35mm camera on a dark sound stage",
+    caption: "Camera crew on set.",
     dek: "And the AI skeptics are reading from the same script. Typesetting, then film editing, then everything after. Old judgment, new reps. That person wins every time.",
   },
 };
@@ -54,6 +54,7 @@ export const HOME = {
     { src: "/static/photos/alaska-iced-winch.jpg", alt: "The tug's towing winch and bitts sheathed in ice", caption: "The tow winch after a night of spray, 2008." },
     { src: "/static/photos/bitters-bottle.jpg", alt: "A flask of aromatic bitters on a seamless white backdrop", caption: "The Bitter Housewife, aromatic bitters, 2020." },
     { src: "/static/photos/alaska-iced-bridge.jpg", alt: "The tug's wheelhouse buried in rime ice under a blue sky", caption: "Wheelhouse, Mike O'Leary, 2008." },
+    { src: "/static/photos/film-set-dan-camera.jpg", alt: "Dan bent to the eyepiece of a film camera, lining up a shot of an actor stretched out on a couch", caption: "Lining up a shot, on set.", wide: true },
   ],
   fortPoint: {
     title: "Fort Point, April 2, 2005",
