@@ -3,7 +3,7 @@ import { h, slugOf, isStory, coverFor, dekOf, Figure } from "../../../magazine-s
 
 const MagazineHero = ({ fileData }) => {
   const slug = slugOf(fileData);
-  if (!isStory(slug)) return null;
+  if (!isStory(slug) && slug !== "sea-log/index") return null;
   const photo = coverFor(fileData);
   const fm = fileData.frontmatter || {};
   const dek = fm.dek ? String(fm.dek) : "";

@@ -116,9 +116,14 @@ function dateOf(file) {
 }
 
 export function essays(allFiles) {
-  return (allFiles || [])
+  var list = (allFiles || [])
     .filter((f) => isEssay(slugOf(f)) && !(f.frontmatter && (f.frontmatter.draft === true || f.frontmatter.publish === false)))
     .sort((a, b) => dateOf(b) - dateOf(a));
+  // The Sea Log index rides along as an entry, second after the newest essay,
+  // so it leads "In this issue" on the home page without taking the cover story.
+  var log = (allFiles || []).find((f) => slugOf(f) === "sea-log/index" && !(f.frontmatter && f.frontmatter.publish === false));
+  if (log) list.splice(Math.min(1, list.length), 0, log);
+  return list;
 }
 
 export function titleOf(file) {
@@ -126,6 +131,7 @@ export function titleOf(file) {
 }
 
 export function kickerOf(file) {
+  if (slugOf(file) === "sea-log/index") return "Sea Log";
   var tags = (file.frontmatter && file.frontmatter.tags) || [];
   if (!Array.isArray(tags)) tags = [tags];
   var t = tags[0] ? String(tags[0]) : "";
@@ -145,6 +151,8 @@ export function dekOf(file) {
 }
 
 export function formatDate(file) {
+  var fm = (file && file.frontmatter) || {};
+  if (fm.date_label) return String(fm.date_label);
   var t = dateOf(file);
   if (!t) return "";
   return new Date(t).toLocaleDateString("en-US", { month: "long", year: "numeric", timeZone: "UTC" });
