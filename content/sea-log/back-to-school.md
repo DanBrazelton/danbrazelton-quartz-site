@@ -5,6 +5,9 @@ dek: "Fall 2006. Lifeboats, navigation, firefighting. Another week, another cert
 tags:
   - sea log
 created: 2006-09-11
+cover: /static/photos/sea-log/school-lifeboat.jpg
+cover_alt: "Students in orange life jackets rowing a red open lifeboat"
+cover_caption: "Lifeboat class on the water, September 14, 2006."
 ---
 ## Survival Craft (Lifeboatman) (LFBT)
 
@@ -29,8 +32,6 @@ Ok….This class was intense.  I would say this could have easily been a 5 week
 So…. Computer broke again. It's taken me a while to retrieve the last few entries and all the photos of the last couple of months from the carcas of my old machine. I have spent the money from my cargo time on a new macbook. yeah.
 
 I am back on land and back to school. Last week I went to Lifeboat class. Lots of rowing. I gots blisters. At first I was very ambivelent about taking a class to deploy a class of boat that doesn't exit in the tow industry. But the class had some good seamanship points that were subtle and possibly unintended. The working of a gravity davit is fairly useless knowledge as far as I am concerned, but learning a new potentially dangerous operation, then taking each role - including supervisor was a great process to go through.
-
-<figure class="mag-figure sea-fig"><img src="/static/photos/sea-log/school-lifeboat.jpg" alt="Students in orange life jackets rowing a red open lifeboat" loading="lazy" decoding="async"><figcaption>Lifeboat class on the water, September 14, 2006.</figcaption></figure>
 
 ## Advanced Firefighting (AFF)
 

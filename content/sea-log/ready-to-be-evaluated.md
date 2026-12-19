@@ -5,6 +5,9 @@ dek: "Fall 2008. Black Rock, North Carolina, and the Coast Guard licensing wizar
 tags:
   - sea log
 created: 2008-08-21
+cover: /static/photos/sea-log/hero-ready-schooner.jpg
+cover_alt: "A schooner at anchor in fog off a dark forested shore"
+cover_caption: "A schooner in the fog, August 13, 2008."
 ---
 ## Good and Bad
 
@@ -59,8 +62,6 @@ I just got off the phone with my assessor at the Coast Guard in Virginia.  Turn
 ## VOTE!!!
 
 <p class="mag-cap mag-muted sea-date">November 1, 2008</p>
-
-
 
 ## I love my country.
 

@@ -5,6 +5,9 @@ dek: "Spring and summer 2008. The Hawaii run, then Alitak, and the last of the s
 tags:
   - sea log
 created: 2008-04-12
+cover: /static/photos/sea-log/hero-polar-honolulu.jpg
+cover_alt: "A Northland container barge under tow off Honolulu, the city behind"
+cover_caption: "Barge in tow off Honolulu, April 23, 2008."
 ---
 ## Polar King
 

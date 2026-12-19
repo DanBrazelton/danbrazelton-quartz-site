@@ -5,6 +5,9 @@ dek: "Summer 2006 on the Snohomish. Barges, fish, and the Aleutians."
 tags:
   - sea log
 created: 2006-08-06
+cover: /static/photos/sea-log/ci-green-bay.jpg
+cover_alt: "A cargo ship at anchor below steep green Aleutian hills"
+cover_caption: "Green hills and a freighter at anchor, August 17, 2006."
 ---
 ## Cook Inlet
 
@@ -43,8 +46,6 @@ We are back in Dutch Harbor for the second time. Waiting on a load of fish that 
 Alaska is beautiful. It can look sensuous and menacing at the same time. It goes deeper than looks, as the land and ocean provides an abundance of food, oil, timber, and just as easily deals out privation, destruction and hardship.
 
  You may have heard of the car carrier that ran into trouble in the Gulf of Alaska. Well they got it here and are working on salvaging it. The crew was all safe, but we just heard that one of the salvage crew got killed.
-
-<figure class="mag-figure sea-fig"><img src="/static/photos/sea-log/ci-green-bay.jpg" alt="A cargo ship at anchor below steep green Aleutian hills" loading="lazy" decoding="async"><figcaption>Green hills and a freighter at anchor, August 17, 2006.</figcaption></figure>
 
 <figure class="mag-figure sea-fig"><img src="/static/photos/sea-log/ci-sunset.jpg" alt="A red sunset smeared across low clouds over dark water" loading="lazy" decoding="async"><figcaption>Sunset at sea, August 19, 2006.</figcaption></figure>
 

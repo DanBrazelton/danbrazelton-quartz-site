@@ -5,6 +5,9 @@ dek: "madness at sea. i think often of how life on the Phyllis Dunlap is like li
 tags:
   - sea log
 created: 2006-06-01
+cover: /static/photos/sea-log/sea1-oahu-chart.jpg
+cover_alt: "A paper chart of Oahu on the chart table"
+cover_caption: "The chart of Oahu, June 2006."
 ---
 ## Sea Phase 1 (SEA 1)
 
@@ -53,8 +56,6 @@ Finished part one of the History of Greece.
 Landfall. A stunning morning revealing a tropical island. Yes, you can smell the flowers in the moist warming air.
 
 It's been many years since I have been here, and I am excited to get back on land.
-
-<figure class="mag-figure sea-fig"><img src="/static/photos/sea-log/sea1-oahu-chart.jpg" alt="A paper chart of Oahu on the chart table" loading="lazy" decoding="async"><figcaption>The chart of Oahu, June 2006.</figcaption></figure>
 
 <figure class="mag-figure sea-fig"><img src="/static/photos/sea-log/sea1-dividers.jpg" alt="A hand walking dividers across a nautical chart" loading="lazy" decoding="async"><figcaption>Plotting the approach, June 2006.</figcaption></figure>
 

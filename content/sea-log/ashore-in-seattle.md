@@ -5,6 +5,9 @@ dek: "November 2006. Films, Conrad, samosas, and waiting on the phone to ring."
 tags:
   - sea log
 created: 2006-11-16
+cover: /static/photos/sea-log/hero-ashore-market.jpg
+cover_alt: "Bins of tomatoes, garlic and peppers at a market stall"
+cover_caption: "Pike Place Market, November 19, 2006."
 ---
 ## Dive
 

@@ -5,6 +5,9 @@ dek: "Fall 2007. Savoonga, a storm, and 123 days with only a 3 day break."
 tags:
   - sea log
 created: 2007-09-04
+cover: /static/photos/sea-log/sli-ranger-sunset.jpg
+cover_alt: "The Alaska Ranger silhouetted against an orange sunset"
+cover_caption: "The Alaska Ranger at sunset, September 2007."
 ---
 ## Lightering off St. Lawrence Island
 
@@ -39,8 +42,6 @@ Today we are heading to Nome, where we are going to swap our nearly empty barge 
 <figure class="mag-figure sea-fig is-small"><img src="/static/photos/sea-log/sli-bran-and-dan.jpg" alt="Two men in Carhartt jackets and knit caps in Savoonga" loading="lazy" decoding="async"><figcaption>Bran and Dan in Savoonga.</figcaption></figure>
 
 <figure class="mag-figure sea-fig"><img src="/static/photos/sea-log/sli-dry-salmon.jpg" alt="Salmon hung to dry on the wall of a weathered shed" loading="lazy" decoding="async"><figcaption>Drying salmon, Savoonga.</figcaption></figure>
-
-<figure class="mag-figure sea-fig"><img src="/static/photos/sea-log/sli-ranger-sunset.jpg" alt="The Alaska Ranger silhouetted against an orange sunset" loading="lazy" decoding="async"><figcaption>The Ranger at sunset.</figcaption></figure>
 
 ## Waiting out a storm
 

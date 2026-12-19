@@ -5,6 +5,9 @@ dek: "December 2006. A last-minute crew job delivering a Tayana 48 north from Ba
 tags:
   - sea log
 created: 2006-11-28
+cover: /static/photos/sea-log/cabo-dolphins.jpg
+cover_alt: "Dolphins riding the bow wave under the pulpit rail"
+cover_caption: "Dolphins on the bow, December 9, 2006."
 ---
 ## Going to Cabo
 
@@ -86,6 +89,4 @@ Under his staid Icelandic exterior - Arnstein is a pretty goofy guy.
 <figure class="mag-figure sea-fig"><img src="/static/photos/sea-log/cabo-arnstein.jpg" alt="A crewman in a ball cap mid-story in the cockpit" loading="lazy" decoding="async"><figcaption>Cockpit talk on the Baja coast.</figcaption></figure>
 
 <figure class="mag-figure sea-fig"><img src="/static/photos/sea-log/cabo-island.jpg" alt="A volcanic island lit by late sun on a calm sea" loading="lazy" decoding="async"><figcaption>Baja coast, December 8, 2006.</figcaption></figure>
-
-<figure class="mag-figure sea-fig"><img src="/static/photos/sea-log/cabo-dolphins.jpg" alt="Dolphins riding the bow wave under the pulpit rail" loading="lazy" decoding="async"><figcaption>Dolphins on the bow, December 9, 2006.</figcaption></figure>
 

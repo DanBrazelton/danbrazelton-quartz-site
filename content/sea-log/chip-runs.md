@@ -5,6 +5,9 @@ dek: "Winter 2007. Ketchikan, Nanaimo, Grays Harbor. 5000 tons of cargo in my ha
 tags:
   - sea log
 created: 2007-01-02
+cover: /static/photos/sea-log/hero-chip-passage.jpg
+cover_alt: "Snowy mountains over dark forest at dusk in the Inside Passage"
+cover_caption: "Inside Passage, April 4, 2007."
 ---
 ## Outa Here….
 

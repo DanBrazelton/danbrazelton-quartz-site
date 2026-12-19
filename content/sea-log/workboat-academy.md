@@ -5,6 +5,9 @@ dek: "Spring 2006. Basic Safety Training, simulators, and the long road to a lic
 tags:
   - sea log
 created: 2006-05-15
+cover: /static/photos/sea-log/hero-workboat-class.jpg
+cover_alt: "Mariners in work clothes around classroom tables covered in paperwork"
+cover_caption: "In class at Workboat Academy, November 2006."
 ---
 ## Getting ready for school
 

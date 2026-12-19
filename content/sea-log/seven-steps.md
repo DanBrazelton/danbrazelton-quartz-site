@@ -5,8 +5,10 @@ dek: "When I did Basic Safety Training prior to becoming a merchant marine, we w
 tags:
   - sea log
 created: 2011-01-05
+cover: /static/photos/sea-log/hero-seven-lifeboat.jpg
+cover_alt: "A red open lifeboat full of students in life jackets"
+cover_caption: "Lifeboat training, 2006."
 ---
-
 
 When I did Basic Safety Training prior to becoming a merchant marine, we were required to learn the 7 steps to survival. They focus the mind to what to do next during an emergency as it shifts from one crisis to another. I've been contemplating how this relates to running a startup. Here are the steps:
 

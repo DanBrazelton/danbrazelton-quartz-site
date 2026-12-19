@@ -5,6 +5,9 @@ dek: "Summer 2007. Anchorage, Nome, Naknek and the salmon run."
 tags:
   - sea log
 created: 2007-05-24
+cover: /static/photos/sea-log/bb-crane-sunset.jpg
+cover_alt: "A crane silhouetted against a low sun over a barge deck"
+cover_caption: "Midnight sun over the barge, July 3, 2007."
 ---
 ## I am a certified Celestial Navigator…
 
@@ -57,8 +60,6 @@ Just left Nome after a couple of days moving cargo around. We brought up Nome's 
 Speaking of fish, I am still looking at getting a good deal on some fish up here. The stores have pretty poor selections, as most people fish themselves, or know fisherman. Might get something from Dutch. There was a deal for King Crab in Nome for $4.95 a pound, but I couldn't convince the captain that we needed it.
 
 <figure class="mag-figure sea-fig"><img src="/static/photos/sea-log/bb-northland-barge.jpg" alt="Workers in safety vests on a barge stacked with Northland containers" loading="lazy" decoding="async"><figcaption>Working the barge, July 3, 2007.</figcaption></figure>
-
-<figure class="mag-figure sea-fig"><img src="/static/photos/sea-log/bb-crane-sunset.jpg" alt="A crane silhouetted against a low sun over a barge deck" loading="lazy" decoding="async"><figcaption>Midnight sun over the barge.</figcaption></figure>
 
 ## Reporting from Naknek
 

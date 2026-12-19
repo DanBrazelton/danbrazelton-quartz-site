@@ -5,6 +5,9 @@ dek: "Winter 2007 to 2008. A new lens, a painting marathon, ARPA, and Morse code
 tags:
   - sea log
 created: 2007-11-03
+cover: /static/photos/sea-log/hero-shore-gmdss.jpg
+cover_alt: "Two students at a satellite radio console under a SAT-C sign"
+cover_caption: "GMDSS class, January 24, 2008."
 ---
 ## Transformed…
 
