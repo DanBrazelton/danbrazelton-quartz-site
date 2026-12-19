@@ -26,7 +26,11 @@ export async function onRequestPost({ request, env }) {
     return page(400, "That didn't go through", "The form could not be read. Please try again.")
   }
   const field = (k) => String(form.get(k) ?? "").trim()
-  const done = Response.redirect(new URL("/message-received", request.url).toString(), 303)
+  // Built by hand: Response.redirect() has immutable headers, which Pages cannot post-process.
+  const done = new Response(null, {
+    status: 303,
+    headers: { location: new URL("/message-received", request.url).toString() },
+  })
 
   // Hidden field real visitors never fill in. Bots do; drop those quietly.
   if (field("company")) return done
