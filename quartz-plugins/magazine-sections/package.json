@@ -1,0 +1,31 @@
+{
+  "name": "@danbrazelton/magazine-sections",
+  "version": "1.0.0",
+  "description": "Magazine layout for danbrazelton.com",
+  "type": "module",
+  "license": "MIT",
+  "author": "Dan Brazelton",
+  "files": ["dist"],
+  "exports": {
+    ".": { "import": "./dist/index.js" },
+    "./components": { "import": "./dist/components/index.js" },
+    "./package.json": "./package.json"
+  },
+  "main": "./dist/index.js",
+  "sideEffects": false,
+  "peerDependencies": { "preact": "^10.0.0" },
+  "quartz": {
+    "name": "magazine-sections",
+    "displayName": "Magazine sections",
+    "category": "component",
+    "version": "1.0.0",
+    "quartzVersion": ">=5.0.0",
+    "dependencies": [],
+    "defaultOrder": 50,
+    "defaultEnabled": true,
+    "defaultOptions": {},
+    "components": {
+      "MagazineSections": { "displayName": "Magazine sections", "defaultPosition": "beforeBody", "defaultPriority": 1 }
+    }
+  }
+}

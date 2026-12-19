@@ -1,55 +1,348 @@
 @use "./variables.scss" as *;
 
-/* Site hero banner.
-   Full-bleed photographic header on every page. Asset lives in
-   quartz/static (published-site layer); pure CSS, no markup, so it
-   never touches note content or Obsidian's reading view. */
-body::before {
-  content: "";
+/* ==========================================================================
+   danbrazelton.com: magazine theme
+   Serif (Newsreader) for headlines and reading, Inter in small tracked
+   capitals for labels, paper-white ground, one sea-teal accent.
+   Layout pieces come from quartz-plugins/magazine*, which render the
+   masthead, cover story, essay heroes and home sections.
+   ========================================================================== */
+
+:root {
+  --mag-ink: #161513;
+  --mag-body: #2f2c28;
+  --mag-muted: #5f5a52;
+  --mag-paper: #f7f5f0;
+  --mag-paper-2: #ece8df;
+  --mag-accent: #1e4954;
+  --mag-sans: "Inter", ui-sans-serif, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
+  --mag-measure: 680px;
+  --mag-max: 1240px;
+  --mag-gutter: clamp(20px, 4vw, 40px);
+}
+
+body {
+  background: var(--mag-paper);
+  color: var(--mag-body);
+  font-optical-sizing: auto;
+}
+
+/* ---- Frame: one centred column, full-bleed pieces break out of it ---- */
+.page[data-frame="full-width"] {
+  max-width: none !important;
+  padding: 0 !important;
+  margin: 0 !important;
+}
+.page[data-frame="full-width"] > #quartz-body {
   display: block;
-  width: 100%;
-  height: clamp(170px, 28vh, 320px);
-  background-image:
-    linear-gradient(
-      to bottom,
-      rgba(8, 12, 24, 0.22) 0%,
-      rgba(8, 12, 24, 0) 26%,
-      rgba(8, 12, 24, 0) 55%,
-      var(--light) 100%
-    ),
-    url("/static/cold.JPG");
-  background-repeat: no-repeat, no-repeat;
-  background-size: cover, cover;
-  background-position: center 40%, center 40%;
-  margin-bottom: -1px;
+  padding: 0;
+  margin: 0;
+}
+.page[data-frame="full-width"] .center.full-width {
+  max-width: var(--mag-max);
+  margin: 0 auto;
+  padding: 0 var(--mag-gutter);
+  box-sizing: border-box;
+}
+.page[data-frame="full-width"] .center.full-width > hr { display: none; }
+.page-header { margin-top: 0 !important; }
+
+.mag-bleed {
+  width: 100vw;
+  max-width: none !important;
+  position: relative;
+  left: 50%;
+  margin-left: -50vw !important;
+  margin-right: 0 !important;
 }
 
+/* ---- Labels ---- */
+.mag-cap,
+.content-meta,
+.mag-figure figcaption.cap {
+  font-family: var(--mag-sans);
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+.mag-accent { color: var(--mag-accent); }
+.mag-muted { color: var(--mag-muted); font-weight: 500; }
+
+/* ---- Masthead ---- */
+.mag-masthead { padding-top: 26px; }
+.mag-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px 24px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid var(--mag-ink);
+}
+.mag-tagline { color: var(--mag-muted); margin: 0; }
+.mag-wordmark-sm {
+  font-family: var(--headerFont);
+  font-size: 1.75rem;
+  color: var(--mag-ink) !important;
+  text-decoration: none;
+  font-weight: 400;
+}
+.mag-nav ul { list-style: none; display: flex; flex-wrap: wrap; gap: 6px 28px; margin: 0; padding: 0; }
+.mag-nav li { margin: 0; }
+.mag-nav a {
+  font-family: var(--mag-sans);
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--mag-accent) !important;
+  text-decoration: none;
+  padding: 6px 0;
+}
+.mag-nav a:hover { color: var(--mag-ink) !important; }
+.mag-wordmark {
+  margin: 24px 0 30px;
+  text-align: center;
+  font-family: var(--headerFont);
+  font-weight: 400;
+  font-size: clamp(3.4rem, 9vw, 8.25rem);
+  line-height: 0.95;
+  letter-spacing: -0.02em;
+  color: var(--mag-ink) !important;
+}
+
+/* ---- Home cover story ---- */
+.mag-cover {
+  height: min(78vh, 780px);
+  min-height: 460px;
+  overflow: hidden;
+  background: #0f2a31;
+  margin-bottom: 0;
+}
+.mag-cover-img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; margin: 0 !important; max-width: none !important; border-radius: 0 !important; }
+.mag-cover-shade {
+  position: absolute; inset: auto 0 0 0; height: 75%;
+  background: linear-gradient(to top, rgba(10, 18, 22, 0.88) 0%, rgba(10, 18, 22, 0.5) 55%, rgba(10, 18, 22, 0) 100%);
+}
+.mag-cover-text {
+  position: absolute; left: 0; right: 0; bottom: clamp(28px, 6vh, 56px);
+  max-width: var(--mag-max); margin: 0 auto; padding: 0 var(--mag-gutter); box-sizing: border-box;
+}
+.mag-cover-text, .mag-cover-text p, .mag-cover-text a { color: #f7f5f0 !important; }
+.mag-cover-text .mag-cap { margin: 0 0 14px; }
+.mag-cover-title { margin: 0; max-width: 860px; font-size: clamp(2.5rem, 6vw, 5.25rem); line-height: 1; font-weight: 400; letter-spacing: -0.015em; }
+.mag-cover-title a { text-decoration: none; }
+.mag-cover-dek { margin: 18px 0 0; max-width: 640px; font-size: clamp(1.1rem, 1.8vw, 1.375rem); line-height: 1.4; font-style: italic; }
+.mag-cover-link { display: inline-block; margin-top: 22px; border-bottom: 1px solid #f7f5f0; padding-bottom: 4px; text-decoration: none; }
+
+/* ---- Article headers (essays, recipes, other pages) ---- */
+.mag-kicker { text-align: center; color: var(--mag-accent); margin: 64px 0 18px; }
+h1.article-title {
+  font-family: var(--headerFont);
+  font-weight: 400;
+  color: var(--mag-ink);
+  font-size: clamp(2.6rem, 6.5vw, 5.75rem);
+  line-height: 1;
+  letter-spacing: -0.02em;
+  text-align: center;
+  max-width: 920px;
+  margin: 56px auto 0;
+}
+.mag-kicker + h1.article-title { margin-top: 0; }
+p.content-meta {
+  text-align: center;
+  color: var(--mag-muted);
+  margin: 24px 0 0;
+  font-weight: 500;
+}
+p.content-meta > * { color: var(--mag-muted); }
+.mag-dek { text-align: center; max-width: 640px; margin: 22px auto 0; font-size: 1.5rem; line-height: 1.4; font-style: italic; color: var(--mag-muted); }
+.mag-hero-wrap { margin-top: 44px; }
+.mag-hero img { width: 100%; height: min(78vh, 760px); object-fit: cover; display: block; margin: 0 !important; border-radius: 0 !important; max-width: none !important; }
+.mag-hero figcaption { max-width: var(--mag-max); margin: 10px auto 0; padding: 0 var(--mag-gutter); box-sizing: border-box; }
+
+/* Body H1 repeats the title: hide it */
+article > .markdown-rendered > h1:first-child { display: none; }
+/* Note properties table: not part of the magazine page */
+.note-properties, .properties-view, details.properties { display: none !important; }
+
+/* ---- Reading column ---- */
+.center.full-width > article {
+  max-width: var(--mag-measure);
+  margin: 64px auto 0;
+  font-size: 1.3rem;
+  line-height: 1.65;
+  color: var(--mag-body);
+}
+article p, article li { color: var(--mag-body); }
+article h2, article h3 { font-weight: 500; color: var(--mag-ink); letter-spacing: -0.01em; }
+article h2 { font-size: 2rem; margin-top: 2.2em; }
+article h3 { font-size: 1.5rem; }
+article a.internal, article a.external { color: var(--mag-accent); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; background: none; }
+article img { border-radius: 0; margin: 2rem 0; }
+article blockquote {
+  margin: 3rem 0;
+  padding: 1.6rem 0;
+  border: 0;
+  border-top: 1px solid var(--mag-ink);
+  border-bottom: 1px solid var(--mag-ink);
+  font-size: 1.7rem;
+  line-height: 1.3;
+  font-style: italic;
+  text-align: center;
+}
+body[data-slug^="kitchen/"] article blockquote { font-size: 1.25rem; line-height: 1.45; margin: 2rem 0; }
+article blockquote p { color: var(--mag-ink); }
+article hr { border: 0; border-top: 1px solid var(--mag-gray, #cfc9bc); margin: 3rem auto; width: 120px; }
+a[role="anchor"] { display: none; }
+
+/* Drop cap on essays */
+body[data-slug^="field-notes/"]:not([data-slug="field-notes/index"]) article > .markdown-rendered > p:first-of-type::first-letter {
+  float: left;
+  font-size: 5.6rem;
+  line-height: 0.82;
+  padding: 0.45rem 0.6rem 0 0;
+  color: var(--mag-accent);
+  font-family: var(--headerFont);
+}
+body[data-slug^="field-notes/"] article > .markdown-rendered > p:first-of-type + p { clear: left; }
+
+/* ---- Figures ---- */
+.mag-figure { margin: 0; }
+.mag-figure img { width: 100%; display: block; margin: 0 !important; border-radius: 0 !important; }
+.mag-figure figcaption {
+  margin-top: 10px;
+  font-size: 0.95rem;
+  font-style: italic;
+  color: var(--mag-muted);
+}
+
+/* ---- Home ---- */
+body[data-slug="index"] h1.article-title,
+body[data-slug="index"] p.content-meta { display: none; }
+
+/* The home note becomes a dark "About" spread with the tug portrait */
+body[data-slug="index"] .center.full-width > article {
+  max-width: none;
+  width: 100vw;
+  position: relative;
+  left: 50%;
+  margin: 0 0 0 -50vw;
+  background: var(--mag-ink);
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+}
+body[data-slug="index"] .center.full-width > article::before {
+  content: "Aboard the tug Mike O'Leary, Alaska, 2008";
+  display: flex;
+  align-items: flex-end;
+  padding: 0 24px 20px;
+  box-sizing: border-box;
+  font-family: var(--headerFont);
+  font-style: italic;
+  font-size: 0.95rem;
+  color: #f7f5f0;
+  background:
+    linear-gradient(to top, rgba(10, 18, 22, 0.7), rgba(10, 18, 22, 0) 22%),
+    url("/static/photos/alaska-tug-portrait.jpg") center 30% / cover no-repeat;
+  min-height: 620px;
+}
+body[data-slug="index"] article > .markdown-rendered {
+  padding: clamp(48px, 7vw, 96px) clamp(24px, 5vw, 72px);
+  max-width: 640px;
+  font-size: 1.15rem;
+}
+body[data-slug="index"] article .markdown-rendered,
+body[data-slug="index"] article .markdown-rendered p,
+body[data-slug="index"] article .markdown-rendered h2 { color: #e6e1d7; }
+body[data-slug="index"] article .markdown-rendered > p:first-of-type { font-size: 1.6rem; line-height: 1.3; color: #f7f5f0; }
+body[data-slug="index"] article .markdown-rendered h2 {
+  font-family: var(--mag-sans); font-size: 0.75rem; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase;
+  color: #b9c9cc; margin: 2.4rem 0 0.6rem;
+}
+body[data-slug="index"] article .markdown-rendered a { color: #b9d6dc !important; }
+body[data-slug="index"] article .markdown-rendered hr { border-top-color: #4a4640; margin: 2.4rem 0; }
+body[data-slug="index"] article .markdown-rendered > p:last-child { font-style: italic; font-size: 1.4rem; color: #f7f5f0; }
+
+.mag-section-head {
+  display: flex; justify-content: space-between; align-items: baseline; gap: 12px;
+  border-top: 1px solid var(--mag-ink); padding-top: 14px; margin-bottom: 36px;
+}
+.mag-section-head h2 { margin: 0; color: var(--mag-ink); }
+.mag-section-head a { color: var(--mag-accent); text-decoration: none; }
+.mag-issue, .mag-archive { padding: 88px 0 0; }
+.mag-issue-grid, .mag-notes-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 56px 48px;
+}
+.mag-card .mag-card-img { display: block; overflow: hidden; }
+.mag-card img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; display: block; margin: 0 !important; border-radius: 0 !important; transition: transform 0.6s ease; }
+.mag-card:hover img { transform: scale(1.02); }
+.mag-card .mag-cap { margin: 20px 0 8px; }
+.mag-card h3 { margin: 0; font-size: 2rem; line-height: 1.08; font-weight: 400; }
+.mag-card h3 a { color: var(--mag-ink) !important; text-decoration: none; background: none; }
+.mag-card h3 a:hover { color: var(--mag-accent) !important; }
+.mag-card-dek { margin: 12px 0 0; font-size: 1.15rem; line-height: 1.5; color: var(--mag-body); }
+.mag-card .mag-muted { margin-top: 14px; }
+.mag-pull {
+  margin: 72px auto 0; max-width: 860px; text-align: center;
+  font-size: clamp(1.6rem, 3vw, 2.3rem); line-height: 1.25; font-style: italic; color: var(--mag-ink);
+  border: 0; padding: 0;
+}
+.mag-archive-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 32px 24px; }
+.mag-archive-grid .is-wide { grid-column: 1 / -1; }
+.mag-archive-grid .is-wide img { aspect-ratio: 21 / 9; object-fit: cover; }
+.mag-archive-grid .mag-figure:not(.is-wide) img { aspect-ratio: 4 / 5; object-fit: cover; }
+.mag-archive-set { margin-top: 64px; }
+.mag-archive-set-head { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; border-top: 1px solid var(--lightgray); padding-top: 14px; margin-bottom: 24px; }
+.mag-archive-set-head h3 { margin: 0; font-size: 1.5rem; font-weight: 400; font-style: italic; color: var(--mag-ink); }
+.mag-archive-set-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
+.mag-archive-set-grid img { aspect-ratio: 3 / 2; object-fit: cover; }
+.mag-kitchen { background: var(--mag-paper-2); margin-top: 96px; padding: 88px 0; }
+.mag-wrap { max-width: var(--mag-max); margin-left: auto; margin-right: auto; box-sizing: border-box; }
+.mag-kitchen .mag-wrap { padding: 0 var(--mag-gutter); }
+.mag-kitchen-lede { margin: 0 0 32px; max-width: 760px; font-size: clamp(1.4rem, 2.4vw, 1.75rem); line-height: 1.35; color: var(--mag-ink); }
+.mag-button { display: inline-block; color: var(--mag-paper) !important; background: var(--mag-ink); padding: 14px 22px; text-decoration: none; }
+.mag-button:hover { background: var(--mag-accent); }
+
+/* ---- Field Notes index: the grid replaces the hand-made list ---- */
+body[data-slug="field-notes/index"] .center.full-width > article,
+body[data-slug="field-notes/index"] .center.full-width > .popover-hint,
+body[data-slug="field-notes/index"] .page-listing { display: none; }
+body[data-slug="field-notes/index"] p.content-meta { display: none; }
+.mag-notes { padding: 64px 0 0; }
+.mag-notes-grid .is-lead { grid-column: 1 / -1; }
+.mag-notes-grid .is-lead img { aspect-ratio: 21 / 9; }
+.mag-notes-grid .is-lead h3 { font-size: clamp(2.2rem, 4vw, 3.2rem); }
+
+/* ---- Recipes ---- */
+body[data-slug^="kitchen/"] .center.full-width > article { max-width: 760px; font-size: 1.15rem; }
+
+/* ---- Footer ---- */
+.page > #quartz-body footer {
+  max-width: var(--mag-max);
+  margin: 96px auto 0;
+  padding: 40px var(--mag-gutter) 56px;
+  border-top: 1px solid var(--mag-ink);
+  text-align: center;
+  opacity: 1;
+}
+.page > #quartz-body footer p { font-family: var(--mag-sans); font-size: 0.75rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--mag-muted); }
+.page > #quartz-body footer ul { justify-content: center; }
+.page > #quartz-body footer a { font-family: var(--mag-sans); font-size: 0.75rem; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; color: var(--mag-accent); }
+
+/* ---- Small screens ---- */
 @media (max-width: 800px) {
-  body::before {
-    height: clamp(140px, 24vh, 240px);
-    background-position: center 42%, center 42%;
-  }
-}
-
-/* --- Wider main content column ---
-   The default theme caps the page at 1500px and fixes both side panels at
-   320px, leaving the center text narrow. Let the page use most of the screen
-   and trim the side panels so the body gets the bulk of the width.
-   To go wider/narrower, lower/raise the two px values below. */
-body .page {
-  max-width: min(1700px, 97vw);
-}
-
-/* Desktop (>= 1200px): left panel | content | right panel */
-@media all and (min-width: 1200px) {
-  body .page > #quartz-body {
-    grid-template-columns: 200px minmax(0, 1fr) 240px;
-  }
-}
-
-/* Tablet (800–1200px): left panel | content (right panel flows below) */
-@media all and (min-width: 800px) and (max-width: 1200px) {
-  body .page > #quartz-body {
-    grid-template-columns: 200px minmax(0, 1fr);
-  }
+  .mag-issue-grid, .mag-notes-grid { grid-template-columns: minmax(0, 1fr); gap: 44px; }
+  .mag-archive-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px 14px; }
+  .mag-archive-set-grid { grid-template-columns: 1fr; gap: 20px; }
+  .mag-archive-set-head { flex-direction: column; gap: 4px; }
+  body[data-slug="index"] .center.full-width > article { grid-template-columns: minmax(0, 1fr); }
+  body[data-slug="index"] .center.full-width > article::before { min-height: 460px; }
+  .center.full-width > article { font-size: 1.15rem; margin-top: 40px; }
+  .mag-tagline { display: none; }
+  .mag-bar { justify-content: center; }
+  .mag-kicker { margin-top: 40px; }
 }
