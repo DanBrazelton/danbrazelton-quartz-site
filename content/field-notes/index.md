@@ -9,6 +9,9 @@ modified: 2026-10-04T18:14:34.846Z
 
 ## Latest
 
+**[Coated in Ice →](/field-notes/coated-in-ice)**
+March 2008. Seattle to Dutch Harbor and back on the Mike O'Leary, a barge on the wire and ice on everything.
+
 **[Channel Fever →](/field-notes/channel-fever)**
 April 2008, the last week of the trip home from Dutch Harbor.
 
