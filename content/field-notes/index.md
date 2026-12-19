@@ -9,6 +9,9 @@ modified: 2026-10-04T18:14:34.846Z
 
 ## Latest
 
+**[Bread Is a Cycle →](/field-notes/bread-is-a-cycle)**
+Bread seems more complex than it is, because it does not have a beginning, middle, and end.
+
 **[Diet and Exercise… →](/field-notes/diet-and-exercise)**
 Everybody likes cake. Especially marketing. The customer wants cake, but wants to pay for rolls.
 
