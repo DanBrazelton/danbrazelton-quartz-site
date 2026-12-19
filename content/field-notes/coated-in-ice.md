@@ -10,9 +10,7 @@ cover_caption: "Aboard the Mike O'Leary, March 19, 2008."
 created: 2026-12-19
 ---
 
-<div class="mag-cap" style="border:1px dashed currentColor;padding:10px 14px;margin-bottom:24px">DRAFT, not published. Dashed-underlined text is Claude's, not from Dan's writing. Quotes are from the 2008 Sea Log as written. Captions give the date in each photo's file.</div>
-
-<span style="text-decoration:underline dashed;text-underline-offset:4px">In March 2008 I crewed on the tug Mike O'Leary, towing a Northland container barge from Seattle to Dutch Harbor and back. I had my Nikon along. The frames I'm in, I shot on the self-timer. The rest are the boat, the crew, and the ice.</span>
+In March 2008 I crewed on the tug Mike O'Leary, towing a Northland container barge from Seattle to Dutch Harbor and back. I had my Nikon along. The frames I'm in, I shot on the self-timer. The rest are the boat, the crew, and the ice.
 
 <p class="mag-cap mag-muted sea-date">From the log, March 6, 2008</p>
 
