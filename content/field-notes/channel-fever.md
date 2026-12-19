@@ -10,8 +10,6 @@ cover_caption: Inside Passage, April 3, 2008.
 created: 2026-12-19
 ---
 
-<p style="background:#fff3bf;padding:0.6em 0.9em;font-size:0.9em"><strong>Draft.</strong> Highlighted lines are Claude's wording, not from Dan's posts. Everything else restates the posts below. The highlights and this box come off before publishing.</p>
-
 In April 2008 the Mike O'Leary was coming south through the Inside Passage with a barge, two weeks after we'd spent six hours with sledges and a fire axe knocking ice off her. The Gulf was behind us. Flat water, 10 knots, Seattle on the 8th.
 
 The AB woke me up yelling GOOD MORNING DAN over and over and slapping me on the back. That's when I contemplated homicide. Two days later his bags were packed at 0400. The refer tech had been aboard only ten days and said he had it bad. I'd been aboard since March 6. I was ready to get off this boat.
@@ -24,7 +22,7 @@ We were holding back for slack water at Seymour Narrows, with the current runnin
 
 On the 9th a cook quit, and they wanted me back on the same boat on the 11th instead of the 18th. I needed the sea time.
 
-<mark>The posts from that week are below, as I wrote them.</mark>
+The posts from that week are below, as I wrote them.
 
 ## From the log, April 2008
 
