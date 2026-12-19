@@ -10,17 +10,17 @@ tags:
 
 # It's Just One More Flavor
 
-Every CPG company thinks this - let's grow sales with more skus...
+Every CPG company thinks this - let's grow sales with more SKUs...
 
 And it sounds so reasonable. One recipe. One new label. Another size? How hard could it be?
 
-So I wind up being the wet blanket and try to explain how complex that 1 extra variant or flavor is going to be.
+So I wind up being the wet blanket and try to explain how complex that one extra variant or flavor is going to be.
 
-I have frequently had this conversation regarding the complexity of adding variants or new lines to a companies portfolio. The issue most people don't get is that one new flavor is a half dozen to even dozens of new items to manage. And that complexity expands logarithmically not linearly.
+I have frequently had this conversation regarding the complexity of adding variants or new lines to a company's portfolio. The issue most people don't get is that one new flavor is a half dozen to even dozens of new items to manage. And that complexity multiplies. It doesn't add.
 
 I had an idea of charting it out, then that expanded into an interactive tool to look at the impact of adding or reducing complexity.
 
-It could be used as a business model tool, but frankly that is more work than I'm willing to do, but if there is interest I'll open source it people can run with it as they like.
+It could be a business modeling tool, but frankly that is more work than I'm willing to do. If there's interest I'll open source it and people can run with it.
 
 ![[field-notes/complexity-start.png]]
 
@@ -46,4 +46,4 @@ None of this is an argument against new products. New products are the business.
 
 It's an argument for knowing what you ordered. One new flavor isn't just one thing. It's also the eighteen things behind it, the processes to manage them, the inventory counts, the mental load, and the physical storage.
 
-**[Open the model →](https://danbrazelton-quartz-site.pages.dev/static/product-complexity-model.html)** · **[How to read it →](https://danbrazelton-quartz-site.pages.dev/static/complexity-model-guide.html)**
+**[Open the model →](https://danbrazelton.com/static/product-complexity-model.html)** · **[How to read it →](https://danbrazelton.com/static/complexity-model-guide.html)**

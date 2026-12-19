@@ -6,7 +6,7 @@ generated: true
 
 # Recipes
 
-126 recipes. Drag the servings slider on any recipe to scale it.
+115 recipes. Drag the servings slider on any recipe to scale it.
 
 ## Breakfast
 
@@ -29,7 +29,6 @@ generated: true
 - [[kitchen/recipes/Beef-Cheeks|Beef Cheeks]]
 - [[kitchen/recipes/Bibb-Salad|Bibb Salad]]
 - [[kitchen/recipes/Cavetalli-Le-Noci|Cavetalli Le Noci]]
-- [[kitchen/recipes/Char-Siu-Rough|Char Siu Rough]]
 - [[kitchen/recipes/Chicken-Cardamom|Chicken Cardamom]]
 - [[kitchen/recipes/Chicken-Paprikash|Chicken Paprikash]]
 - [[kitchen/recipes/Chicken-Tenders|Chicken Tenders]]
@@ -73,7 +72,6 @@ generated: true
 
 - [[kitchen/recipes/Char-Siu-Pork|Char Siu Pork]]
 - [[kitchen/recipes/Cumin-and-Cinnamon-Crusted-Duck-Breast|Cumin and Cinnamon Crusted Duck Breast]]
-- [[kitchen/recipes/Falafel-BU|Falafel BU]]
 - [[kitchen/recipes/Tamale-King|Tamale King]]
 
 ## Appetizer
@@ -87,7 +85,6 @@ generated: true
 
 - [[kitchen/recipes/Asparagus-Fallow|Asparagus Fallow]]
 - [[kitchen/recipes/Broccoli-Rabe-Ottolenghi|Broccoli Rabe Ottolenghi]]
-- [[kitchen/recipes/foocooklang|foocooklang]]
 - [[kitchen/recipes/Improved-Biscuits|Improved Biscuits]]
 - [[kitchen/recipes/Lamb-pilaf|Lamb pilaf]]
 - [[kitchen/recipes/Pita|Pita]]
@@ -102,7 +99,6 @@ generated: true
 - [[kitchen/recipes/Frybread|Frybread]]
 - [[kitchen/recipes/Naan|Naan]]
 - [[kitchen/recipes/Pain-de-Mie|Pain de Mie]]
-- [[kitchen/recipes/PitaBU|PitaBU]]
 - [[kitchen/recipes/Pizza|Pizza]]
 
 ## Dessert
@@ -133,7 +129,6 @@ generated: true
 
 ## Spice Blend
 
-- [[kitchen/recipes/Brazelton-Cajun-Spice-old|Brazelton Cajun Spice old]]
 - [[kitchen/recipes/Cajun-blend|Cajun blend]]
 - [[kitchen/recipes/Garam-Masala|Garam Masala]]
 - [[kitchen/recipes/Zataar|Zataar]]
@@ -159,18 +154,12 @@ generated: true
 
 ## Dining Out
 
-- [[kitchen/recipes/Event-Eat-Out|Event Eat Out]]
 
 ## Other
 
-- [[kitchen/recipes/Bean-Consumption|Bean Consumption]]
 - [[kitchen/recipes/Biscuits-Improved|Biscuits Improved]]
 - [[kitchen/recipes/Biscuits-Soda-and-Baking-Soda|Biscuits Soda and Baking Soda]]
 - [[kitchen/recipes/Broccoli-Steamed|Broccoli Steamed]]
-- [[kitchen/recipes/Cooklang|Cooklang]]
-- [[kitchen/recipes/Flour-Consumption|Flour Consumption]]
-- [[kitchen/recipes/foo|foo]]
-- [[kitchen/recipes/Menu|Menu]]
 - [[kitchen/recipes/Oils|Oils]]
 - [[kitchen/recipes/Orzo-with-rabe-tomatoes-and-feta|Orzo with rabe tomatoes and feta]]
 - [[kitchen/recipes/Pork-Chop-Sous-Vide|Pork Chop Sous Vide]]
