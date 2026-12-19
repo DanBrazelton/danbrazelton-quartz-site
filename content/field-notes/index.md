@@ -9,6 +9,12 @@ modified: 2026-10-04T18:14:34.846Z
 
 ## Latest
 
+**[Coffee as Fashion →](/field-notes/coffee-as-fashion)**
+Ralph Lauren doesn't sell fabric; he sells the concept of quality.
+
+**[The Second Wave's Final Crest →](/field-notes/the-second-waves-final-crest)**
+Peet's spent decades fighting the Hills Bros. industrial model, only to eventually succumb to it.
+
 **[Bread Is a Cycle →](/field-notes/bread-is-a-cycle)**
 Bread seems more complex than it is, because it does not have a beginning, middle, and end.
 
