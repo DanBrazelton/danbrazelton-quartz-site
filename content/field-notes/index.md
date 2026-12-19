@@ -9,6 +9,9 @@ modified: 2026-10-04T18:14:34.846Z
 
 ## Latest
 
+**[To Be Evaluated →](/field-notes/to-be-evaluated)**
+Fall 2008, waiting on the Coast Guard to change one word on my license application.
+
 **[Coffee as Fashion →](/field-notes/coffee-as-fashion)**
 Ralph Lauren doesn't sell fabric; he sells the concept of quality.
 
