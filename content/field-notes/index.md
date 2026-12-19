@@ -9,6 +9,9 @@ modified: 2026-10-04T18:14:34.846Z
 
 ## Latest
 
+**[Channel Fever →](/field-notes/channel-fever)**
+April 2008, the last week of the trip home from Dutch Harbor.
+
 **[To Be Evaluated →](/field-notes/to-be-evaluated)**
 Fall 2008, waiting on the Coast Guard to change one word on my license application.
 
