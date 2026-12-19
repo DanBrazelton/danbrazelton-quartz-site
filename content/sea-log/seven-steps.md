@@ -1,10 +1,10 @@
 ---
 publish: true
 title: "The Seven Steps"
-created: 2011-01-05
 dek: "When I did Basic Safety Training prior to becoming a merchant marine, we were required to learn the 7 steps to survival."
 tags:
   - sea log
+created: 2011-01-05
 ---
 
 

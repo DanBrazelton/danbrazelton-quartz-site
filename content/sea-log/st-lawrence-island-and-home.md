@@ -1,10 +1,10 @@
 ---
 publish: true
 title: "St. Lawrence Island and Home"
-created: 2007-09-04
 dek: "Fall 2007. Savoonga, a storm, and 123 days with only a 3 day break."
 tags:
   - sea log
+created: 2007-09-04
 ---
 ## Lightering off St. Lawrence Island
 

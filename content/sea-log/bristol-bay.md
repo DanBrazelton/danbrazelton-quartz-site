@@ -1,10 +1,10 @@
 ---
 publish: true
 title: "Bristol Bay"
-created: 2007-05-24
 dek: "Summer 2007. Anchorage, Nome, Naknek and the salmon run."
 tags:
   - sea log
+created: 2007-05-24
 ---
 ## I am a certified Celestial Navigator…
 

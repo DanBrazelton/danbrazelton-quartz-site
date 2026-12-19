@@ -1,10 +1,10 @@
 ---
 publish: true
 title: "The Shore Season"
-created: 2007-11-03
 dek: "Winter 2007 to 2008. A new lens, a painting marathon, ARPA, and Morse code."
 tags:
   - sea log
+created: 2007-11-03
 ---
 ## Transformed…
 

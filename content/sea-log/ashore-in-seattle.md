@@ -1,10 +1,10 @@
 ---
 publish: true
 title: "Ashore in Seattle"
-created: 2006-11-16
 dek: "November 2006. Films, Conrad, samosas, and waiting on the phone to ring."
 tags:
   - sea log
+created: 2006-11-16
 ---
 ## Dive
 

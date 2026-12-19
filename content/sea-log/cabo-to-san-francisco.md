@@ -1,10 +1,10 @@
 ---
 publish: true
 title: "Cabo to San Francisco"
-created: 2006-11-28
 dek: "December 2006. A last-minute crew job delivering a Tayana 48 north from Baja."
 tags:
   - sea log
+created: 2006-11-28
 ---
 ## Going to Cabo
 

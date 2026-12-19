@@ -1,10 +1,10 @@
 ---
 publish: true
 title: "Sea Phase One"
-created: 2006-06-01
 dek: "madness at sea. i think often of how life on the Phyllis Dunlap is like life on a space ship."
 tags:
   - sea log
+created: 2006-06-01
 ---
 ## Sea Phase 1 (SEA 1)
 

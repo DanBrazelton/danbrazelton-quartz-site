@@ -1,10 +1,10 @@
 ---
 publish: true
 title: "Chip Runs"
-created: 2007-01-02
 dek: "Winter 2007. Ketchikan, Nanaimo, Grays Harbor. 5000 tons of cargo in my hands and no damage done."
 tags:
   - sea log
+created: 2007-01-02
 ---
 ## Outa Here….
 

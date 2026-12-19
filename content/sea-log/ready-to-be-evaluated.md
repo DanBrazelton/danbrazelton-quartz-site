@@ -1,10 +1,10 @@
 ---
 publish: true
 title: "Ready to Be Evaluated"
-created: 2008-08-21
 dek: "Fall 2008. Black Rock, North Carolina, and the Coast Guard licensing wizards."
 tags:
   - sea log
+created: 2008-08-21
 ---
 ## Good and Bad
 

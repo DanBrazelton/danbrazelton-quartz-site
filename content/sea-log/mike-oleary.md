@@ -1,13 +1,13 @@
 ---
 publish: true
 title: "Mike O'Leary"
-created: 2008-03-06
 dek: "March 2008. Seattle to Dutch Harbor in a gale, with freezing spray to the wheelhouse."
 tags:
   - sea log
 cover: /static/photos/sea-log/oleary-iced-rail.jpg
 cover_alt: "The side deck of the Mike O'Leary buried in rime ice"
 cover_caption: "Mike O'Leary, March 21, 2008."
+created: 2008-03-06
 ---
 ## Off to sea again…
 

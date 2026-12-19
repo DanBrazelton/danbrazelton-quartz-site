@@ -8,8 +8,7 @@ is written to content/, with these changes (the same ones Syncer made):
   - the vault prefix "Websites/danbrazelton/" is stripped from links and embeds
   - frontmatter keys with empty values are dropped
   - `created` and `modified` are kept from the repo copy; `modified` moves to
-    today only when the note's body changed (a note with no dates yet gets
-    the date of its last commit)
+    today only when the note's body changed
 Images that a published note embeds are copied beside it. HTML under static/
 goes to quartz/static/. BlogArchive/ is never published.
 
@@ -73,11 +72,11 @@ def render(src_text, old_text, today, dst=None):
     ofm, obody = split(old_text) if old_text is not None else (None, "")
     created = fm_get(fm, "created") or fm_get(ofm, "created") or fm_get(fm, "date") or fm_get(fm, "created_date") or today
     if old_text is not None and norm(obody) == norm(body):
-        modified = fm_get(ofm, "modified") or git_date(dst) or today
+        modified = fm_get(ofm, "modified") or fm_get(fm, "modified")
     else:
         modified = fm_get(fm, "modified") or today
     fm = "\n".join(l for l in fm.split("\n") if not re.match(r"^(created|modified):", l))
-    fm += "\ncreated: %s\nmodified: %s" % (created, modified)
+    fm += "\ncreated: %s" % created + ("\nmodified: %s" % modified if modified else "")
     return "---\n%s\n---\n%s\n" % (fm.strip("\n"), body.rstrip("\n") if body.strip() else "")
 
 

@@ -1,10 +1,10 @@
 ---
 publish: true
 title: "Workboat Academy"
-created: 2006-05-15
 dek: "Spring 2006. Basic Safety Training, simulators, and the long road to a license."
 tags:
   - sea log
+created: 2006-05-15
 ---
 ## Getting ready for school
 

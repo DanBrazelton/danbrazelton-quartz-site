@@ -1,10 +1,10 @@
 ---
 publish: true
 title: "Back to School"
-created: 2006-09-11
 dek: "Fall 2006. Lifeboats, navigation, firefighting. Another week, another certificate."
 tags:
   - sea log
+created: 2006-09-11
 ---
 ## Survival Craft (Lifeboatman) (LFBT)
 

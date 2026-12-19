@@ -1,10 +1,10 @@
 ---
 publish: true
 title: "Cook Inlet and Dutch Harbor"
-created: 2006-08-06
 dek: "Summer 2006 on the Snohomish. Barges, fish, and the Aleutians."
 tags:
   - sea log
+created: 2006-08-06
 ---
 ## Cook Inlet
 

@@ -1,10 +1,10 @@
 ---
 publish: true
 title: "Polar King to Honolulu"
-created: 2008-04-12
 dek: "Spring and summer 2008. The Hawaii run, then Alitak, and the last of the sea time."
 tags:
   - sea log
+created: 2008-04-12
 ---
 ## Polar King
 
