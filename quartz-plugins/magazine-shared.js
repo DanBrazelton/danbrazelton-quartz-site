@@ -55,6 +55,15 @@ export const HOME = {
     { src: "/static/photos/bitters-bottle.jpg", alt: "A flask of aromatic bitters on a seamless white backdrop", caption: "The Bitter Housewife, aromatic bitters, 2020." },
     { src: "/static/photos/alaska-iced-bridge.jpg", alt: "The tug's wheelhouse buried in rime ice under a blue sky", caption: "Wheelhouse, Mike O'Leary, 2008." },
   ],
+  fortPoint: {
+    title: "Fort Point, April 2, 2005",
+    note: "Photographs by Chuck Lantz",
+    photos: [
+      { src: "/static/photos/yachtsea-surf.jpg", alt: "A small white sailboat rolling in breaking surf below the Fort Point seawall", caption: "The Santana 22 Yachtsea in the surf below the Fort Point seawall. Photograph by Chuck Lantz." },
+      { src: "/static/photos/yachtsea-surfers.jpg", alt: "Surfers in wetsuits swimming around the swamped, upended sailboat", caption: "Surfers reach the swamped boat. Photograph by Chuck Lantz." },
+      { src: "/static/photos/yachtsea-coast-guard.jpg", alt: "Two Coast Guard boats approaching the sailboat's upturned bow", caption: "The Coast Guard arrives as Yachtsea goes down. Photograph by Chuck Lantz." },
+    ],
+  },
 };
 
 export function rel(base, url) {

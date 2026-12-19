@@ -295,6 +295,11 @@ body[data-slug="index"] article .markdown-rendered > p:last-child { font-style: 
 .mag-archive-grid .is-wide { grid-column: 1 / -1; }
 .mag-archive-grid .is-wide img { aspect-ratio: 21 / 9; object-fit: cover; }
 .mag-archive-grid .mag-figure:not(.is-wide) img { aspect-ratio: 4 / 5; object-fit: cover; }
+.mag-archive-set { margin-top: 64px; }
+.mag-archive-set-head { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; border-top: 1px solid var(--lightgray); padding-top: 14px; margin-bottom: 24px; }
+.mag-archive-set-head h3 { margin: 0; font-size: 1.5rem; font-weight: 400; font-style: italic; color: var(--mag-ink); }
+.mag-archive-set-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
+.mag-archive-set-grid img { aspect-ratio: 3 / 2; object-fit: cover; }
 .mag-kitchen { background: var(--mag-paper-2); margin-top: 96px; padding: 88px 0; }
 .mag-wrap { max-width: var(--mag-max); margin-left: auto; margin-right: auto; box-sizing: border-box; }
 .mag-kitchen .mag-wrap { padding: 0 var(--mag-gutter); }
@@ -332,6 +337,8 @@ body[data-slug^="kitchen/"] .center.full-width > article { max-width: 760px; fon
 @media (max-width: 800px) {
   .mag-issue-grid, .mag-notes-grid { grid-template-columns: minmax(0, 1fr); gap: 44px; }
   .mag-archive-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px 14px; }
+  .mag-archive-set-grid { grid-template-columns: 1fr; gap: 20px; }
+  .mag-archive-set-head { flex-direction: column; gap: 4px; }
   body[data-slug="index"] .center.full-width > article { grid-template-columns: minmax(0, 1fr); }
   body[data-slug="index"] .center.full-width > article::before { min-height: 460px; }
   .center.full-width > article { font-size: 1.15rem; margin-top: 40px; }
