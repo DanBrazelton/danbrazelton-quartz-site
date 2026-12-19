@@ -4,9 +4,9 @@ publish: true
 tags:
   - cooking
 dek: "Bread seems more complex than it is, because it does not have a beginning, middle, and end. It is a continuous cycle."
-cover: /static/photos/bread-loaf-2006.jpg
-cover_alt: A round slashed loaf on a wooden peel beside a chef's knife
-cover_caption: A loaf off the peel, 2006.
+cover: /static/photos/bread-loaves-rack.jpg
+cover_alt: Two scored sourdough loaves cooling on a wire rack
+cover_caption: Two loaves on the cooling rack.
 created: 2019-08-17
 ---
 
