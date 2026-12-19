@@ -14,6 +14,12 @@ For the last couple of days we have been making circles off shore of St. Lawrenc
 
 Yesterday, we could see Russia which is less than 30 miles away. Today we are going ashore to see what there is to see, and maybe buy some native carvings.
 
+<figure class="mag-figure sea-fig"><img src="/static/photos/sea-log/sli-russia.jpg" alt="A thin line of land on the horizon across open sea" loading="lazy" decoding="async"><figcaption>Russia on the horizon.</figcaption></figure>
+
+<figure class="mag-figure sea-fig"><img src="/static/photos/sea-log/sli-ranger.jpg" alt="The tug Alaska Ranger working in a gray sea" loading="lazy" decoding="async"><figcaption>The Alaska Ranger, September 4, 2007.</figcaption></figure>
+
+<figure class="mag-figure sea-fig"><img src="/static/photos/sea-log/sli-lightering.jpg" alt="A crewman in red rigging fenders along the tug&#x27;s side" loading="lazy" decoding="async"><figcaption>Lightering.</figcaption></figure>
+
 ## Savoonga
 
 <p class="mag-cap mag-muted sea-date">September 6, 2007</p>
@@ -29,6 +35,12 @@ The people were friendly, especially when they found out we were buying ivory ca
 I bought a few pieces and a walrus tusk.
 
 Today we are heading to Nome, where we are going to swap our nearly empty barge for a full one. We are then headed to Kotzebue - on the other side of the Bering Strait and above the Arctic Circle. Plan is for me and the other deckhand to get on board a smaller tug and take it up the river to unload cargo for 3 days.
+
+<figure class="mag-figure sea-fig is-small"><img src="/static/photos/sea-log/sli-bran-and-dan.jpg" alt="Two men in Carhartt jackets and knit caps in Savoonga" loading="lazy" decoding="async"><figcaption>Bran and Dan in Savoonga.</figcaption></figure>
+
+<figure class="mag-figure sea-fig"><img src="/static/photos/sea-log/sli-dry-salmon.jpg" alt="Salmon hung to dry on the wall of a weathered shed" loading="lazy" decoding="async"><figcaption>Drying salmon, Savoonga.</figcaption></figure>
+
+<figure class="mag-figure sea-fig"><img src="/static/photos/sea-log/sli-ranger-sunset.jpg" alt="The Alaska Ranger silhouetted against an orange sunset" loading="lazy" decoding="async"><figcaption>The Ranger at sunset.</figcaption></figure>
 
 ## Waiting out a storm
 
@@ -64,6 +76,12 @@ Hopefully the weather will hold on our way to Dutch Harbor — but I doubt it. I
 But now, I can see an end to this long, long summer.
 
 ETA Seattle: Oct 22nd-25th… weather pending as always.
+
+<figure class="mag-figure sea-fig"><img src="/static/photos/sea-log/sli-naknek-tender.jpg" alt="A fish tender pulled up on the bank of the Naknek River" loading="lazy" decoding="async"><figcaption>A tender on the river bank, Naknek.</figcaption></figure>
+
+<figure class="mag-figure sea-fig"><img src="/static/photos/sea-log/sli-naknek-processor.jpg" alt="Cannery buildings along the Naknek River under a cloudy sky" loading="lazy" decoding="async"><figcaption>The processor.</figcaption></figure>
+
+<figure class="mag-figure sea-fig"><img src="/static/photos/sea-log/sli-naknek-road.jpg" alt="A gravel road through autumn tundra under blue sky" loading="lazy" decoding="async"><figcaption>The highway out of Naknek.</figcaption></figure>
 
 ## Prince William Sound
 

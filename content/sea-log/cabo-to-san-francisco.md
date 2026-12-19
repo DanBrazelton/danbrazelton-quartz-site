@@ -34,6 +34,10 @@ Seems like a good place to be 22 with a group of buddies. I found some good food
 
 Very yummy.
 
+<figure class="mag-figure sea-fig is-small"><img src="/static/photos/sea-log/cabo-kings-quest.jpg" alt="The sailboat King&#x27;s Quest tied up at the dock in La Paz" loading="lazy" decoding="async"><figcaption>S/V King's Quest in La Paz.</figcaption></figure>
+
+<figure class="mag-figure sea-fig is-small"><img src="/static/photos/sea-log/cabo-mollusk.jpg" alt="A pile of big clam shells on a street-stall table" loading="lazy" decoding="async"><figcaption>The mollusk.</figcaption></figure>
+
 ## el puerto es cerrado….
 
 <p class="mag-cap mag-muted sea-date">December 4, 2006</p>
@@ -44,6 +48,8 @@ I spent the day walking on the beach and siesta-ing. It was a nice lazy day, but
 
 We are stuck in a too rich part of everything and money's a little tight. However, walking the beach was nice. I was blown away by the amount of shells. Thousands of intake shells, hundreds of varieties. Some 8 inches in diameter. I bet it would be awsome to dive here.
  Maybe next time.
+
+<figure class="mag-figure sea-fig is-small"><img src="/static/photos/sea-log/cabo-la-paz-marina.jpg" alt="Masts and hotels around a marina in La Paz" loading="lazy" decoding="async"><figcaption>The marina in La Paz, December 2006.</figcaption></figure>
 
 ## Anchored Bahia Santa Maria
 
@@ -72,3 +78,14 @@ After one bumpy night, it's been pretty nice. Warm weather, calm breezes.
 Here I am on watch.
 
 Under his staid Icelandic exterior - Arnstein is a pretty goofy guy.
+
+<figure class="mag-figure sea-fig"><img src="/static/photos/sea-log/cabo-fuel-dock.jpg" alt="Sportfishing boats in the Cabo San Lucas marina below white hotels" loading="lazy" decoding="async"><figcaption>Cabo San Lucas from the fuel dock.</figcaption></figure>
+
+<figure class="mag-figure sea-fig"><img src="/static/photos/sea-log/cabo-helm.jpg" alt="A crewman in sunglasses and a life vest steering past the Cabo rocks" loading="lazy" decoding="async"><figcaption>At the wheel off Cabo.</figcaption></figure>
+
+<figure class="mag-figure sea-fig"><img src="/static/photos/sea-log/cabo-arnstein.jpg" alt="A crewman in a ball cap mid-story in the cockpit" loading="lazy" decoding="async"><figcaption>Cockpit talk on the Baja coast.</figcaption></figure>
+
+<figure class="mag-figure sea-fig"><img src="/static/photos/sea-log/cabo-island.jpg" alt="A volcanic island lit by late sun on a calm sea" loading="lazy" decoding="async"><figcaption>Baja coast, December 8, 2006.</figcaption></figure>
+
+<figure class="mag-figure sea-fig"><img src="/static/photos/sea-log/cabo-dolphins.jpg" alt="Dolphins riding the bow wave under the pulpit rail" loading="lazy" decoding="async"><figcaption>Dolphins on the bow, December 9, 2006.</figcaption></figure>
+

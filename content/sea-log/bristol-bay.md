@@ -44,6 +44,10 @@ Surprisingly, we have a wireless connection on at the dock! As you can see, not 
 
 The weather here is typical Alaska - drizzle - but it's not too cold.AJ - if you are reading this - I got your message, but couldn't hear the number you left - I will try and call 7 Tepees tomorrow.
 
+<figure class="mag-figure sea-fig"><img src="/static/photos/sea-log/bb-grill.jpg" alt="A crewman grilling on the tug&#x27;s side deck at sea" loading="lazy" decoding="async"><figcaption>Barbecue on the side deck, June 2007.</figcaption></figure>
+
+<figure class="mag-figure sea-fig"><img src="/static/photos/sea-log/bb-galley.jpg" alt="Crew eating in the tug galley" loading="lazy" decoding="async"><figcaption>Dinner in the galley.</figcaption></figure>
+
 ## Land of the midnight sun…
 
 <p class="mag-cap mag-muted sea-date">July 4, 2007</p>
@@ -51,6 +55,10 @@ The weather here is typical Alaska - drizzle - but it's not too cold.AJ - if you
 Just left Nome after a couple of days moving cargo around. We brought up Nome's fireworks for the 4th, as well as a lot of heavy machinery and building supplies. This is the farthest north I have ever been, and my first experience with the midnight sun. Midnight seemed like mid morning to me. It was odd, and gave me a second wind while working. My normal bed time is 8:00. We are headed to Dillingham now with a mostly empty barge. We'll be picking up fish there.
 
 Speaking of fish, I am still looking at getting a good deal on some fish up here. The stores have pretty poor selections, as most people fish themselves, or know fisherman. Might get something from Dutch. There was a deal for King Crab in Nome for $4.95 a pound, but I couldn't convince the captain that we needed it.
+
+<figure class="mag-figure sea-fig"><img src="/static/photos/sea-log/bb-northland-barge.jpg" alt="Workers in safety vests on a barge stacked with Northland containers" loading="lazy" decoding="async"><figcaption>Working the barge, July 3, 2007.</figcaption></figure>
+
+<figure class="mag-figure sea-fig"><img src="/static/photos/sea-log/bb-crane-sunset.jpg" alt="A crane silhouetted against a low sun over a barge deck" loading="lazy" decoding="async"><figcaption>Midnight sun over the barge.</figcaption></figure>
 
 ## Reporting from Naknek
 
@@ -88,6 +96,8 @@ On a side note, I wanted to take pictures of the salmon fisherman fishing should
 
 Most of the rivers and streams in Alaska I have seen all look like this. I would love to have a go, but we are working cargo the moment we land till the moment we leave.
 
+<figure class="mag-figure sea-fig"><img src="/static/photos/sea-log/bb-mountains.jpg" alt="Snowy peaks under a mottled sky across the water" loading="lazy" decoding="async"><figcaption>Alaska Peninsula, July 6, 2007.</figcaption></figure>
+
 ## Struggling to stay in contact….
 
 <p class="mag-cap mag-muted sea-date">July 14, 2007</p>
@@ -97,6 +107,8 @@ Been all over Dutch Harbor, and finally found reliable, yet very slow internet a
 We are scheduled to return to Naknek on Wednesday - then back here and then south to Seattle.  Still don't have an ETA.  Sometime between the 18th and the 8th.
 
 Been working nonstop until this afternoon.  Got to get off the boat today and had someone else cook me dinner at a restaurant.  Wasn't a great burger, but was nice to have someone else give it to me.
+
+<figure class="mag-figure sea-fig"><img src="/static/photos/sea-log/bb-alaska-express.jpg" alt="The tug Alaska Express under way on blue water" loading="lazy" decoding="async"><figcaption>The Alaska Express, July 30, 2007.</figcaption></figure>
 
 ## Back in Seattle
 

@@ -105,6 +105,10 @@ Battered and fried filet of sole with garlic sweet peas and brown rice.
 
 Tomorrow I'll write up my morning watch routine.
 
+<figure class="mag-figure sea-fig"><img src="/static/photos/sea-log/chip-provisions.jpg" alt="Pallets of groceries stacked on the dock beside a van" loading="lazy" decoding="async"><figcaption>Stores on the dock, March 2007.</figcaption></figure>
+
+<figure class="mag-figure sea-fig"><img src="/static/photos/sea-log/chip-galley.jpg" alt="The cook working at the galley counter of a tug" loading="lazy" decoding="async"><figcaption>The galley.</figcaption></figure>
+
 ## Offloading Chips
 
 <p class="mag-cap mag-muted sea-date">March 18, 2007</p>
@@ -136,11 +140,17 @@ I was on the barge and radioed in all the command to the Mate who was at the hel
 
 Two more check boxes on my TOAR! 5 more to go.
 
+<figure class="mag-figure sea-fig"><img src="/static/photos/sea-log/chip-dawn.jpg" alt="Dawn over the water from the tug, a barge on the horizon" loading="lazy" decoding="async"><figcaption>Dawn on the chip run, March 2007.</figcaption></figure>
+
 ## Passing Ketchikan again
 
 <p class="mag-cap mag-muted sea-date">April 5, 2007</p>
 
 Passing thru again on our way to Canada.  All is well, weather is calm but chilly.  Should be a good passage thru Dixon Channel.
+
+<figure class="mag-figure sea-fig"><img src="/static/photos/sea-log/chip-inside-passage.jpg" alt="Snowy mountains over dark forest at dusk" loading="lazy" decoding="async"><figcaption>Inside Passage, April 2007.</figcaption></figure>
+
+<figure class="mag-figure sea-fig is-small"><img src="/static/photos/sea-log/chip-waterfall.jpg" alt="A waterfall falling through cloud and forest to the sea" loading="lazy" decoding="async"><figcaption>Waterfall in the Inside Passage.</figcaption></figure>
 
 ## Mark Kurlansky, "Cod" 1997
 
@@ -155,6 +165,10 @@ Man wants to see nature and evolution as separate from human activities. There i
 Will be back in Seattle tomorrow morning. Hopefully I can get back out immediately - possibly next week on a South East Run if I am lucky. If I don't, then I am set back pretty bad. I'll be 40 days behind, and be out one month of pay.
 
 This part of sailing is the most frustrating part.
+
+<figure class="mag-figure sea-fig"><img src="/static/photos/sea-log/chip-porpoise.jpg" alt="Porpoises surfacing below a band of low cloud" loading="lazy" decoding="async"><figcaption>Porpoises, April 10, 2007.</figcaption></figure>
+
+<figure class="mag-figure sea-fig"><img src="/static/photos/sea-log/chip-engine-room.jpg" alt="A crewman in the tug engine room beside the main engine" loading="lazy" decoding="async"><figcaption>The engine room.</figcaption></figure>
 
 ## Goethe
 

@@ -54,6 +54,10 @@ Landfall. A stunning morning revealing a tropical island. Yes, you can smell the
 
 It's been many years since I have been here, and I am excited to get back on land.
 
+<figure class="mag-figure sea-fig"><img src="/static/photos/sea-log/sea1-oahu-chart.jpg" alt="A paper chart of Oahu on the chart table" loading="lazy" decoding="async"><figcaption>The chart of Oahu, June 2006.</figcaption></figure>
+
+<figure class="mag-figure sea-fig"><img src="/static/photos/sea-log/sea1-dividers.jpg" alt="A hand walking dividers across a nautical chart" loading="lazy" decoding="async"><figcaption>Plotting the approach, June 2006.</figcaption></figure>
+
 ## Cooking in Cook Inlet 44.38 131.166
 
 <p class="mag-cap mag-muted sea-date">June 30, 2006</p>

@@ -30,6 +30,8 @@ So…. Computer broke again. It's taken me a while to retrieve the last few entr
 
 I am back on land and back to school. Last week I went to Lifeboat class. Lots of rowing. I gots blisters. At first I was very ambivelent about taking a class to deploy a class of boat that doesn't exit in the tow industry. But the class had some good seamanship points that were subtle and possibly unintended. The working of a gravity davit is fairly useless knowledge as far as I am concerned, but learning a new potentially dangerous operation, then taking each role - including supervisor was a great process to go through.
 
+<figure class="mag-figure sea-fig"><img src="/static/photos/sea-log/school-lifeboat.jpg" alt="Students in orange life jackets rowing a red open lifeboat" loading="lazy" decoding="async"><figcaption>Lifeboat class on the water, September 14, 2006.</figcaption></figure>
+
 ## Advanced Firefighting (AFF)
 
 <p class="mag-cap mag-muted sea-date">October 13, 2006</p>
@@ -68,6 +70,8 @@ Unedited photos can be seen here.
 
 Katy is now playing rock paper scissor for a buck with a bum.
 
+<figure class="mag-figure sea-fig"><img src="/static/photos/sea-log/school-fire-trainer.jpg" alt="Students in turnout gear beside a burned-out helicopter fire trainer" loading="lazy" decoding="async"><figcaption>The fire grounds, Advanced Firefighting, October 19, 2006.</figcaption></figure>
+
 ## Another week another cert…
 
 <p class="mag-cap mag-muted sea-date">October 20, 2006</p>
@@ -77,3 +81,6 @@ Katy is now playing rock paper scissor for a buck with a bum.
 Another week - another certificate. I have to take a moment to say that [Freemont Maritime Services](https://web.archive.org/web/20081001021338/http://www.sea-safety.com/) did a great job - enthusiastic, knowledgeable instructors, good facilities and a well prepared curriculum.
 
 Last day of fire training - and we got to run our own drills. It was cool. Our scenerio was of course over complicated and got chaotic in implimentation. Not as complicated and chaotic as say….burning a giant pyre for an audience of 40k while 2000 stilt walking fire dancers play inside the burn perimeter…luckily I have never had to deal with anything like that. For our drillI stood back and took photos. When I was fighting fire for Team Charlies drill, I handed the camera off. You can see it all here.
+
+<figure class="mag-figure sea-fig"><img src="/static/photos/sea-log/school-simulator.jpg" alt="A student at the console of a ship bridge simulator, a projected sea in the windows" loading="lazy" decoding="async"><figcaption>The bridge simulator, November 4, 2006.</figcaption></figure>
+
