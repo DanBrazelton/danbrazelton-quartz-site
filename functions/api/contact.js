@@ -18,6 +18,18 @@ function page(status, title, body) {
   return new Response(html, { status, headers: { "content-type": "text/html; charset=utf-8" } })
 }
 
+// The saved secret should be the bare token. If something longer was pasted (for
+// example the curl test command Cloudflare shows beside a new token), pull the
+// token out of it rather than sending an invalid header.
+function extractToken(raw) {
+  if (/^[\x21-\x7e]+$/.test(raw)) return raw
+  const bearer = raw.match(/Bearer\s+([A-Za-z0-9._\-]{20,})/)
+  if (bearer) return bearer[1]
+  const runs = raw.match(/[A-Za-z0-9._\-]{30,}/g) || []
+  console.error("contact: token setting is not a bare token; length", raw.length, "candidates", runs.length)
+  return runs.sort((x, y) => y.length - x.length)[0] || ""
+}
+
 export async function onRequestPost({ request, env }) {
   let form
   try {
@@ -49,7 +61,8 @@ export async function onRequestPost({ request, env }) {
   const [CF_ACCOUNT_ID, CF_EMAIL_TOKEN, CONTACT_TO, CONTACT_FROM] = [
     env.CF_ACCOUNT_ID, env.CF_EMAIL_TOKEN, env.CONTACT_TO, env.CONTACT_FROM,
   ].map((v) => String(v ?? "").trim())
-  if (!CF_ACCOUNT_ID || !CF_EMAIL_TOKEN || !CONTACT_TO || !CONTACT_FROM) {
+  const token = extractToken(CF_EMAIL_TOKEN)
+  if (!CF_ACCOUNT_ID || !token || !CONTACT_TO || !CONTACT_FROM) {
     console.error("contact: missing configuration")
     return page(503, "The form is not set up yet", "Your message was not sent. Please use one of the links on the contact page.")
   }
@@ -61,7 +74,7 @@ export async function onRequestPost({ request, env }) {
       `https://api.cloudflare.com/client/v4/accounts/${CF_ACCOUNT_ID}/email/sending/send`,
       {
         method: "POST",
-        headers: { authorization: `Bearer ${CF_EMAIL_TOKEN}`, "content-type": "application/json" },
+        headers: { authorization: `Bearer ${token}`, "content-type": "application/json" },
         body: JSON.stringify({
           to: CONTACT_TO,
           from: { address: CONTACT_FROM, name: "danbrazelton.com contact form" },
