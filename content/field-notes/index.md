@@ -12,8 +12,6 @@ modified: 2026-10-04T18:14:34.846Z
 **[Bread Is a Cycle →](/field-notes/bread-is-a-cycle)**
 Bread seems more complex than it is, because it does not have a beginning, middle, and end.
 
-**[Don't Make Limoncello in a Pressure Cooker →](/field-notes/dont-pressure-cook-limoncello)**
-Seals fail. People overfill. Shit gets knocked over.
 
 **[Diet and Exercise… →](/field-notes/diet-and-exercise)**
 Everybody likes cake. Especially marketing. The customer wants cake, but wants to pay for rolls.
