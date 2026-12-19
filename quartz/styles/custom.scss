@@ -234,8 +234,18 @@ body[data-slug="index"] .center.full-width > article {
   grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
 }
 body[data-slug="index"] .center.full-width > article::before {
-  content: "";
-  background: url("/static/photos/alaska-tug-portrait.jpg") center 30% / cover no-repeat;
+  content: "Aboard the tug Mike O'Leary, Alaska, 2008";
+  display: flex;
+  align-items: flex-end;
+  padding: 0 24px 20px;
+  box-sizing: border-box;
+  font-family: var(--headerFont);
+  font-style: italic;
+  font-size: 0.95rem;
+  color: #f7f5f0;
+  background:
+    linear-gradient(to top, rgba(10, 18, 22, 0.7), rgba(10, 18, 22, 0) 22%),
+    url("/static/photos/alaska-tug-portrait.jpg") center 30% / cover no-repeat;
   min-height: 620px;
 }
 body[data-slug="index"] article > .markdown-rendered {
