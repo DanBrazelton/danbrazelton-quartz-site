@@ -1,17 +1,6 @@
 ---
 publish: true
-cover:
-aliases:
-title:
-status:
-priority:
-scheduled:
 contexts: Recipe
-dateCreated:
-dateModified:
-completedDate:
-author:
-url:
 tags: 1
 made: false
 type: recipe
@@ -24,16 +13,16 @@ legacy_folder: Cooking/MiddleEastern
 meal_type: Dinner
 cuisine: Middle Eastern
 main_ingredient: Produce/Veg
-prep_time:
-cook_time:
+prep_time: 20 mins
+cook_time: 35 mins
+times_estimated: true
 servings: 1
-yield: ""
 generated: true
 generated_from: "Cooking/Recipes/Muhammara.md"
+created: 2026-12-19T17:18:07.000Z
+modified: 2026-06-27T09:39:30-07:00
 ---
-
 # Muhammara
-
 > **Quick Summary:** Muhammara is a rich and flavorful Middle Eastern dip made from roasted red peppers, walnuts, and pomegranate molasses.
 
 > **Source:** Ottolenghi

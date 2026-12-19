@@ -1,18 +1,5 @@
 ---
 publish: true
-cover:
-aliases:
-title:
-status:
-priority:
-scheduled:
-contexts:
-dateCreated:
-dateModified:
-tags:
-completedDate:
-author:
-url:
 type: recipe
 in_rotation: true
 context: Home
@@ -23,16 +10,17 @@ legacy_folder: Cooking
 meal_type: Marinade
 cuisine: Middle Eastern
 main_ingredient: Dairy
-prep_time:
-cook_time:
+prep_time: 5 mins
+cook_time: 0 mins
+advance_prep: 30 mins-overnight marinate
+times_estimated: true
 servings: 1
-yield: ""
 generated: true
 generated_from: "Cooking/Recipes/loomi marinade.md"
+created: 2026-12-19T17:18:07.000Z
+modified: 2026-06-27T09:39:30-07:00
 ---
-
 # loomi marinade
-
 > **Quick Summary:** A tangy and aromatic Middle Eastern marinade featuring dried lime (loomi), yogurt, and a blend of warm spices.
 
 > **Source:** Traditional

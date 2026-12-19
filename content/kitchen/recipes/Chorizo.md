@@ -1,18 +1,7 @@
 ---
 publish: true
-cover:
-aliases:
-title:
-status:
-priority:
-scheduled:
 contexts: Recipe
-dateCreated:
-dateModified:
-completedDate:
 tags: 1
-created: 2022-09-30T06:00:00+00:00
-author:
 url: https://www.chilipeppermadness.com/recipes/mexican-chorizo/?utm_source&#x3D;pinterest&amp;utm_medium&#x3D;social&amp;utm_campaign&#x3D;grow-social-pro
 made: false
 type: recipe
@@ -25,16 +14,16 @@ legacy_folder: Cooking/Mexican
 meal_type: Ingredient
 cuisine: Mexican
 main_ingredient: Pork
-prep_time:
-cook_time:
+prep_time: 10 mins
+cook_time: 0 mins
+times_estimated: true
 servings: 1
-yield: ""
 generated: true
 generated_from: "Cooking/Recipes/Chorizo.md"
+created: 2022-09-30T06:00:00+00:00
+modified: 2026-06-27T09:39:30-07:00
 ---
-
 # Chorizo
-
 > **Quick Summary:** This is an easy recipe for making spicy, homemade Mexican chorizo sausage with bold chili flavor.
 > **Source:** chilipeppermadness.com
 

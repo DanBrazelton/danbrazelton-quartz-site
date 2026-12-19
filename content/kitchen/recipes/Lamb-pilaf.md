@@ -10,16 +10,16 @@ legacy_folder: Cooking/Biscuits
 meal_type: Side
 cuisine: Middle Eastern
 main_ingredient: Lamb
-prep_time:
-cook_time:
+prep_time: 25 mins
+cook_time: 40 mins
+times_estimated: true
 servings: 1
-yield: ""
 generated: true
 generated_from: "Cooking/Recipes/Lamb pilaf.md"
+created: 2026-12-19T17:18:07.000Z
+modified: 2026-06-27T09:39:30-07:00
 ---
-
 # Lamb pilaf
-
 > **Quick Summary:** A one-pot lamb and asparagus pilaf, seasoned with thyme and cinnamon, and served with a fresh yogurt sauce.
 > **Source:** Original recipe
 

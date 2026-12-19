@@ -1,17 +1,7 @@
 ---
 publish: true
-cover:
-aliases:
-title:
-status:
-priority:
-scheduled:
 contexts: Recipe
-dateCreated:
-dateModified:
-completedDate:
 tags: 1
-created: 2016-06-13T08:00:00+00:00
 author: Jennifer Locklin
 url: https://jennifercooks.com/homemade-state-fair-corn-dogs/
 made: false
@@ -25,16 +15,16 @@ legacy_folder: Cooking/Comfort Food
 meal_type: Dinner
 cuisine: American
 main_ingredient: Beef
-prep_time:
-cook_time:
+prep_time: 20 mins
+cook_time: 20 mins
+times_estimated: true
 servings: 1
-yield: ""
 generated: true
 generated_from: "Cooking/Recipes/Corn Dog.md"
+created: 2016-06-13T08:00:00+00:00
+modified: 2026-06-27T09:39:30-07:00
 ---
-
 # Corn Dog
-
 > **Quick Summary:** This recipe creates classic state fair-style corn dogs by dipping skewered hot dogs in a sweet cornmeal batter and deep-frying them until golden brown.
 > **Source:** Jennifer Locklin
 

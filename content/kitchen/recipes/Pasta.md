@@ -1,24 +1,10 @@
 ---
 publish: true
-cover:
-aliases:
-status:
-priority:
-scheduled:
 contexts: Recipe
-dateCreated:
-dateModified:
-completedDate:
-author:
-url:
 id: 2d901749-0c07-4710-b6d3-a98e5e949361
 title: Pasta
 tags:
   - 1
-source: ""
-source_title: ""
-source_description: ""
-source_image_url: ""
 created_date: 2023-08-08
 modified_date: 2023-08-12
 made: false
@@ -32,17 +18,17 @@ legacy_folder: Cooking/Pasta
 meal_type: Dinner
 cuisine: Italian
 main_ingredient: Pasta
-prep_time:
+prep_time: 55 mins
 prep: Pasta Dough
-cook_time:
+cook_time: 0 mins
+times_estimated: true
 servings: 1
-yield: ""
 generated: true
 generated_from: "Cooking/Recipes/Pasta.md"
+created: 2023-08-08
+modified: 2026-06-27T09:39:30-07:00
 ---
-
 # Pasta
-
 > **Quick Summary:** A collection of simple pasta dough recipes using eggs, flour, and salt.
 > **Source:** Traditional
 

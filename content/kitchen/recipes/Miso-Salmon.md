@@ -1,24 +1,10 @@
 ---
 publish: true
-cover:
-aliases:
-status:
-priority:
-scheduled:
 contexts: Recipe
-dateCreated:
-dateModified:
-completedDate:
-author:
-url:
 id: 74fedc30-c07a-40e2-b2d9-41987511e2aa
 title: Miso Salmon
 tags:
   - 1
-source: ""
-source_title: ""
-source_description: ""
-source_image_url: ""
 created_date: 2023-08-08
 modified_date: 2023-08-08
 made: false
@@ -32,16 +18,16 @@ legacy_folder: Cooking/Fish
 meal_type: Dinner
 cuisine: Asian
 main_ingredient: Seafood
-prep_time:
-cook_time:
+prep_time: 10 mins
+cook_time: 12 mins
+times_estimated: true
 servings: 1
-yield: ""
 generated: true
 generated_from: "Cooking/Recipes/Miso Salmon.md"
+created: 2023-08-08
+modified: 2026-06-27T09:39:30-07:00
 ---
-
 # Miso Salmon
-
 > **Quick Summary:** Salmon fillets are coated in a savory-sweet miso glaze and broiled until perfectly flaky and caramelized.
 
 > **Source:** Traditional

@@ -1,8 +1,5 @@
 ---
 publish: true
-tags:
-created: 2016-04-19
-author:
 url: https://freshforkmarket.com/recipes/pork-sugo/
 contexts: Recipe
 type: recipe
@@ -15,16 +12,16 @@ legacy_folder: Cooking/🥞jentacular
 meal_type: Dinner
 cuisine: Italian
 main_ingredient: Pork
-prep_time:
-cook_time:
+prep_time: 25 mins
+cook_time: 240 mins
+times_estimated: true
 servings: 1
-yield: ""
 generated: true
 generated_from: "Cooking/Recipes/Pork Sugo.md"
+created: 2016-04-19
+modified: 2026-06-27T09:39:30-07:00
 ---
-
 # Pork Sugo
-
 > **Quick Summary:** This rich and hearty Italian sauce features pork shoulder slow-braised in a tomato and red wine base until it's fall-apart tender.
 
 > **Source:** [freshforkmarket.com](https://freshforkmarket.com/recipes/pork-sugo/)

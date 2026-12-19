@@ -4,21 +4,22 @@ type: recipe
 meal_type: Component
 cuisine: American
 main_ingredient: Pork
-prep_time: 
-cook_time: 
+prep_time: 15 mins
+cook_time: 10 mins
+times_estimated: true
 servings: 1
-yield: 
-rating: 
 tags: []
-source: 
 in_rotation: false
 has_recipe: false
 have_cooked: false
 generated: true
 generated_from: "Cooking/Recipes/Sausage Filling.md"
+created: 2026-12-19T17:18:07.000Z
+modified: 2026-06-27T09:39:30-07:00
 ---
 
 # Sausage Filling
+
 
 > **Quick Summary:** A savory and aromatic mixture of ground pork, herbs, and spices, perfect for stuffing poultry or pastries.
 > **Source:** Traditional

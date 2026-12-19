@@ -1,24 +1,10 @@
 ---
 publish: true
-cover:
-aliases:
-status:
-priority:
-scheduled:
 contexts: Recipe
-dateCreated:
-dateModified:
-completedDate:
-author:
-url:
 id: e673a26f-741e-4b84-873c-37694004e4b9
 title: Naan
 tags:
   - 1
-source: ""
-source_title: ""
-source_description: ""
-source_image_url: ""
 created_date: 2023-08-08
 modified_date: 2023-08-08
 made: false
@@ -32,17 +18,17 @@ legacy_folder: Cooking/Bread/FlatBread
 meal_type: Bread
 cuisine: Indian
 main_ingredient: Wheat
-prep_time:
+prep_time: 90 mins
 prep: Make Naan Dough
-cook_time:
+cook_time: 15 mins
+times_estimated: true
 servings: 1
-yield: ""
 generated: true
 generated_from: "Cooking/Recipes/Naan.md"
+created: 2023-08-08
+modified: 2026-06-27T09:39:30-07:00
 ---
-
 # Naan
-
 > **Quick Summary:** This recipe creates soft, chewy Indian flatbread using a sponge starter for a deeper, more complex flavor.
 
 > **Source:** Traditional

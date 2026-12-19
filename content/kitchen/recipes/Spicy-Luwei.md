@@ -1,17 +1,6 @@
 ---
 publish: true
-cover:
-aliases:
-title:
-status:
-priority:
-scheduled:
 contexts: Recipe
-dateCreated:
-dateModified:
-completedDate:
-author:
-url:
 tags: 1
 made: false
 type: recipe
@@ -24,16 +13,16 @@ legacy_folder: Cooking/Chinese
 meal_type: Sauce
 cuisine: Chinese
 main_ingredient: Spices
-prep_time:
-cook_time:
+prep_time: 15 mins
+cook_time: 25 mins
+times_estimated: true
 servings: 1
-yield: ""
 generated: true
 generated_from: "Cooking/Recipes/Spicy Luwei.md"
+created: 2026-12-19T17:18:07.000Z
+modified: 2026-06-27T09:39:30-07:00
 ---
-
 # Spicy Luwei
-
 > **Quick Summary:** Spicy Luwei is a savory and aromatic Chinese master brine infused with a rich blend of spices and chilies, perfect for poaching or braising meats, tofu, and eggs.
 > **Source:** Souped Up Recipes
 

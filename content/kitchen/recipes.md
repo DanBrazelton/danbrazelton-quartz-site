@@ -2,11 +2,12 @@
 title: Recipes
 publish: true
 generated: true
+created: 2026-12-19T17:18:07.000Z
+modified: 2026-12-19T17:18:07.000Z
 ---
-
 # Recipes
 
-115 recipes. Drag the servings slider on any recipe to scale it.
+117 recipes. Drag the servings slider on any recipe to scale it.
 
 ## Breakfast
 
@@ -64,6 +65,7 @@ generated: true
 - [[kitchen/recipes/Ravioli|Ravioli]]
 - [[kitchen/recipes/Risotto|Risotto]]
 - [[kitchen/recipes/Romesco-Shrimp|Romesco Shrimp]]
+- [[kitchen/recipes/Stuffed-Eggplant-with-Lamb-and-Pine-Nuts|Stuffed Eggplant with Lamb and Pine Nuts]]
 - [[kitchen/recipes/Sugo|Sugo]]
 - [[kitchen/recipes/Tandoori-Style-Cauliflower|Tandoori-Style Cauliflower]]
 - [[kitchen/recipes/Vietnames-Braised-Catfish---Cá-Kho|Vietnames Braised Catfish - Cá Kho]]
@@ -87,7 +89,7 @@ generated: true
 - [[kitchen/recipes/Broccoli-Rabe-Ottolenghi|Broccoli Rabe Ottolenghi]]
 - [[kitchen/recipes/Improved-Biscuits|Improved Biscuits]]
 - [[kitchen/recipes/Lamb-pilaf|Lamb pilaf]]
-- [[kitchen/recipes/Pita|Pita]]
+- [[kitchen/recipes/PitaActiveYeast|PitaActiveYeast]]
 - [[kitchen/recipes/Pommes-Boulangère|Pommes Boulangère]]
 - [[kitchen/recipes/Roasted-Cabbage|Roasted Cabbage]]
 - [[kitchen/recipes/Smashed-Potatoes|Smashed Potatoes]]
@@ -99,6 +101,7 @@ generated: true
 - [[kitchen/recipes/Frybread|Frybread]]
 - [[kitchen/recipes/Naan|Naan]]
 - [[kitchen/recipes/Pain-de-Mie|Pain de Mie]]
+- [[kitchen/recipes/Pita|Pita]]
 - [[kitchen/recipes/Pizza|Pizza]]
 
 ## Dessert
@@ -151,9 +154,6 @@ generated: true
 - [[kitchen/recipes/How-to-Make-Black-Limes|How to Make Black Limes]]
 - [[kitchen/recipes/Lemon-Curd|Lemon Curd]]
 - [[kitchen/recipes/Pie-Dough|Pie Dough]]
-
-## Dining Out
-
 
 ## Other
 

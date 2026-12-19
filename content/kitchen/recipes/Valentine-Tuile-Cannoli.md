@@ -2,7 +2,6 @@
 publish: true
 tags:
   - recipe
-created: 2019-02-04T22:48:57+00:00
 author: Chef Sara Furcini
 url: https://thefrayedapron.com/valentine-tuile-cannoli/
 type: recipe
@@ -15,15 +14,18 @@ legacy_folder: Cooking/Dessert
 meal_type: Dessert
 cuisine: Italian
 main_ingredient: Dairy
-prep_time:
-cook_time:
+prep_time: 35 mins
+cook_time: 40 mins
+times_estimated: true
 servings: 1
-yield: ""
 generated: true
 generated_from: "Cooking/Recipes/Valentine Tuile Cannoli.md"
+created: 2019-02-04T22:48:57+00:00
+modified: 2026-06-27T09:39:30-07:00
 ---
 
 # Valentine Tuile Cannoli
+
 
 > **Quick Summary:** This recipe creates delicate cannoli shells from lace tuile cookies, filled with a perfectly smooth and balanced mascarpone and ricotta cream.
 

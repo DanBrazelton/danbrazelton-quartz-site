@@ -1,17 +1,6 @@
 ---
 publish: true
-cover:
-aliases:
-title:
-status:
-priority:
-scheduled:
 contexts: Recipe
-dateCreated:
-dateModified:
-completedDate:
-author:
-url:
 tags: 1
 made: false
 type: recipe
@@ -22,8 +11,9 @@ rating: 0
 has_recipe: true
 generated: true
 generated_from: "Cooking/MENUS/Cooking Reference/Oils.md"
+created: 2026-12-19T17:18:07.000Z
+modified: 2026-06-27T09:39:30-07:00
 ---
-
 Here’s the list of cooking oils and fats sorted by smoke point (high to low):
 
 1. **Avocado Oil** – 520°F (270°C)

@@ -1,17 +1,6 @@
 ---
 publish: true
-cover:
-aliases:
-title:
-status:
-priority:
-scheduled:
 contexts: Recipe
-dateCreated:
-dateModified:
-completedDate:
-author:
-url:
 tags: 1
 made: false
 type: recipe
@@ -24,16 +13,17 @@ legacy_folder: Cooking/Mexican
 meal_type: Ingredient
 cuisine: Mexican
 main_ingredient: Pork
-prep_time:
-cook_time:
+prep_time: 35 mins
+cook_time: 10 mins
+advance_prep: 24 hrs refrigerate
+times_estimated: true
 servings: 1
-yield: ""
 generated: true
 generated_from: "Cooking/Recipes/Chorizo Taluco.md"
+created: 2026-12-19T17:18:07.000Z
+modified: 2026-06-27T09:39:30-07:00
 ---
-
 # Chorizo Taluco
-
 > **Quick Summary:** This is a classic recipe for homemade Mexican chorizo, a flavorful and spicy ground pork sausage seasoned with a rich red chile paste.
 
 > **Source:** Traditional

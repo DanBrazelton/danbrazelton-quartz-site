@@ -1,17 +1,6 @@
 ---
 publish: true
-cover:
-aliases:
-title:
-status:
-priority:
-scheduled:
 contexts: Recipe
-dateCreated:
-dateModified:
-completedDate:
-author:
-url:
 tags: 1
 made: false
 type: recipe
@@ -24,16 +13,16 @@ legacy_folder: Cooking/Cajun
 meal_type: Dinner
 cuisine: Cajun/Creole
 main_ingredient: Rice
-prep_time:
-cook_time:
+prep_time: 30 mins
+cook_time: 180 mins
+times_estimated: true
 servings: 1
-yield: ""
 generated: true
 generated_from: "Cooking/Recipes/Jambalaya.md"
+created: 2026-12-19T17:18:07.000Z
+modified: 2026-06-27T09:39:30-07:00
 ---
-
 # Jambalaya
-
 > **Quick Summary:** A rich and savory jambalaya-style rice dish built from a homemade stock using roasted chicken, smoked sausage, and the holy trinity of Cajun cooking.
 > **Source:** Traditional
 

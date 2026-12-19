@@ -1,17 +1,6 @@
 ---
 publish: true
-cover:
-aliases:
-title:
-status:
-priority:
-scheduled:
 contexts: Recipe
-dateCreated:
-dateModified:
-completedDate:
-author:
-url:
 tags: 1
 made: false
 type: recipe
@@ -24,16 +13,16 @@ legacy_folder: Cooking/Fish
 meal_type: Dinner
 cuisine: Italian
 main_ingredient: Seafood
-prep_time:
-cook_time:
+prep_time: 20 mins
+cook_time: 20 mins
+times_estimated: true
 servings: 1
-yield: ""
 generated: true
 generated_from: "Cooking/Recipes/Cod Arrancanato.md"
+created: 2026-12-19T17:18:07.000Z
+modified: 2026-06-27T09:39:30-07:00
 ---
-
 # Cod Arrancanato
-
 > **Quick Summary:** This is a classic Italian baked cod dish featuring a flavorful crust of breadcrumbs, raisins, and pine nuts.
 > **Source:** Traditional
 

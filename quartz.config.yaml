@@ -1,4 +1,5 @@
 # yaml-language-server: $schema=./quartz/plugins/quartz-plugins.schema.json
+# Owned by git. Quartz Syncer was retired 2026-12-19 and no longer writes this file: edit it here and push.
 configuration:
   pageTitle: Dan Brazelton
   pageTitleSuffix: ""

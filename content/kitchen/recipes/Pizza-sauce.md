@@ -1,11 +1,28 @@
 ---
 publish: true
+contexts: Recipe
+tags: 1
+made: false
+type: recipe
+in_rotation: true
+context: Home
+have_cooked: false
+rating: 4
+has_recipe: true
+legacy_folder: Cooking/Italian
+meal_type: Sauce
+cuisine: Italian
+main_ingredient: Produce/Veg
+prep_time: 5 mins
+cook_time: 25 mins
+times_estimated: true
+servings: 1
+generated: true
+generated_from: "Cooking/Recipes/Pizza sauce.md"
 created: 2026-06-25T13:40:43.082Z
 modified: 2026-09-21T23:38:57.628Z
 ---
-
 # Pizza sauce
-
 > **Quick Summary:** A simple and flavorful pizza sauce made from tomato puree, fresh garlic, and a classic blend of Italian herbs.
 > **Source:** Traditional
 

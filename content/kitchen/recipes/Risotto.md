@@ -1,18 +1,7 @@
 ---
 publish: true
-cover:
-aliases:
-title:
-status:
-priority:
-scheduled:
 contexts: Recipe
-dateCreated:
-dateModified:
-completedDate:
 tags: 1
-created: 2019-03-29T13:00:00.000-04:00
-author:
 url: https://www.bonappetit.com/recipe/bas-best-risotto
 made: false
 type: recipe
@@ -25,16 +14,16 @@ legacy_folder: Cooking/Italian
 meal_type: Dinner
 cuisine: Italian
 main_ingredient: Rice
-prep_time:
-cook_time:
+prep_time: 15 mins
+cook_time: 45 mins
+times_estimated: true
 servings: 1
-yield: ""
 generated: true
 generated_from: "Cooking/Recipes/Risotto.md"
+created: 2019-03-29T13:00:00.000-04:00
+modified: 2026-06-27T09:39:30-07:00
 ---
-
 # Risotto
-
 > **Quick Summary:** A classic, creamy risotto that serves as a perfect base for various seasonal toppings or can be enjoyed simply on its own.
 
 > **Source:** [Bon Appétit](https://www.bonappetit.com/recipe/bas-best-risotto)

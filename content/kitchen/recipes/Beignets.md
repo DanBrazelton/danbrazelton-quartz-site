@@ -10,11 +10,10 @@ cuisine:
 main_ingredient:
   - Sourdough Starter
   - Flour
-prep_time: 10 minutes
-cook_time: 20 minutes
+prep_time: 10 mins
+cook_time: 20 mins
 servings: 6
 yield: 24 Beignets
-rating: 
 tags:
   - sourdough
   - pastry
@@ -25,9 +24,12 @@ has_recipe: true
 have_cooked: false
 generated: true
 generated_from: "Cooking/Recipes/Beignets.md"
+created: 2026-12-19T17:18:07.000Z
+modified: 2026-06-27T09:39:30-07:00
 ---
 
 # 🍳 Sourdough Beignets
+
 
 > **Quick Summary:** Warm, pillowy pockets of fried dough made with an enriched sourdough base, puffed to golden perfection and showered in powdered sugar. They are crisp on the outside, light and soft on the inside.
 > **Base Yield:** 24 Beignets

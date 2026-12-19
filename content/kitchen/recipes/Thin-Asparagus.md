@@ -1,23 +1,18 @@
 ---
 publish: true
 type: recipe
-meal_type: 
-cuisine: 
-main_ingredient: 
-prep_time: 
-cook_time: 
-rating: 
-tags: 
-source: 
+prep_time: 5 mins
+cook_time: 15 mins
+times_estimated: true
 in_rotation: false
 has_recipe: false
 have_cooked: false
 generated: true
 generated_from: "Cooking/Recipes/Thin Asparagus.md"
+created: 2026-12-19T17:18:07.000Z
+modified: 2026-06-27T09:39:30-07:00
 ---
-
 # Thin Asparagus
-
 > **Quick Summary:** Thin asparagus spears are tossed with olive oil, salt, and pepper, then roasted to tender-crisp perfection.
 > **Source:** Traditional
 

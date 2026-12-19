@@ -1,17 +1,7 @@
 ---
 publish: true
-cover:
-aliases:
-title:
-status:
-priority:
-scheduled:
 contexts: Recipe
-dateCreated:
-dateModified:
-completedDate:
 tags: 1
-created:
 author: Claire Saffitz
 url: https://cooking.nytimes.com/recipes/1023636-pommes-boulangere
 made: false
@@ -25,16 +15,16 @@ legacy_folder: Cooking/Potatoes
 meal_type: Side
 cuisine: French
 main_ingredient: Produce/Veg
-prep_time:
-cook_time:
+prep_time: 35 mins
+cook_time: 180 mins
+times_estimated: true
 servings: 1
-yield: ""
 generated: true
 generated_from: "Cooking/Recipes/Pommes Boulangère.md"
+created: 2026-12-19T17:18:07.000Z
+modified: 2026-06-27T09:39:30-07:00
 ---
-
 # Pommes Boulangère
-
 > **Quick Summary:** A classic French potato casserole layered with caramelized onions and baked in a rich stock until tender and sliceable.
 > **Source:** Claire Saffitz
 

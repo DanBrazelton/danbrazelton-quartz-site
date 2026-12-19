@@ -1,18 +1,7 @@
 ---
 publish: true
-cover:
-aliases:
-title:
-status:
-priority:
-scheduled:
 contexts: Recipe
-dateCreated:
-dateModified:
-completedDate:
 tags: 1
-created: 2015-08-14T03:30:00.000-04:00
-author:
 url: https://www.seriouseats.com/the-food-lab-all-american-meatloaf-excerpt-recipe
 made: false
 type: recipe
@@ -25,16 +14,16 @@ legacy_folder: Cooking/Comfort Food
 meal_type: Dinner
 cuisine: American
 main_ingredient: Beef
-prep_time:
-cook_time:
+prep_time: 40 mins
+cook_time: 115 mins
+times_estimated: true
 servings: 1
-yield: ""
 generated: true
 generated_from: "Cooking/Recipes/Meatloaf.md"
+created: 2015-08-14T03:30:00.000-04:00
+modified: 2026-06-27T09:39:30-07:00
 ---
-
 # Meatloaf
-
 > **Quick Summary:** This recipe creates a deeply meaty, moist, and tender meatloaf that holds its shape perfectly, finished with a classic sweet and tangy glaze.
 
 > **Source:** The Food Lab

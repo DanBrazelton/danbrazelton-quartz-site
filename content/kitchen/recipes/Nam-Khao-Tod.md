@@ -1,18 +1,7 @@
 ---
 publish: true
-cover:
-aliases:
-title:
-status:
-priority:
-scheduled:
 contexts: Recipe
-dateCreated:
-dateModified:
-completedDate:
 tags: 1
-created: 2015-09-12T10:00:00.000Z
-author:
 url: https://www.latimes.com/recipe/nam-khao-tod
 made: false
 type: recipe
@@ -25,16 +14,17 @@ legacy_folder: Cooking/Spice Blends
 meal_type: Dinner
 cuisine: Asian
 main_ingredient: Rice
-prep_time:
-cook_time:
+prep_time: 30 mins
+cook_time: 35 mins
+advance_prep: 1 hr cool cooked rice
+times_estimated: true
 servings: 1
-yield: ""
 generated: true
 generated_from: "Cooking/Recipes/Nam Khao Tod.md"
+created: 2015-09-12T10:00:00.000Z
+modified: 2026-12-19T17:18:07.000Z
 ---
-
 # Nam Khao Tod
-
 > **Quick Summary:** This classic Lao dish features crispy fried rice balls crumbled and mixed with cured pork, herbs, coconut, and peanuts for a crunchy and flavorful lettuce wrap experience.
 > **Source:** Saeng Douangdara
 
@@ -58,7 +48,6 @@ Add the diced @cured pork{1%cup}, @pork skin{1%cup}, diced @cilantro{½%cup}, di
 
 Garnish with @fried chili{} then eat it as a @lettuce{} wrap.
 ```
-
----
+-----
 
 ## Notes

@@ -1,24 +1,10 @@
 ---
 publish: true
-cover:
-aliases:
-status:
-priority:
-scheduled:
 contexts: Recipe
-dateCreated:
-dateModified:
-completedDate:
-author:
-url:
 id: 08efcce6-ec3e-4205-bfc5-66ec035b7092
 title: Crepe
 tags:
   - 1
-source: ""
-source_title: ""
-source_description: ""
-source_image_url: ""
 created_date: 2023-08-08
 modified_date: 2023-08-08
 made: false
@@ -32,16 +18,17 @@ legacy_folder: Cooking/🥞jentacular
 meal_type: Breakfast
 cuisine: French
 main_ingredient: Wheat
-prep_time:
-cook_time:
+prep_time: 10 mins
+cook_time: 30 mins
+advance_prep: 2 hrs rest batter
+times_estimated: true
 servings: 20
-yield: ""
 generated: true
 generated_from: "Cooking/Recipes/Crepe.md"
+created: 2023-08-08
+modified: 2026-06-27T09:39:30-07:00
 ---
-
 # Crepe
-
 > **Quick Summary:** A simple and classic crepe recipe made by blending a smooth batter that is then pan-fried into thin, delicate pancakes.
 
 > **Source:** Traditional

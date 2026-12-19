@@ -1,24 +1,10 @@
 ---
 publish: true
-cover:
-aliases:
-status:
-priority:
-scheduled:
 contexts: Recipe
-dateCreated:
-dateModified:
-completedDate:
-author:
-url:
 id: acf85050-bb6a-425b-8491-cfb0c5281253
 title: Sugar Cookies
 tags:
   - 1
-source: ""
-source_title: ""
-source_description: ""
-source_image_url: ""
 created_date: 2023-08-08
 modified_date: 2023-08-08
 made: false
@@ -32,18 +18,19 @@ legacy_folder: Cooking/Dessert
 meal_type: Dessert
 cuisine: American
 main_ingredient: Wheat
-prep_time:
-cook_time:
+prep_time: 45 mins
+cook_time: 45 mins
+advance_prep: 2 hrs chill dough
+times_estimated: true
 servings: 1
-yield: ""
 generated: true
 generated_from: "Cooking/Recipes/Sugar Cookies.md"
+created: 2023-08-08
+modified: 2026-06-27T09:39:30-07:00
 ---
-
 # Sugar Cookies
-
 > **Quick Summary:** A classic, versatile sugar cookie recipe perfect for cutting into shapes and decorating.
-> **Source:**
+> **Source:** 
 
 ```cooklang
 >> servings: 2

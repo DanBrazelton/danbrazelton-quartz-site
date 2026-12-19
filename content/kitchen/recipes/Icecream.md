@@ -1,17 +1,6 @@
 ---
 publish: true
-cover:
-aliases:
-title:
-status:
-priority:
-scheduled:
 contexts: Recipe
-dateCreated:
-dateModified:
-completedDate:
-author:
-url:
 tags: 1
 made: false
 type: recipe
@@ -24,16 +13,17 @@ legacy_folder: Cooking/Dessert
 meal_type: Dessert
 cuisine: American
 main_ingredient: Dairy
-prep_time:
-cook_time:
+prep_time: 20 mins
+cook_time: 45 mins
+advance_prep: 4+ hrs chill custard (2 hrs) and freeze (2 hrs)
+times_estimated: true
 servings: 1
-yield: ""
 generated: true
 generated_from: "Cooking/Recipes/Icecream.md"
+created: 2026-12-19T17:18:07.000Z
+modified: 2026-06-27T09:39:30-07:00
 ---
-
 # Icecream
-
 > **Quick Summary:** This recipe creates a rich, custard-based chocolate ice cream using Ghirardelli semi-sweet chocolate, perfect for a Cuisinart ice cream maker.
 > **Source:** Ghirardelli & Cuisinart
 

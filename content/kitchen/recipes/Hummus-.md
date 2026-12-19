@@ -1,24 +1,10 @@
 ---
 publish: true
-cover:
-aliases:
-status:
-priority:
-scheduled:
 contexts: Recipe
-dateCreated:
-dateModified:
-completedDate:
-author:
-url:
 id: 837e3e26-d99f-4ad8-931e-ec820b241f32
 title: "Hummus "
 tags:
   - 1
-source: ""
-source_title: ""
-source_description: ""
-source_image_url: ""
 created_date: 2023-08-09
 modified_date: 2023-08-12
 made: false
@@ -32,16 +18,17 @@ legacy_folder: Cooking/MiddleEastern
 meal_type: Sauce
 cuisine: Middle Eastern
 main_ingredient: Bean
-prep_time:
-cook_time:
+prep_time: 15 mins
+cook_time: 40 mins
+advance_prep: 8+ hrs soak chickpeas
+times_estimated: true
 servings: 1
-yield: ""
 generated: true
 generated_from: "Cooking/Recipes/Hummus .md"
+created: 2023-08-09
+modified: 2026-06-27T09:39:30-07:00
 ---
-
-# Hummus
-
+# Hummus 
 > **Quick Summary:** A classic and creamy Middle Eastern dip made from dried chickpeas, tahini, lemon, and garlic.
 > **Source:** Traditional
 

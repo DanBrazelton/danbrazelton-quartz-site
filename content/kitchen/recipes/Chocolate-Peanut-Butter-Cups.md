@@ -1,17 +1,6 @@
 ---
 publish: true
-cover:
-aliases:
-title:
-status:
-priority:
-scheduled:
 contexts: Recipe
-dateCreated:
-dateModified:
-completedDate:
-author:
-url:
 tags: 1
 made: false
 type: recipe
@@ -24,16 +13,16 @@ legacy_folder: Cooking/Confections
 meal_type: Dessert
 cuisine: American
 main_ingredient: Chocolate
-prep_time:
-cook_time:
+prep_time: 60 mins
+cook_time: 75 mins
+times_estimated: true
 servings: 1
-yield: ""
 generated: true
 generated_from: "Cooking/Recipes/Chocolate Peanut Butter Cups.md"
+created: 2026-12-19T17:18:07.000Z
+modified: 2026-06-27T09:39:30-07:00
 ---
-
 # Chocolate Peanut Butter Cups
-
 > **Quick Summary:** This gourmet recipe creates sophisticated peanut butter cups by making a cooked sugar syrup for the filling and tempering semisweet chocolate for a professional snap and shine.
 > **Source:** Claire Saffitz / Bon Appétit
 

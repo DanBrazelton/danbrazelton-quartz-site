@@ -1,17 +1,6 @@
 ---
 publish: true
-cover:
-aliases:
-title:
-status:
-priority:
-scheduled:
 contexts: Recipe
-dateCreated:
-dateModified:
-completedDate:
-created: 2012-11-30T07:10:37.000-05:00
-author:
 url: https://www.seriouseats.com/hummus-kawarma-lamb-with-lemon-sauce-from-jer
 made: false
 in_rotation: true
@@ -28,23 +17,22 @@ cuisine:
   - Middle Eastern
 main_ingredient:
   - Lamb
-prep_time: 40 minutes
-cook_time: 10 minutes
+prep_time: 40 mins
+cook_time: 10 mins
 tags:
   - ottolenghi
   - kawarma
   - hummus
 source: https://learningenglish.voanews.com/a/source-or-resource-/7356369.html
 servings: 1
-yield: ""
 generated: true
 generated_from: "Cooking/Recipes/Kawarma.md"
+created: 2012-11-30T07:10:37.000-05:00
+modified: 2026-12-19T17:18:07.000Z
 ---
-
 # Kawarma
-
 > **Quick Summary:** A luxurious Middle Eastern dish featuring creamy hummus topped with spiced, hand-chopped lamb and a zesty lemon sauce.
-> **Source:** Ottolenghi
+> **Source:** Ottolenghi Jerusalem
 
 ```cooklang
 >> servings: 2

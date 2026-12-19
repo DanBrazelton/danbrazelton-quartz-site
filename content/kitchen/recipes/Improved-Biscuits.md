@@ -10,23 +10,21 @@ main_ingredient:
   - Flour
 prep_time: 15 mins
 cook_time: 15 mins
-servings: 8
+servings: 4
 yield: 8 Biscuits
-rating: 
 tags:
   - baking
   - comfort-food
   - classic
-source: 
 in_rotation: true
 has_recipe: true
 have_cooked: false
 generated: true
 generated_from: "Cooking/Recipes/Improved Biscuits.md"
+created: 2026-12-19T17:18:07.000Z
+modified: 2026-06-27T09:39:30-07:00
 ---
-
 # Improved Biscuits
-
 > **Quick Summary:** These classic, flaky buttermilk biscuits are perfect for breakfast or as a side.
 > **Source:** Traditional
 

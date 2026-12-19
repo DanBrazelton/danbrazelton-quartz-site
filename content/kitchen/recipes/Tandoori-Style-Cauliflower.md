@@ -2,8 +2,6 @@
 publish: true
 tags:
   - recipe
-created: 2026-03-05T17:00:15.853-05:00
-author:
 url: https://www.bonappetit.com/recipe/tandoori-style-roasted-indian-cauliflower
 type: recipe
 in_rotation: true
@@ -15,15 +13,18 @@ legacy_folder: Cooking
 meal_type: Dinner
 cuisine: Indian
 main_ingredient: Produce/Veg
-prep_time:
-cook_time:
+prep_time: 15 mins
+cook_time: 50 mins
+times_estimated: true
 servings: 1
-yield: ""
 generated: true
 generated_from: "Cooking/Recipes/Tandoori-Style Cauliflower.md"
+created: 2026-03-05T17:00:15.853-05:00
+modified: 2026-06-27T09:39:30-07:00
 ---
 
 # Tandoori-Style Cauliflower
+
 
 > **Quick Summary:** This Indian-style tandoori cauliflower is coated in a spiced yogurt paste with garlic, ginger, and garam masala, then roasted until tender and caramelized.
 

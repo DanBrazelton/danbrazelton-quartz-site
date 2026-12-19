@@ -1,17 +1,6 @@
 ---
 publish: true
-cover:
-aliases:
-title:
-status:
-priority:
-scheduled:
 contexts: Recipe
-dateCreated:
-dateModified:
-completedDate:
-author:
-url:
 tags: 1
 made: false
 type: recipe
@@ -24,16 +13,16 @@ legacy_folder: Cooking/Fish
 meal_type: Dinner
 cuisine: Asian
 main_ingredient: Seafood
-prep_time:
-cook_time:
+prep_time: 15 mins
+cook_time: 40 mins
+times_estimated: true
 servings: 1
-yield: ""
 generated: true
 generated_from: "Cooking/Recipes/Vietnames Braised Catfish - Cá Kho.md"
+created: 2026-12-19T17:18:07.000Z
+modified: 2026-06-27T09:39:30-07:00
 ---
-
 # Vietnames Braised Catfish - Cá Kho
-
 > **Quick Summary:** A savory and caramelized Vietnamese dish featuring catfish filets braised in a flavorful sauce of fish sauce, soy sauce, and aromatics.
 > **Source:** Traditional
 

@@ -1,18 +1,36 @@
 ---
 publish: true
-created: 2016-12-23
-modified: 2026-08-23T14:08:54.759Z
 tags:
   - 1
+author: Maurizio Leo
+url: https://www.theperfectloaf.com/sourdough-cinnamon-rolls/
+contexts: Recipe
+type: recipe
+in_rotation: true
+context: Home
+have_cooked: false
+rating: 5
+has_recipe: true
+legacy_folder: Cooking
+meal_type: Breakfast
+cuisine: American
+main_ingredient: Wheat
+prep_time: 320 mins
+cook_time: 35 mins
+advance_prep: 2 hrs-overnight chill dough
+times_estimated: true
+servings: 6
+generated: true
+generated_from: "Cooking/Recipes/Sourdough Cinnamon Rolls.md"
+created: 2016-12-23
+modified: 2026-12-19T17:18:07.000Z
 ---
-
 # Sourdough Cinnamon Rolls
-
 > **Quick Summary:** These sourdough cinnamon rolls feature a tender, silky brioche dough filled with a warm, gooey brown sugar and cinnamon mixture.
 > **Source:** Maurizio Leo
 
 ```cooklang
->> servings: 2
+>> servings: 6
 -- Dough
 @all-purpose or bread flour{477%g}
 @milk, whole{133%g}

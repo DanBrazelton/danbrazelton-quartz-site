@@ -1,17 +1,6 @@
 ---
 publish: true
-cover:
-aliases:
-title:
-status:
-priority:
-scheduled:
 contexts: Recipe
-dateCreated:
-dateModified:
-completedDate:
-author:
-url:
 tags: 1
 made: false
 type: recipe
@@ -24,16 +13,16 @@ legacy_folder: Cooking/Biscuits
 meal_type: Dessert
 cuisine: American
 main_ingredient: Wheat
-prep_time:
-cook_time:
+prep_time: 15 mins
+cook_time: 15 mins
+times_estimated: true
 servings: 4
-yield: ""
 generated: true
 generated_from: "Cooking/Recipes/Biscuit Sweet.md"
+created: 2026-12-19T17:18:07.000Z
+modified: 2026-06-27T09:39:30-07:00
 ---
-
 # Biscuit Sweet
-
 > **Quick Summary:** A simple and classic recipe for sweet, fluffy biscuits made with buttermilk and a hint of sugar.
 > **Source:** Traditional
 

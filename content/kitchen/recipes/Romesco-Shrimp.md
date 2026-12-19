@@ -9,27 +9,25 @@ cuisine:
 main_ingredient:
   - Shrimp
   - Pasta
-prep_time: 20 minutes
-cook_time: 30 minutes
+prep_time: 20 mins
+cook_time: 30 mins
 servings: 4
 yield: 4 servings
-rating: 
 tags:
   - Seafood
   - Roasted-Peppers
   - Romesco
-source:
 in_rotation: true
 has_recipe: true
 have_cooked: false
 generated: true
 generated_from: "Cooking/Recipes/Romesco Shrimp.md"
+created: 2026-12-19T17:18:07.000Z
+modified: 2026-06-27T09:39:30-07:00
 ---
-
 # Romesco Shrimp
-
 > **Quick Summary:** A vibrant, smoky dish featuring a rich romesco sauce made from roasted sweet peppers, served over fresh pasta and topped with succulent seared shrimp.
-> **Source:**
+> **Source:** 
 
 ```cooklang
 >> servings: 4

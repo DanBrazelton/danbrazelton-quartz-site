@@ -1,17 +1,6 @@
 ---
 publish: true
-cover:
-aliases:
-title:
-status:
-priority:
-scheduled:
 contexts: Recipe
-dateCreated:
-dateModified:
-completedDate:
-author:
-url:
 tags: 1
 made: false
 type: recipe
@@ -24,16 +13,16 @@ legacy_folder: Cooking/Pasta
 meal_type: Dinner
 cuisine: Other
 main_ingredient: Pasta
-prep_time:
-cook_time:
+prep_time: 10 mins
+cook_time: 25 mins
+times_estimated: true
 servings: 1
-yield: ""
 generated: true
 generated_from: "Cooking/Recipes/Miso butter pasta.md"
+created: 2026-12-19T17:18:07.000Z
+modified: 2026-06-27T09:39:30-07:00
 ---
-
 # Miso butter pasta
-
 > **Quick Summary:** A simple and savory weeknight pasta dish featuring a rich sauce made from miso, butter, and garlic, tossed with sautéed shiitake mushrooms.
 > **Source:** https://jessicainthekitchen.com/
 

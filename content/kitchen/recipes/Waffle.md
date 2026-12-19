@@ -1,11 +1,30 @@
 ---
 publish: true
+contexts: Recipe
+tags: 1
+author: Maurizio Leo
+url: https://littlespoonfarm.com/sourdough-pancakes-waffles-recipe/
+made: false
+type: recipe
+in_rotation: true
+context: Home
+have_cooked: false
+rating: 4
+has_recipe: true
+legacy_folder: Cooking/🥞jentacular
+meal_type: Breakfast
+cuisine: American
+main_ingredient: Wheat
+prep_time: 10 mins
+cook_time: 15 mins
+times_estimated: true
+servings: 1
+generated: true
+generated_from: "Cooking/Recipes/Waffle.md"
 created: 2022-09-17T14:41:00+00:00
 modified: 2026-07-16T14:57:44.860Z
 ---
-
 # Waffle
-
 > **Quick Summary:** Easy, crispy, and fluffy golden waffles with a touch of tang from the added sourdough starter.
 > **Source:** Maurizio Leo
 

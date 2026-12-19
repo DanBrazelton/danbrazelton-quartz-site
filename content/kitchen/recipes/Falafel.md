@@ -1,24 +1,10 @@
 ---
 publish: true
-cover:
-aliases:
-status:
-priority:
-scheduled:
 contexts: Recipe
-dateCreated:
-dateModified:
-completedDate:
-author:
-url:
 id: 990790e3-0546-4d4a-9eb8-7a9753d6a904
 title: Falafel
 tags:
   - 1
-source: ""
-source_title: ""
-source_description: ""
-source_image_url: ""
 created_date: 2023-08-08
 modified_date: 2023-08-09
 made: false
@@ -32,16 +18,17 @@ legacy_folder: Cooking/MiddleEastern
 meal_type: Dinner
 cuisine: Middle Eastern
 main_ingredient: Bean
-prep_time:
-cook_time:
+prep_time: 25 mins
+cook_time: 20 mins
+advance_prep: overnight soak (12+ hrs), 1 hr chill
+times_estimated: true
 servings: 1
-yield: ""
 generated: true
 generated_from: "Cooking/Recipes/Falafel.md"
+created: 2023-08-08
+modified: 2026-06-27T09:39:30-07:00
 ---
-
 # Falafel
-
 > **Quick Summary:** These classic Middle Eastern fritters are made from ground chickpeas, fresh herbs, and spices, then deep-fried to golden-brown perfection.
 > **Source:** Traditional
 

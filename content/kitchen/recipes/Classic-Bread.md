@@ -1,17 +1,6 @@
 ---
 publish: true
-cover:
-aliases:
-title:
-status:
-priority:
-scheduled:
 contexts: Recipe
-dateCreated:
-dateModified:
-completedDate:
-author:
-url:
 tags: 1
 made: false
 type: recipe
@@ -24,15 +13,18 @@ legacy_folder: Cooking/Bread/Loafs
 meal_type: Bread
 cuisine: American
 main_ingredient: Wheat
-prep_time:
-cook_time:
+prep_time: 450 mins
+cook_time: 50 mins
+times_estimated: true
 servings: 1
-yield: ""
 generated: true
 generated_from: "Cooking/Recipes/Classic Bread.md"
+created: 2026-12-19T17:18:07.000Z
+modified: 2026-06-27T09:39:30-07:00
 ---
 
 # Classic Bread
+
 
 > **Quick Summary:** This is a classic sourdough-style bread recipe that involves mixing a starter, multiple folding stages, and a long fermentation period to develop flavor and structure.
 

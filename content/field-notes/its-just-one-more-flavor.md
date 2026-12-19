@@ -1,11 +1,11 @@
 ---
-publish: true
 title: It's Just One More Flavor
-created: 2026-10-04T03:43:31.553Z
-modified: 2026-10-04T16:39:09.036Z
+publish: true
 tags:
   - operations
   - leadership
+created: 2026-10-04T03:43:31.553Z
+modified: 2026-10-04T16:39:09.036Z
 ---
 
 # It's Just One More Flavor

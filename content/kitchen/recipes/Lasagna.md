@@ -1,17 +1,6 @@
 ---
 publish: true
-cover:
-aliases:
-title:
-status:
-priority:
-scheduled:
 contexts: Recipe
-dateCreated:
-dateModified:
-completedDate:
-author:
-url:
 tags: 1
 made: false
 type: recipe
@@ -24,16 +13,13 @@ legacy_folder: Cooking/Pasta
 meal_type: Dinner
 cuisine: Italian
 main_ingredient: Pasta
-prep_time:
-cook_time:
 servings: 1
-yield: ""
 generated: true
 generated_from: "Cooking/Recipes/Lasagna.md"
+created: 2026-12-19T17:18:07.000Z
+modified: 2026-06-27T09:39:30-07:00
 ---
-
 # Lasagna
-
 > **Quick Summary:** This recipe outlines the simple steps for making fresh pasta dough, the foundational element for a classic lasagna.
 > **Source:** Traditional
 

@@ -4,20 +4,20 @@ type: recipe
 meal_type: Sauce
 cuisine: Chinese
 main_ingredient: Spices
-prep_time: 
-cook_time: 
+prep_time: 10 mins
+cook_time: 65 mins
+times_estimated: true
 servings: 2
 yield: 2 Cups
-rating: 
 tags: []
-source: 
 in_rotation: false
 has_recipe: false
 have_cooked: false
 generated: true
 generated_from: "Cooking/Recipes/Lushui.md"
+created: 2026-12-19T17:18:07.000Z
+modified: 2026-06-27T09:39:30-07:00
 ---
-
 **Lushui Ingredients:**
 
 | **English Name**         | **Chinese Characters** | **Phonetic (Pinyin)** | **Best Substitute(s)**                 | **Amount (Metric)** |
@@ -35,8 +35,8 @@ generated_from: "Cooking/Recipes/Lushui.md"
 | **Dried Tangerine Peel** | 陈皮                     | _Chén pí_             | Fresh orange peel (withered overnight) | 1 peel (soaked)     |
 | **Liquorice Root**       | 甘草                     | _Gān cǎo_             | Omit entirely if unavailable           | 8 slices            |
 |                          |                        |                       |                                        |                     |
-
 # Lushui
+
 
 > **Quick Summary:** Lushui is a fragrant Chinese master stock used for braising and poaching, which develops more complex flavor with each reuse.
 > **Source:** Traditional

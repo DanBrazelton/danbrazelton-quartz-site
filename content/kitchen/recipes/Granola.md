@@ -1,24 +1,10 @@
 ---
 publish: true
-cover:
-aliases:
-status:
-priority:
-scheduled:
 contexts: Recipe
-dateCreated:
-dateModified:
-completedDate:
-author:
-url:
 id: fd40cc80-0ff9-4d98-bf57-92cf32a5705b
 title: Granola
 tags:
   - 1
-source: ""
-source_title: ""
-source_description: ""
-source_image_url: ""
 created_date: 2023-08-08
 modified_date: 2023-08-08
 made: false
@@ -32,16 +18,16 @@ legacy_folder: Cooking/🥞jentacular
 meal_type: Breakfast
 cuisine: American
 main_ingredient: Produce/Veg
-prep_time:
-cook_time:
+prep_time: 10 mins
+cook_time: 40 mins
+times_estimated: true
 servings: 1
-yield: ""
 generated: true
 generated_from: "Cooking/Recipes/Granola.md"
+created: 2023-08-08
+modified: 2026-06-27T09:39:30-07:00
 ---
-
 # Granola
-
 > **Quick Summary:** This is a classic baked granola featuring rolled oats, almonds, and coconut, sweetened with honey and finished with raisins.
 > **Source:** Traditional
 

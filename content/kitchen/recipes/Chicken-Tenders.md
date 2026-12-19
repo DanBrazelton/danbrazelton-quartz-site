@@ -10,16 +10,17 @@ legacy_folder: Cooking/Chicken
 meal_type: Dinner
 cuisine: American
 main_ingredient: Poultry
-prep_time:
-cook_time:
+prep_time: 20 mins
+cook_time: 15 mins
+advance_prep: 1 hr-overnight buttermilk marinade
+times_estimated: true
 servings: 1
-yield: ""
 generated: true
 generated_from: "Cooking/Recipes/Chicken Tenders.md"
+created: 2026-12-19T17:18:07.000Z
+modified: 2026-06-27T09:39:30-07:00
 ---
-
 # Chicken Tenders
-
 > **Quick Summary:** Classic, double-dredged fried chicken tenders featuring a buttermilk marinade and a savory spice blend for an extra crispy result.
 > **Source:** Unknown
 

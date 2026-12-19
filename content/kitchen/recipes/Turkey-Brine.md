@@ -1,24 +1,10 @@
 ---
 publish: true
-cover:
-aliases:
-status:
-priority:
-scheduled:
 contexts: Recipe
-dateCreated:
-dateModified:
-completedDate:
-author:
-url:
 id: c691d432-7909-431f-b9b9-78572cdd065e
 title: "Turkey Brine\t"
 tags:
   - 1
-source: ""
-source_title: ""
-source_description: ""
-source_image_url: ""
 created_date: 2023-08-09
 modified_date: 2023-08-09
 made: false
@@ -29,16 +15,19 @@ have_cooked: false
 rating: 0
 has_recipe: true
 servings: 1
-yield: ""
 meal_type: Component
 cuisine: American
 main_ingredient: Turkey
+prep_time: 20 mins
+cook_time: 10 mins
+advance_prep: 12-24 hrs brine; cool brine fully first
+times_estimated: true
 generated: true
 generated_from: "Cooking/Recipes/Turkey Brine.md"
+created: 2023-08-09
+modified: 2026-06-27T09:39:30-07:00
 ---
-
 # Turkey Brine
-
 > **Quick Summary:** A simple yet flavorful brine using citrus, herbs, and aromatics to ensure a moist and delicious turkey.
 > **Source:** Traditional
 

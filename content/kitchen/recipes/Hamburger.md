@@ -8,20 +8,21 @@ prep_time: 15 mins
 cook_time: 10 mins
 servings: 4
 yield: 4 Burgers
-rating: 
 tags:
   - frying
   - comfort-food
   - classic
-url: 
 in_rotation: true
 has_recipe: true
 have_cooked: false
 generated: true
 generated_from: "Cooking/Recipes/Hamburger.md"
+created: 2026-12-19T17:18:07.000Z
+modified: 2026-06-27T09:39:30-07:00
 ---
 
 # Hamburger
+
 
 > **Quick Summary:** A classic American cheeseburger — well-seasoned 80/20 beef patties with a deep seared crust, melted cheese, and toasted buttered buns.
 > **Source:** Traditional

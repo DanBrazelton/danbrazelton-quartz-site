@@ -10,16 +10,16 @@ legacy_folder: Cooking/Italian
 meal_type: Dinner
 cuisine: Italian
 main_ingredient: Pork
-prep_time:
-cook_time:
+prep_time: 10 mins
+cook_time: 80 mins
+times_estimated: true
 servings: 1
-yield: ""
 generated: true
 generated_from: "Cooking/Recipes/Sugo.md"
+created: 2026-12-19T17:18:07.000Z
+modified: 2026-06-27T09:39:30-07:00
 ---
-
 # Sugo
-
 > **Quick Summary:** A classic, slow-simmered Italian tomato sauce that forms the rich and flavorful base for countless pasta dishes.
 > **Source:** Traditional
 

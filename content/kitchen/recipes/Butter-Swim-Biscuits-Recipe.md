@@ -2,26 +2,24 @@
 publish: true
 tags:
   - recipe
-created: 2024-07-05T11:00:00+00:00
-author:
 url: https://grandbaby-cakes.com/butter-swim-biscuits/
 type: recipe
 legacy_folder: Cooking/Biscuits
 meal_type: Breakfast
 cuisine: American
 main_ingredient: Wheat
-prep_time:
-cook_time:
+prep_time: 10 mins
+cook_time: 25 mins
+times_estimated: true
 in_rotation: true
 rating: 1
 servings: 1
-yield: ""
 generated: true
 generated_from: "Cooking/Recipes/Butter Swim Biscuits Recipe.md"
+created: 2024-07-05T11:00:00+00:00
+modified: 2026-06-27T09:39:30-07:00
 ---
-
 # Butter Swim Biscuits Recipe
-
 > **Quick Summary:** This quick and easy butter swim biscuits recipe requires no kneading or rolling and results in irresistible, golden-brown biscuits.
 
 > **Source:** https://grandbaby-cakes.com/butter-swim-biscuits/

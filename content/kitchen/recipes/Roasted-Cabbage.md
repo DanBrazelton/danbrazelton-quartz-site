@@ -1,18 +1,8 @@
 ---
 publish: true
-cover:
-aliases:
-title:
-status:
-priority:
-scheduled:
 contexts: Recipe
-dateCreated:
-dateModified:
-completedDate:
 tags:
   - 1
-created: 2024-11-27T07:30:00+00:00
 author: Jenné Claiborne
 url: https://sweetpotatosoul.com/tender-roasted-cabbage/
 made: false
@@ -26,16 +16,16 @@ legacy_folder: Cooking/Veggies
 meal_type: Side
 cuisine: American
 main_ingredient: Produce/Veg
-prep_time:
-cook_time:
+prep_time: 10 mins
+cook_time: 40 mins
+times_estimated: true
 servings: 1
-yield: ""
 generated: true
 generated_from: "Cooking/Recipes/Roasted Cabbage.md"
+created: 2024-11-27T07:30:00+00:00
+modified: 2026-06-27T09:39:30-07:00
 ---
-
 # Roasted Cabbage
-
 > **Quick Summary:** Simple and flavorful roasted cabbage wedges seasoned with Za'atar and garlic, cooked until tender with crispy edges.
 > **Source:** Jenné Claiborne
 

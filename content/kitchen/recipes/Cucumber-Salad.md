@@ -1,19 +1,8 @@
 ---
 publish: true
-cover:
-aliases:
-title:
-status:
-priority:
-scheduled:
 contexts: Recipe
-dateCreated:
-dateModified:
-completedDate:
 tags:
   - 1
-created: 2014-06-17T01:58:17+00:00
-author:
 url: https://www.hungryhuy.com/sunomono-japanese-cucumber-salad-recipe/
 made: false
 type: recipe
@@ -26,16 +15,17 @@ legacy_folder: Cooking
 meal_type: Dinner
 cuisine: Middle Eastern
 main_ingredient: Produce/Veg
-prep_time:
-cook_time:
+prep_time: 20 mins
+cook_time: 0 mins
+advance_prep: 1 hr marinate
+times_estimated: true
 servings: 1
-yield: ""
 generated: true
 generated_from: "Cooking/Recipes/Cucumber Salad.md"
+created: 2014-06-17T01:58:17+00:00
+modified: 2026-06-27T09:39:30-07:00
 ---
-
 # Cucumber Salad
-
 > **Quick Summary:** This is a quick and easy Japanese-style cucumber salad that is light, crispy, and refreshing.
 > **Source:** https://www.hungryhuy.com/sunomono-japanese-cucumber-salad-recipe/
 

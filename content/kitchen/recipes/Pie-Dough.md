@@ -1,24 +1,10 @@
 ---
 publish: true
-cover:
-aliases:
-status:
-priority:
-scheduled:
 contexts: Recipe
-dateCreated:
-dateModified:
-completedDate:
-author:
-url:
 id: 94c266cd-cc47-4431-a3dc-b4bf9abbebe9
 title: Pie Dough
 tags:
   - 1
-source: ""
-source_title: ""
-source_description: ""
-source_image_url: ""
 created_date: 2023-08-08
 modified_date: 2023-08-08
 made: false
@@ -32,16 +18,16 @@ legacy_folder: Cooking/Dessert
 meal_type: Ingredient
 cuisine: American
 main_ingredient: Wheat
-prep_time:
-cook_time:
+prep_time: 45 mins
+cook_time: 0 mins
+times_estimated: true
 servings: 1
-yield: ""
 generated: true
 generated_from: "Cooking/Recipes/Pie Dough.md"
+created: 2023-08-08
+modified: 2026-06-27T09:39:30-07:00
 ---
-
 # Pie Dough
-
 > **Quick Summary:** This recipe creates a simple and versatile all-butter pie dough, perfect for both sweet and savory pies.
 
 > **Source:** Traditional

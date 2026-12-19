@@ -1,17 +1,6 @@
 ---
 publish: true
-cover:
-aliases:
-title:
-status:
-priority:
-scheduled:
 contexts: Recipe
-dateCreated:
-dateModified:
-completedDate:
-author:
-url:
 tags: 1
 made: false
 type: recipe
@@ -24,16 +13,17 @@ legacy_folder: Cooking/Fish
 meal_type: Dinner
 cuisine: Asian
 main_ingredient: Seafood
-prep_time:
-cook_time:
+prep_time: 20 mins
+cook_time: 15 mins
+advance_prep: 4 days marinate
+times_estimated: true
 servings: 1
-yield: ""
 generated: true
 generated_from: "Cooking/Recipes/Miso Cod.md"
+created: 2026-12-19T17:18:07.000Z
+modified: 2026-06-27T09:39:30-07:00
 ---
-
 # Miso Cod
-
 > **Quick Summary:** This recipe features black cod fillets marinated for several days in a sweet and savory mixture of miso, sake, and mirin, then broiled to a perfect caramelization.
 > **Source:** Chef Nobu Matsuhisa
 

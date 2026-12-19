@@ -7,9 +7,9 @@ cuisine:
   - American
 main_ingredient:
   - Duck
-prep_time: 4-12 hours (marinate)
+prep_time: 10 mins
 cook_time: 15 mins
-rating:
+advance_prep: 4-12 hrs marinate
 tags:
   - farm-to-table
   - restaurant-remake
@@ -18,14 +18,14 @@ in_rotation: true
 has_recipe: true
 have_cooked: true
 servings: 1
-yield: ""
+times_estimated: true
 generated: true
 generated_from: "Cooking/Recipes/Cumin and Cinnamon Crusted Duck Breast.md"
+created: 2026-12-19T17:18:07.000Z
+modified: 2026-12-19T17:18:07.000Z
 ---
-
 # Cumin and Cinnamon Crusted Duck Breast
-
-> **Quick Summary:** This signature dish from the pioneering farm-to-table restaurant _Home_ uses a long dry-cure and a cold-pan start to create an incredibly crisp skin and savory, spice-infused meat.
+> **Quick Summary:** This signature dish from the pioneering farm-to-table restaurant *Home* uses a long dry-cure and a cold-pan start to create an incredibly crisp skin and savory, spice-infused meat.
 > **Source:** Home Restaurant (David Page & Barbara Shinn)
 
 ```cooklang

@@ -1,18 +1,8 @@
 ---
 publish: true
-cover:
-aliases:
-title:
-status:
-priority:
-scheduled:
 contexts: Recipe
-dateCreated:
-dateModified:
-completedDate:
 tags:
   - 1
-created: 2013-10-25
 author: Pailin Chongchitnant
 url: https://hot-thai-kitchen.com/panang-curry/
 made: false
@@ -26,16 +16,16 @@ legacy_folder: Cooking
 meal_type: Dinner
 cuisine: Asian
 main_ingredient: Pork
-prep_time:
-cook_time:
+prep_time: 20 mins
+cook_time: 30 mins
+times_estimated: true
 servings: 1
-yield: ""
 generated: true
 generated_from: "Cooking/Recipes/Panang Curry.md"
+created: 2013-10-25
+modified: 2026-06-27T09:39:30-07:00
 ---
-
 # Panang Curry
-
 > **Quick Summary:** This recipe provides instructions for an authentic Thai Panang curry with pork, including options for making the curry paste from scratch or semi-homemade.
 > **Source:** Pailin Chongchitnant
 

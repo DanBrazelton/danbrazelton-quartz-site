@@ -4,22 +4,21 @@ type: recipe
 meal_type: Appetizer
 cuisine: French
 main_ingredient: Pork
-prep_time: 
-cook_time: 
+prep_time: 25 mins
+cook_time: 290 mins
+advance_prep: 4 hrs-overnight salt pork; 24 hrs chill to meld
+times_estimated: true
 servings: 1
-yield: 
-rating: 
 tags: []
-source: 
 in_rotation: false
 has_recipe: false
 have_cooked: false
 generated: true
 generated_from: "Cooking/Recipes/Rillettes.md"
+created: 2026-12-19T17:18:07.000Z
+modified: 2026-06-27T09:39:30-07:00
 ---
-
 # Rillettes
-
 > **Quick Summary:** A rustic French spread made by slow-cooking pork until tender, then shredding it and preserving it in its own fat.
 > **Source:** Traditional
 

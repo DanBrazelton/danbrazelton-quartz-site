@@ -1,24 +1,10 @@
 ---
 publish: true
-cover:
-aliases:
-status:
-priority:
-scheduled:
 contexts: Recipe
-dateCreated:
-dateModified:
-completedDate:
-author:
-url:
 id: 4d76594f-67c7-48ba-82d9-6038d4882ac7
 title: Salmon Cake
 tags:
   - 1
-source: ""
-source_title: ""
-source_description: ""
-source_image_url: ""
 created_date: 2023-08-08
 modified_date: 2023-08-08
 made: false
@@ -32,16 +18,16 @@ legacy_folder: Cooking/Fish
 meal_type: Appetizer
 cuisine: American
 main_ingredient: Seafood
-prep_time:
-cook_time:
+prep_time: 15 mins
+cook_time: 10 mins
+times_estimated: true
 servings: 1
-yield: ""
 generated: true
 generated_from: "Cooking/Recipes/Salmon Cake.md"
+created: 2023-08-08
+modified: 2026-06-27T09:39:30-07:00
 ---
-
 # Salmon Cake
-
 > **Quick Summary:** Simple and savory salmon patties are pan-fried until golden brown for a quick and easy meal.
 > **Source:** Traditional
 

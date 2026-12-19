@@ -1,17 +1,6 @@
 ---
 publish: true
-cover:
-aliases:
-title:
-status:
-priority:
-scheduled:
 contexts: Recipe
-dateCreated:
-dateModified:
-completedDate:
-author:
-url:
 tags: 1
 made: false
 type: recipe
@@ -24,16 +13,16 @@ legacy_folder: Cooking/Chicken
 meal_type: Dinner
 cuisine: Middle Eastern
 main_ingredient: Poultry
-prep_time:
-cook_time:
+prep_time: 15 mins
+cook_time: 75 mins
+times_estimated: true
 servings: 1
-yield: ""
 generated: true
 generated_from: "Cooking/Recipes/Chicken Cardamom.md"
+created: 2026-12-19T17:18:07.000Z
+modified: 2026-06-27T09:39:30-07:00
 ---
-
 # Chicken Cardamom
-
 > **Quick Summary:** This one-pot dish features seared chicken thighs and basmati rice cooked together with aromatic spices like cardamom, cinnamon, and cloves, finished with fresh herbs and sweet barberries.
 > **Source:** Traditional
 

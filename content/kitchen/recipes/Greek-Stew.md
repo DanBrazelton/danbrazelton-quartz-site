@@ -1,17 +1,6 @@
 ---
 publish: true
-cover:
-aliases:
-title:
-status:
-priority:
-scheduled:
 contexts: Recipe
-dateCreated:
-dateModified:
-completedDate:
-author:
-url:
 tags: 1
 made: false
 type: recipe
@@ -24,16 +13,16 @@ legacy_folder: Cooking/Fish
 meal_type: Dinner
 cuisine: Greek/Med
 main_ingredient: Seafood
-prep_time:
-cook_time:
+prep_time: 25 mins
+cook_time: 45 mins
+times_estimated: true
 servings: 1
-yield: ""
 generated: true
 generated_from: "Cooking/Recipes/Greek Stew.md"
+created: 2026-12-19T17:18:07.000Z
+modified: 2026-06-27T09:39:30-07:00
 ---
-
 # Greek Stew
-
 > **Quick Summary:** This is a hearty fisherman's stew featuring wild striped bass simmered in a flavorful tomato, fennel, and white wine broth.
 
 > **Source:** Florence Fabricant

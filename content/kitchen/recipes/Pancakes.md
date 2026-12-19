@@ -1,39 +1,28 @@
 ---
 publish: true
-cover:
-aliases:
-title:
-status:
-priority:
-scheduled:
 contexts: Recipe
-dateCreated:
-dateModified:
-completedDate:
-author:
-url:
 tags: 1
 made: false
 type: recipe
 in_rotation: true
 context: Home
-have_cooked: false
+have_cooked: true
 rating: 4
 has_recipe: true
 legacy_folder: Cooking/🥞jentacular
 meal_type: Breakfast
 cuisine: American
 main_ingredient: Wheat
-prep_time:
-cook_time:
+prep_time: 10 mins
+cook_time: 15 mins
+times_estimated: true
 servings: 1
-yield: ""
 generated: true
 generated_from: "Cooking/Recipes/Pancakes.md"
+created: 2026-12-19T17:18:07.000Z
+modified: 2026-12-19T17:18:07.000Z
 ---
-
 # Pancakes
-
 > **Quick Summary:** A simple and classic recipe for light and fluffy American-style pancakes.
 > **Source:** Traditional
 
@@ -41,7 +30,7 @@ generated_from: "Cooking/Recipes/Pancakes.md"
 >> servings: 2
 In a #large bowl{}, whisk together the @all-purpose flour{2%cups}, @baking powder{2%teaspoons}, @salt{¼%teaspoon}, and optional @sugar{1%tablespoon}.
 
-In a #separate bowl{}, beat the @eggs{2%}, then whisk in the @milk{1 ½ to 2%cups} and optional @melted and cooled butter{2%tablespoons}.
+In a #separate bowl{}, beat the @eggs{2%eggs}, then whisk in the @milk{1 ½ to 2%cups} and optional @melted and cooled butter{2%tablespoons}.
 
 Pour the wet ingredients into the dry ingredients and whisk until just combined; do not overmix, as a few lumps are fine.
 

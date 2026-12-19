@@ -1,23 +1,18 @@
 ---
 publish: true
 type: recipe
-meal_type: 
-cuisine: 
-main_ingredient: 
-prep_time: 
-cook_time: 
-rating: 
-tags: 
-source: 
+prep_time: 10 mins
+cook_time: 90 mins
+times_estimated: true
 in_rotation: false
 has_recipe: false
 have_cooked: false
 generated: true
 generated_from: "Cooking/Recipes/Pork Chop Sous Vide.md"
+created: 2026-12-19T17:18:07.000Z
+modified: 2026-06-27T09:39:30-07:00
 ---
-
 # Pork Chop Sous Vide
-
 > **Quick Summary:** Perfectly cooked, juicy pork chops are achieved using a sous vide water bath and finished with a quick, high-heat sear.
 > **Source:** Traditional
 

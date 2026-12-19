@@ -1,6 +1,6 @@
 ---
-publish: true
 title: Dan Brazelton
+publish: true
 created: 2026-06-25T01:46:58.758Z
 modified: 2026-06-25T14:26:17.806Z
 ---

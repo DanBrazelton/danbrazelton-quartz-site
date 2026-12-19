@@ -1,17 +1,7 @@
 ---
 publish: true
-cover:
-aliases:
-title:
-status:
-priority:
-scheduled:
 contexts: Recipe
-dateCreated:
-dateModified:
-completedDate:
 tags: 1
-created: 2019-11-30
 author: Roz
 url: https://www.italianbellavita.com/2016/04/italian-fried-stuffed-olives-olive-all-ascolana-sundaysupper/
 made: false
@@ -25,16 +15,16 @@ legacy_folder: Cooking/Apps
 meal_type: Appetizer
 cuisine: Italian
 main_ingredient: Produce/Veg
-prep_time:
-cook_time:
+prep_time: 75 mins
+cook_time: 45 mins
+times_estimated: true
 servings: 1
-yield: ""
 generated: true
 generated_from: "Cooking/Recipes/Stuffed Olives.md"
+created: 2019-11-30
+modified: 2026-06-27T09:39:30-07:00
 ---
-
 # Stuffed Olives
-
 > **Quick Summary:** These classic Italian appetizers feature large green olives stuffed with a savory meat and cheese filling, which are then breaded and deep-fried until golden brown.
 > **Source:** Roz
 

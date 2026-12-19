@@ -7,11 +7,11 @@ cuisine:
   - French
 main_ingredient:
   - Lamb
-prep_time: 30 mins (+ 8–24 hrs brine)
-cook_time: 3 hrs
+prep_time: 30 mins
+cook_time: 180 mins
+advance_prep: 8-24 hrs brine
 servings: 6
 yield: 6 Lamb Shanks
-rating: 
 tags:
   - braising
   - slow-cook
@@ -25,9 +25,12 @@ has_recipe: true
 have_cooked: false
 generated: true
 generated_from: "Cooking/Recipes/Lamb Shanks Braised.md"
+created: 2026-12-19T17:18:07.000Z
+modified: 2026-06-27T09:39:30-07:00
 ---
 
 # Michelin Braised Lamb Shank
+
 
 > **Quick Summary:** Michelin-style braised lamb shanks from Fallow, inspired by Le Gavroche. Brined overnight for tenderness, slow-braised with roasted bones, then glazed in a Madeira-and-lamb-fat sauce and served with star anise braised carrots.
 > **Source:** YouTube: Fallow

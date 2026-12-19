@@ -1,16 +1,7 @@
 ---
 publish: true
-aliases:
-title:
-status:
-priority:
-scheduled:
 contexts: Recipe
-dateCreated:
-dateModified:
-completedDate:
 tags: 1
-created: 2020-02-18T16:52:37+00:00
 author: Izy Hossack
 url: https://topwithcinnamon.com/crispy-rice-salad-vegan/#jump
 made: false
@@ -25,16 +16,17 @@ legacy_folder: Cooking/Spice Blends
 meal_type: Dinner
 cuisine: Asian
 main_ingredient: Rice
-prep_time:
-cook_time:
+prep_time: 20 mins
+cook_time: 45 mins
+advance_prep: 1 hr-overnight cool and dry cooked rice
+times_estimated: true
 servings: 1
-yield: ""
 generated: true
 generated_from: "Cooking/Recipes/Crispy Rice.md"
+created: 2020-02-18T16:52:37+00:00
+modified: 2026-06-27T09:39:30-07:00
 ---
-
 # Crispy Rice
-
 > **Quick Summary:** This recipe creates a vibrant salad by combining pan-fried crispy rice with fresh vegetables and a savory soy-lime dressing.
 
 > **Source:** Izy Hossack

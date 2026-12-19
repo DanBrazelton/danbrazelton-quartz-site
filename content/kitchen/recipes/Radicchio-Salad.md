@@ -1,17 +1,6 @@
 ---
 publish: true
-cover:
-aliases:
-title:
-status:
-priority:
-scheduled:
 contexts: Recipe
-dateCreated:
-dateModified:
-completedDate:
-author:
-url:
 tags: 1
 made: false
 type: recipe
@@ -24,16 +13,16 @@ legacy_folder: Cooking/Salad
 meal_type: Dinner
 cuisine: American
 main_ingredient: Produce/Veg
-prep_time:
-cook_time:
+prep_time: 10 mins
+cook_time: 0 mins
+times_estimated: true
 servings: 1
-yield: ""
 generated: true
 generated_from: "Cooking/Recipes/Radicchio Salad.md"
+created: 2026-12-19T17:18:07.000Z
+modified: 2026-06-27T09:39:30-07:00
 ---
-
 # Radicchio Salad
-
 > **Quick Summary:** A simple yet elegant salad balancing the bitterness of radicchio with the sweetness of raisins and the saltiness of olives.
 > **Source:** Traditional
 

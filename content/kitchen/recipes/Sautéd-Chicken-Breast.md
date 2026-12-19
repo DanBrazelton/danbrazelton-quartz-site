@@ -1,25 +1,19 @@
 ---
 publish: true
 type: recipe
-meal_type:
-cuisine:
-main_ingredient:
-prep_time:
-cook_time:
-rating:
-tags:
-source:
-in_rotation: false
-has_recipe: false
-have_cooked: false
+prep_time: 5 mins
+cook_time: 20 mins
+times_estimated: true
+in_rotation: true
+has_recipe: true
+have_cooked: true
 servings: 1
-yield: ""
 generated: true
 generated_from: "Cooking/Recipes/Sautéd Chicken Breast.md"
+created: 2026-12-19T17:18:07.000Z
+modified: 2026-12-19T17:18:07.000Z
 ---
-
 # Sautéd Chicken Breast
-
 > **Quick Summary:** A simple and quick method for cooking juicy, golden-brown chicken breasts in a skillet.
 > **Source:** Traditional
 
@@ -27,7 +21,7 @@ generated_from: "Cooking/Recipes/Sautéd Chicken Breast.md"
 
 ```cooklang
 >> servings: 2
-Pat one @chicken breast{1} dry with paper towels. For even cooking, you can pound it to a uniform thickness with a #meat mallet{}. Season both sides generously with @salt{1/2%tsp}, @black pepper{1/4%tsp}, @garlic powder{1/4%tsp}, and @paprika{1/4%tsp}.
+Pat one @chicken breast{1} dry with paper towels. For even cooking, you can pound it to a uniform thickness with a #meat mallet{}. Season both sides generously with @salt{1/2%tsp} and @black pepper{1/4%tsp}..
 
 Heat @olive oil{1%tbsp} in a #skillet{} over medium-high heat until it shimmers.
 

@@ -1,17 +1,6 @@
 ---
 publish: true
-cover:
-aliases:
-title:
-status:
-priority:
-scheduled:
 contexts: Recipe
-dateCreated:
-dateModified:
-completedDate:
-author:
-url:
 tags: 1
 made: false
 type: recipe
@@ -24,16 +13,16 @@ legacy_folder: Cooking
 meal_type: Dinner
 cuisine: British
 main_ingredient: Bean
-prep_time:
-cook_time:
+prep_time: 15 mins
+cook_time: 105 mins
+times_estimated: true
 servings: 1
-yield: ""
 generated: true
 generated_from: "Cooking/Recipes/Creamy White Beans on Toast.md"
+created: 2026-12-19T17:18:07.000Z
+modified: 2026-06-27T09:39:30-07:00
 ---
-
 # Creamy White Beans on Toast
-
 > **Quick Summary:** Hearty dried white beans are slow-simmered with aromatics until tender, then mashed into a creamy mixture and served over thick slices of toasted sourdough.
 > **Source:** Traditional
 

@@ -13,21 +13,19 @@ prep_time: 20 mins
 cook_time: 45 mins
 servings: 8
 yield: 1 9x13 Casserole
-rating:
 tags:
   - comfort-food
   - pasta
   - baked
-source:
 in_rotation: true
 has_recipe: true
 have_cooked: true
 generated: true
 generated_from: "Cooking/Recipes/Daddy Mac.md"
+created: 2026-12-19T17:18:07.000Z
+modified: 2026-06-27T09:39:30-07:00
 ---
-
 # Daddy Mac
-
 > **Quick Summary:** A rich and creamy baked macaroni and cheese featuring a classic roux-based sauce and a buttery breadcrumb topping.
 > **Source:** Traditional
 

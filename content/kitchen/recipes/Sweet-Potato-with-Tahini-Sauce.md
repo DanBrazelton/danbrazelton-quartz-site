@@ -1,24 +1,10 @@
 ---
 publish: true
-cover:
-aliases:
-status:
-priority:
-scheduled:
 contexts: Recipe
-dateCreated:
-dateModified:
-completedDate:
-author:
-url:
 id: dfe782b7-12b0-4f77-b69a-b0e5b2a75212
 title: Sweet Potato
 tags:
   - 1
-source: ""
-source_title: ""
-source_description: ""
-source_image_url: ""
 created_date: 2023-08-08
 modified_date: 2023-08-08
 made: false
@@ -32,16 +18,16 @@ legacy_folder: Cooking/Genevieve
 meal_type: Side
 cuisine: Other
 main_ingredient: Produce/Veg
-prep_time:
-cook_time:
+prep_time: 15 mins
+cook_time: 40 mins
+times_estimated: true
 servings: 1
-yield: ""
 generated: true
 generated_from: "Cooking/Recipes/Sweet Potato with Tahini Sauce.md"
+created: 2023-08-08
+modified: 2026-06-27T09:39:30-07:00
 ---
-
 # Sweet Potato with Tahini Sauce
-
 > **Quick Summary:** Roasted sweet potato rounds are drizzled with a savory miso-tahini dressing and garnished with fresh green onions.
 
 > **Source:** Traditional

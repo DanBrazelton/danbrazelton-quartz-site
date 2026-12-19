@@ -1,19 +1,8 @@
 ---
 publish: true
-cover:
-aliases:
-title:
-status:
-priority:
-scheduled:
 contexts: Recipe
-dateCreated:
-dateModified:
-completedDate:
 tags:
   - 1
-created: 2021-09-07T10:00:51+00:00
-author:
 url: https://www.nonguiltypleasures.com/how-to-make-black-limes/
 type: recipe
 in_rotation: true
@@ -25,16 +14,17 @@ legacy_folder: Cooking
 meal_type: Ingredient
 cuisine: Indian
 main_ingredient: Spices
-prep_time:
-cook_time:
+prep_time: 20 mins
+cook_time: 10 mins
+advance_prep: 2-5 days drying
+times_estimated: true
 servings: 1
-yield: ""
 generated: true
 generated_from: "Cooking/Recipes/How to Make Black Limes.md"
+created: 2021-09-07T10:00:51+00:00
+modified: 2026-06-27T09:39:30-07:00
 ---
-
 # How to Make Black Limes
-
 > **Quick Summary:** Learn how to make black limes (loomi) by blanching fresh limes in salted water and then dehydrating them until they are dark, hollow, and intensely flavorful.
 
 > **Source:** [nonguiltypleasures.com](https://www.nonguiltypleasures.com/how-to-make-black-limes/)

@@ -1,17 +1,6 @@
 ---
 publish: true
-aliases:
-title:
-status:
-priority:
-scheduled:
 contexts: Recipe
-dateCreated:
-dateModified:
-completedDate:
-author:
-url:
-cover:
 tags: 1
 made: false
 type: recipe
@@ -24,16 +13,16 @@ legacy_folder: Cooking/Chicken
 meal_type: Dinner
 cuisine: French
 main_ingredient: Poultry
-prep_time:
-cook_time:
+prep_time: 15 mins
+cook_time: 55 mins
+times_estimated: true
 servings: 1
-yield: ""
 generated: true
 generated_from: "Cooking/Recipes/40 Clove Chicken.md"
+created: 2026-12-19T17:18:07.000Z
+modified: 2026-06-27T09:39:30-07:00
 ---
-
 # 40 Clove Chicken
-
 > **Quick Summary:** This recipe involves pan-searing chicken legs with an abundance of garlic, flambéing with Cognac, and creating a rich, creamy sauce from the pan juices.
 
 ```cooklang

@@ -1,17 +1,6 @@
 ---
 publish: true
-cover:
-aliases:
-title:
-status:
-priority:
-scheduled:
 contexts: Recipe
-dateCreated:
-dateModified:
-completedDate:
-author:
-url:
 tags: 1
 made: false
 type: recipe
@@ -24,16 +13,17 @@ legacy_folder: Cooking/Spice Blends
 meal_type: Dinner
 cuisine: Asian
 main_ingredient: Pork
-prep_time:
-cook_time:
+prep_time: 30 mins
+cook_time: 35 mins
+advance_prep: 1 hr cool cooked rice
+times_estimated: true
 servings: 1
-yield: ""
 generated: true
 generated_from: "Cooking/Recipes/Jasmine Rice Balls with Pork and Lettuce Wrap.md"
+created: 2026-12-19T17:18:07.000Z
+modified: 2026-06-27T09:39:30-07:00
 ---
-
 # Jasmine Rice Balls with Pork and Lettuce Wrap
-
 > **Quick Summary:** Crispy fried jasmine rice balls are crumbled and mixed with cured pork, herbs, and a zesty lime dressing, served in fresh lettuce wraps.
 > **Source:** Traditional
 

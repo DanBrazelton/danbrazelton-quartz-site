@@ -1,18 +1,7 @@
 ---
 publish: true
-cover:
-aliases:
-title:
-status:
-priority:
-scheduled:
 contexts: Recipe
-dateCreated:
-dateModified:
-completedDate:
 tags: 1
-created: 2022-03-13T10:13:00+00:00
-author:
 url: https://www.muydelish.com/how-to-make-beef-chorizo-healthy
 made: false
 type: recipe
@@ -25,16 +14,17 @@ legacy_folder: Cooking/Mexican
 meal_type: Ingredient
 cuisine: Mexican
 main_ingredient: Pork
-prep_time:
-cook_time:
+prep_time: 30 mins
+cook_time: 0 mins
+advance_prep: 6 hrs-2 days ripen in fridge
+times_estimated: true
 servings: 1
-yield: ""
 generated: true
 generated_from: "Cooking/Recipes/Chorizo 1.md"
+created: 2022-03-13T10:13:00+00:00
+modified: 2026-06-27T09:39:30-07:00
 ---
-
 # Chorizo 1
-
 > **Quick Summary:** This recipe details how to make flavorful and fragrant homemade Mexican chorizo using lean ground beef marinated in a blend of rehydrated chiles and spices.
 > **Source:** muydelish.com
 

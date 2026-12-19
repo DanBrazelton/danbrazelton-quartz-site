@@ -1,17 +1,6 @@
 ---
 publish: true
-cover:
-aliases:
-title:
-status:
-priority:
-scheduled:
 contexts: Recipe
-dateCreated:
-dateModified:
-completedDate:
-author:
-url:
 tags: 1
 made: false
 type: recipe
@@ -24,16 +13,16 @@ legacy_folder: Cooking/Dessert
 meal_type: Dessert
 cuisine: French
 main_ingredient: Produce/Veg
-prep_time:
-cook_time:
+prep_time: 40 mins
+cook_time: 0 mins
+times_estimated: true
 servings: 1
-yield: ""
 generated: true
 generated_from: "Cooking/Recipes/Le Fraisier Trifle.md"
+created: 2026-12-19T17:18:07.000Z
+modified: 2026-06-27T09:39:30-07:00
 ---
-
 # Le Fraisier Trifle
-
 > **Quick Summary:** A sophisticated trifle featuring layers of vanilla sponge cake, vanilla mousseline, and Grand Marnier-macerated strawberries, topped with a lemon-mascarpone mousse.
 > **Source:** Unknown
 

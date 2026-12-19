@@ -1,17 +1,6 @@
 ---
 publish: true
-cover:
-aliases:
-title:
-status:
-priority:
-scheduled:
 contexts: Recipe
-dateCreated:
-dateModified:
-completedDate:
-author:
-url:
 tags: 1
 made: false
 type: recipe
@@ -24,16 +13,17 @@ legacy_folder: Cooking/Bread/Loafs
 meal_type: Bread
 cuisine: French
 main_ingredient: Wheat
-prep_time:
-cook_time:
+prep_time: 515 mins
+cook_time: 65 mins
+advance_prep: active levain needed
+times_estimated: true
 servings: 1
-yield: ""
 generated: true
 generated_from: "Cooking/Recipes/Pain de Mie.md"
+created: 2026-12-19T17:18:07.000Z
+modified: 2026-06-27T09:39:30-07:00
 ---
-
 # Pain de Mie
-
 > **Quick Summary:** This recipe produces a classic, soft, and finely-textured French sandwich loaf using a levain starter.
 
 > **Source:** Traditional

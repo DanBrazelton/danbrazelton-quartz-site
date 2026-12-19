@@ -1,17 +1,6 @@
 ---
 publish: true
-cover:
-aliases:
-title:
-status:
-priority:
-scheduled:
 contexts: Recipe
-dateCreated:
-dateModified:
-completedDate:
-author:
-url:
 tags: 1
 made: false
 type: recipe
@@ -24,16 +13,16 @@ legacy_folder: Cooking/Pasta
 meal_type: Dinner
 cuisine: Italian
 main_ingredient: Pasta
-prep_time:
-cook_time:
+prep_time: 45 mins
+cook_time: 75 mins
+times_estimated: true
 servings: 1
-yield: ""
 generated: true
 generated_from: "Cooking/Recipes/Gnocchi.md"
+created: 2026-12-19T17:18:07.000Z
+modified: 2026-06-27T09:39:30-07:00
 ---
-
 # Gnocchi
-
 > **Quick Summary:** Classic Italian potato dumplings made with russet potatoes, flour, and egg, creating a light and tender pasta perfect for any sauce.
 > **Source:** Traditional
 

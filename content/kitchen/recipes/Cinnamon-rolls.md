@@ -3,23 +3,23 @@ publish: true
 type: recipe
 in_rotation: true
 context: Home
-have_cooked: false
+have_cooked: true
 rating: 5
 has_recipe: true
 legacy_folder: Cooking/Spice Blends
 meal_type: Breakfast
 cuisine: American
 main_ingredient: Wheat
-prep_time:
-cook_time:
+prep_time: 130 mins
+cook_time: 35 mins
+times_estimated: true
 servings: 1
-yield: ""
 generated: true
 generated_from: "Cooking/Recipes/Cinnamon rolls.md"
+created: 2026-12-19T17:18:07.000Z
+modified: 2026-06-27T09:39:30-07:00
 ---
-
 # Cinnamon rolls
-
 > **Quick Summary:** These are classic, soft cinnamon rolls with a sweet cinnamon-sugar filling and a simple vanilla glaze.
 > **Source:** Traditional
 

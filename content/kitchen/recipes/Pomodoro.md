@@ -1,16 +1,7 @@
 ---
 publish: true
-aliases:
-title:
-status:
-priority:
-scheduled:
 contexts: Recipe
-dateCreated:
-dateModified:
-completedDate:
 tags: 1
-created: 2023-12-18T17:40:19Z
 author: Ethan Chlebowski
 url: https://www.cookwell.com/recipe/marcella-hazan-s-3-ingredient-tomato-sauce
 cover: https://cdn.sanity.io/images/g1s4qnmz/production/ad5571526ff25e6b7cf7d66838464fe979c14c95-2500x2500.jpg
@@ -25,16 +16,16 @@ legacy_folder: Cooking/Bread/Loafs
 meal_type: Sauce
 cuisine: Italian
 main_ingredient: Produce/Veg
-prep_time:
-cook_time:
+prep_time: 10 mins
+cook_time: 35 mins
+times_estimated: true
 servings: 1
-yield: ""
 generated: true
 generated_from: "Cooking/Recipes/Pomodoro.md"
+created: 2023-12-18T17:40:19Z
+modified: 2026-06-27T09:39:30-07:00
 ---
-
 # Pomodoro
-
 > **Quick Summary:** This classic Italian sauce achieves a rich, velvety flavor with just three simple ingredients: tomatoes, butter, and an onion.
 > **Source:** Marcella Hazan
 

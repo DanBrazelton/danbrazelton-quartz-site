@@ -1,18 +1,7 @@
 ---
 publish: true
-cover:
-aliases:
-title:
-status:
-priority:
-scheduled:
 contexts: Recipe
-dateCreated:
-dateModified:
-completedDate:
 tags: 1
-created: 2018-03-12T21:48:00+00:00
-author:
 url: https://www.wellplated.com/flourless-chocolate-torte/
 made: false
 type: recipe
@@ -25,16 +14,16 @@ legacy_folder: Cooking/Dessert
 meal_type: Dessert
 cuisine: French
 main_ingredient: Chocolate
-prep_time:
-cook_time:
+prep_time: 20 mins
+cook_time: 55 mins
+times_estimated: true
 servings: 1
-yield: ""
 generated: true
 generated_from: "Cooking/Recipes/Flourless Chocolate Torte.md"
+created: 2018-03-12T21:48:00+00:00
+modified: 2026-06-27T09:39:30-07:00
 ---
-
 # Flourless Chocolate Torte
-
 > **Quick Summary:** This is a foolproof, impressive, and decadent flourless chocolate torte made special with a touch of almond extract.
 
 > **Source:** https://www.wellplated.com/flourless-chocolate-torte/

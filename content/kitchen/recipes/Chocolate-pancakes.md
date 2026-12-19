@@ -1,17 +1,6 @@
 ---
 publish: true
-cover:
-aliases:
-title:
-status:
-priority:
-scheduled:
 contexts: Recipe
-dateCreated:
-dateModified:
-completedDate:
-author:
-url:
 tags: 1
 made: false
 type: recipe
@@ -24,16 +13,16 @@ legacy_folder: Cooking/🥞jentacular
 meal_type: Breakfast
 cuisine: American
 main_ingredient: Wheat
-prep_time:
-cook_time:
+prep_time: 10 mins
+cook_time: 15 mins
+times_estimated: true
 servings: 1
-yield: ""
 generated: true
 generated_from: "Cooking/Recipes/Chocolate pancakes.md"
+created: 2026-12-19T17:18:07.000Z
+modified: 2026-06-27T09:39:30-07:00
 ---
-
 # Chocolate pancakes
-
 > **Quick Summary:** A simple recipe for chocolate pancakes made by combining standard dry and wet ingredients.
 > **Source:** Traditional
 

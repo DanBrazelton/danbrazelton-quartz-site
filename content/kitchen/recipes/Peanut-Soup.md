@@ -1,17 +1,6 @@
 ---
 publish: true
-cover:
-aliases:
-title:
-status:
-priority:
-scheduled:
 contexts: Recipe
-dateCreated:
-dateModified:
-completedDate:
-author:
-url:
 tags: 1
 made: false
 type: recipe
@@ -24,16 +13,16 @@ legacy_folder: Cooking/African
 meal_type: Dinner
 cuisine: African
 main_ingredient: Produce/Veg
-prep_time:
-cook_time:
+prep_time: 25 mins
+cook_time: 45 mins
+times_estimated: true
 servings: 1
-yield: ""
 generated: true
 generated_from: "Cooking/Recipes/Peanut Soup.md"
+created: 2026-12-19T17:18:07.000Z
+modified: 2026-06-27T09:39:30-07:00
 ---
-
 # Peanut Soup
-
 > **Quick Summary:** This rich and savory West African-style soup features a creamy peanut base with tender chicken, sweet potatoes, and aromatic spices.
 
 > **Source:** Traditional

@@ -1,18 +1,5 @@
 ---
 publish: true
-cover:
-aliases:
-title:
-status:
-priority:
-scheduled:
-contexts:
-dateCreated:
-dateModified:
-tags:
-completedDate:
-author:
-url:
 type: recipe
 in_rotation: true
 context: Home
@@ -23,16 +10,16 @@ legacy_folder: Cooking
 meal_type: Dinner
 cuisine: American
 main_ingredient: Seafood
-prep_time:
-cook_time:
+prep_time: 5 mins
+cook_time: 8 mins
+times_estimated: true
 servings: 1
-yield: ""
 generated: true
 generated_from: "Cooking/Recipes/Pan fry fish.md"
+created: 2026-12-19T17:18:07.000Z
+modified: 2026-06-27T09:39:30-07:00
 ---
-
 # Pan fry fish
-
 > **Quick Summary:** This recipe guides you through pan-frying fish fillets to achieve a crispy skin and a perfectly cooked, flaky interior.
 > **Source:** Traditional
 

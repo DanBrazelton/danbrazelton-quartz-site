@@ -1,16 +1,16 @@
 ---
-publish: true
 title: I've Seen This Movie Before
-created: 2026-06-25T02:21:45.027Z
-modified: 2026-06-27T16:51:42.507Z
+publish: true
 tags:
   - operations
   - leadership
+created: 2026-06-25T02:21:45.027Z
+modified: 2026-06-27T16:51:42.507Z
 ---
 
 # I've Seen This Movie Before
-
 ![[field-notes/Varityper.png]]
+
 
 And the AI skeptics are reading from the same script.
 

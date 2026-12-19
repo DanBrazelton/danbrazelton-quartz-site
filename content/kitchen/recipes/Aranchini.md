@@ -4,25 +4,23 @@ type: recipe
 meal_type: Appetizer
 cuisine: Italian
 main_ingredient: Rice
-prep_time:
-cook_time:
+prep_time: 45 mins
+cook_time: 75 mins
+advance_prep: 2 hrs-overnight chill risotto
+times_estimated: true
 servings: 1
-yield:
-rating:
 tags: []
-source:
 in_rotation: false
 has_recipe: true
 have_cooked: false
 generated: true
 generated_from: "Cooking/Recipes/Aranchini.md"
+created: 2026-12-19T17:18:07.000Z
+modified: 2026-06-27T09:39:30-07:00
 ---
-
 # Aranchini
-
 > **Quick Summary:** Classic Italian fried rice balls stuffed with a savory meat ragù and mozzarella, then coated in crispy breadcrumbs.
 > **Source:** Traditional
-
 ```cooklang
 >> servings: 2
 First, prepare the risotto. In a #large saucepan{}, heat @chicken broth{4%cups} with a pinch of @saffron threads{} and keep it at a simmer.

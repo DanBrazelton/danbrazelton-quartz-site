@@ -1,17 +1,6 @@
 ---
 publish: true
-cover:
-aliases:
-title:
-status:
-priority:
-scheduled:
 contexts: Recipe
-dateCreated:
-dateModified:
-completedDate:
-author:
-url:
 tags: 1
 made: false
 type: recipe
@@ -24,16 +13,17 @@ legacy_folder: Cooking/🥞jentacular
 meal_type: Sauce
 cuisine: Mexican
 main_ingredient: Produce/Veg
-prep_time:
-cook_time:
+prep_time: 20 mins
+cook_time: 5 mins
+advance_prep: 7-14 days ferment peppers
+times_estimated: true
 servings: 1
-yield: ""
 generated: true
 generated_from: "Cooking/Recipes/La vic sauce.md"
+created: 2026-12-19T17:18:07.000Z
+modified: 2026-06-27T09:39:30-07:00
 ---
-
 # La vic sauce
-
 > **Quick Summary:** This recipe details how to create a creamy, emulsified orange hot sauce using fermented red peppers, a large amount of raw garlic, and a slow oil-drizzling technique similar to making mayonnaise.
 > **Source:** Traditional
 

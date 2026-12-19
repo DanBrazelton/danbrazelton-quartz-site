@@ -1,18 +1,8 @@
 ---
 publish: true
-cover:
-aliases:
-title:
-status:
-priority:
-scheduled:
 contexts: Recipe
-dateCreated:
-dateModified:
-completedDate:
 tags:
   - 1
-created: 2023-07-28T17:48:23+00:00
 author: Emilie Pullar
 url: https://www.theburntbuttertable.com/creamy-leek-pasta/
 made: false
@@ -26,16 +16,16 @@ legacy_folder: Cooking
 meal_type: Dinner
 cuisine: Italian
 main_ingredient: Pasta
-prep_time:
-cook_time:
+prep_time: 15 mins
+cook_time: 45 mins
+times_estimated: true
 servings: 1
-yield: ""
 generated: true
 generated_from: "Cooking/Recipes/Leek Pasta.md"
+created: 2023-07-28T17:48:23+00:00
+modified: 2026-06-27T09:39:30-07:00
 ---
-
 # Leek Pasta
-
 > **Quick Summary:** This is a luscious and creamy pasta dish featuring slowly caramelized leeks and onions, finished with parmesan, lemon, and rosemary.
 
 > **Source:** [Emilie Pullar, The Burnt Butter Table](https://www.theburntbuttertable.com/creamy-leek-pasta/)

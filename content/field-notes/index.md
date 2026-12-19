@@ -1,6 +1,6 @@
 ---
-publish: true
 title: Field Notes
+publish: true
 created: 2026-06-23T02:24:30.701Z
 modified: 2026-10-04T18:14:34.846Z
 ---
