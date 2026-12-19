@@ -1,5 +1,5 @@
 // Magazine masthead + home cover story (beforeBody, priority 1).
-import { h, NAV_LINKS, slugOf, essays, coverFor, titleOf, kickerOf, dekOf, href, isEssay } from "../../../magazine-shared.js";
+import { h, NAV_LINKS, slugOf, essays, coverFor, titleOf, kickerOf, dekOf, href, isStory, sectionOf } from "../../../magazine-shared.js";
 
 const INTER = "https://fonts.googleapis.com/css2?family=Inter:wght@500;600&display=swap";
 
@@ -27,7 +27,7 @@ function Cover({ allFiles }) {
 const Magazine = ({ fileData, allFiles }) => {
   const slug = slugOf(fileData);
   const home = slug === "index";
-  const essay = isEssay(slug);
+  const essay = isStory(slug);
   return h("div", { class: "mag-top" + (home ? " is-home" : "") },
     h("link", { rel: "stylesheet", href: INTER }),
     h("header", { class: "mag-masthead" },
@@ -37,7 +37,7 @@ const Magazine = ({ fileData, allFiles }) => {
         Nav()),
       home ? h("p", { class: "mag-wordmark", role: "presentation" }, "Dan Brazelton") : null),
     home ? Cover({ allFiles }) : null,
-    essay ? h("p", { class: "mag-cap mag-kicker" }, "Field Notes · " + kickerOf(fileData)) : null);
+    essay ? h("p", { class: "mag-cap mag-kicker" }, sectionOf(slug) === "Sea Log" ? "Sea Log" : "Field Notes · " + kickerOf(fileData)) : null);
 };
 
 const Magazine_default = () => Magazine;

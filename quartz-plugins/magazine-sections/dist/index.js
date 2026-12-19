@@ -1,14 +1,14 @@
 // Home page sections and the Field Notes story grid (afterBody, priority 0).
-import { h, slugOf, essays, coverFor, titleOf, kickerOf, dekOf, href, HOME, Figure, formatDate } from "../../../magazine-shared.js";
+import { h, slugOf, essays, coverFor, titleOf, kickerOf, dekOf, href, HOME, Figure, formatDate, seaLog } from "../../../magazine-shared.js";
 
-function Card({ file, size }) {
+function Card({ file, size, kicker }) {
   const photo = coverFor(file);
   const url = href(slugOf(file));
   const dek = dekOf(file);
   return h("article", { class: "mag-card " + (size || "") },
     photo ? h("a", { href: url, class: "mag-card-img", tabindex: "-1", "aria-hidden": "true" },
       h("img", { src: photo.src, alt: "", loading: "lazy", decoding: "async" })) : null,
-    h("p", { class: "mag-cap mag-accent" }, kickerOf(file)),
+    h("p", { class: "mag-cap mag-accent" }, kicker || kickerOf(file)),
     h("h3", null, h("a", { href: url }, titleOf(file))),
     dek ? h("p", { class: "mag-card-dek" }, dek) : null,
     h("p", { class: "mag-cap mag-muted" }, formatDate(file)));
@@ -51,10 +51,17 @@ function FieldNotes({ allFiles }) {
     h("div", { class: "mag-notes-grid" }, list.map((f, i) => Card({ file: f, size: i === 0 ? "is-lead" : "" }))));
 }
 
+function SeaLog({ allFiles }) {
+  const list = seaLog(allFiles);
+  return h("section", { class: "mag-wrap mag-notes", "aria-label": "Sea Log" },
+    h("div", { class: "mag-notes-grid" }, list.map((f) => Card({ file: f, kicker: "Sea Log" }))));
+}
+
 const MagazineSections = ({ fileData, allFiles }) => {
   const slug = slugOf(fileData);
   if (slug === "index") return Home({ allFiles });
   if (slug === "field-notes/index" || slug === "field-notes") return FieldNotes({ allFiles });
+  if (slug === "sea-log/index" || slug === "sea-log") return SeaLog({ allFiles });
   return null;
 };
 

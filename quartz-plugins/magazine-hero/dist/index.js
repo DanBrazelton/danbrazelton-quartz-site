@@ -1,9 +1,9 @@
 // Essay hero photo, placed after the title and byline (beforeBody, priority 40).
-import { h, slugOf, isEssay, coverFor, dekOf, Figure } from "../../../magazine-shared.js";
+import { h, slugOf, isStory, coverFor, dekOf, Figure } from "../../../magazine-shared.js";
 
 const MagazineHero = ({ fileData }) => {
   const slug = slugOf(fileData);
-  if (!isEssay(slug)) return null;
+  if (!isStory(slug)) return null;
   const photo = coverFor(fileData);
   const fm = fileData.frontmatter || {};
   const dek = fm.dek ? String(fm.dek) : "";

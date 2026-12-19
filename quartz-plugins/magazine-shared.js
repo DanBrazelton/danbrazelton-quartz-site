@@ -15,6 +15,7 @@ export function h(type, props, ...kids) {
 
 export const NAV_LINKS = [
   ["Field Notes", "/field-notes"],
+  ["Sea Log", "/sea-log"],
   ["Kitchen", "/kitchen/recipes"],
   ["Contact", "/contact"],
 ];
@@ -77,6 +78,26 @@ export function slugOf(fileData) {
 
 export function isEssay(slug) {
   return slug.startsWith("field-notes/") && !slug.endsWith("/index") && slug !== "field-notes/index";
+}
+
+// The 2006-2008 sea log, rebuilt from the Internet Archive. Shown like essays,
+// but kept out of the Field Notes grid and the home cover story.
+export function isSeaLog(slug) {
+  return slug.startsWith("sea-log/") && !slug.endsWith("/index") && slug !== "sea-log/index";
+}
+
+export function isStory(slug) {
+  return isEssay(slug) || isSeaLog(slug);
+}
+
+export function sectionOf(slug) {
+  return isSeaLog(slug) ? "Sea Log" : "Field Notes";
+}
+
+export function seaLog(allFiles) {
+  return (allFiles || [])
+    .filter((f) => isSeaLog(slugOf(f)) && !(f.frontmatter && (f.frontmatter.draft === true || f.frontmatter.publish === false)))
+    .sort((a, b) => dateOf(a) - dateOf(b));
 }
 
 export function coverFor(file) {

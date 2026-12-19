@@ -310,7 +310,8 @@ body[data-slug="index"] article .markdown-rendered > p:last-child { font-style: 
 /* ---- Field Notes index: the grid replaces the hand-made list ---- */
 body[data-slug="field-notes/index"] .center.full-width > article,
 body[data-slug="field-notes/index"] .center.full-width > .popover-hint,
-body[data-slug="field-notes/index"] .page-listing { display: none; }
+body[data-slug="field-notes/index"] .page-listing,
+body[data-slug="sea-log/index"] .page-listing { display: none; }
 body[data-slug="field-notes/index"] p.content-meta { display: none; }
 .mag-notes { padding: 64px 0 0; }
 .mag-notes-grid .is-lead { grid-column: 1 / -1; }
@@ -346,3 +347,8 @@ body[data-slug^="kitchen/"] .center.full-width > article { max-width: 760px; fon
   .mag-bar { justify-content: center; }
   .mag-kicker { margin-top: 40px; }
 }
+
+// Sea Log (rebuilt 2006-2008 blog)
+.sea-date { margin: -6px 0 18px; }
+.sea-fig { margin: 28px 0 32px; }
+.sea-fig figcaption { margin-top: 8px; }
