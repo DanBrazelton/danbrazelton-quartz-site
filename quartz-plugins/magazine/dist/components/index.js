@@ -32,7 +32,7 @@ const Magazine = ({ fileData, allFiles }) => {
     h("link", { rel: "stylesheet", href: INTER }),
     h("header", { class: "mag-masthead" },
       h("div", { class: "mag-bar" },
-        home ? h("span", { class: "mag-cap mag-tagline" }, "Writing, cooking and the work underneath")
+        home ? h("span", { class: "mag-cap mag-tagline" }, "Essays, recipes, and the occasional bad take.")
              : h("a", { class: "mag-wordmark-sm", href: "/" }, "Dan Brazelton"),
         Nav()),
       home ? h("p", { class: "mag-wordmark", role: "presentation" }, "Dan Brazelton") : null),
