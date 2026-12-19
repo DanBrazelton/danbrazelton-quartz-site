@@ -12,19 +12,15 @@ created: 2026-12-19
 
 I spent the fall of 2008 refreshing a web page.
 
-Two years of school and sea time had come down to one application, and the application had come down to one line on the Coast Guard's site: TO BE EVALUATED. I checked it from San Francisco, LA and North Carolina, and it never changed. In October it finally flipped to BEING EVALUATED, and I wrote it up on the log like it was news. (I still don't know what changed, other than the tense.)
+Two years of school and sea time had come down to one application, and the application had come down to one line on the Coast Guard's site: TO BE EVALUATED. It sat there for weeks. In October it flipped to BEING EVALUATED, and I wrote it up on the log like it was news. (What did it mean? I dunno, I wrote at the time. Except it's progress.)
 
-Then it broke on the part I was proudest of. The TOAR, the Towing Officer Assessment Record, is the set of sign-offs that says you've actually docked a tug, hipped up to a barge and made the calls with cargo on the wire. I didn't expect a captain to let the cook do that. Mine did, on the chip runs to Ketchikan, a few boxes a trip. Two months after I filed, an assessor in Virginia called to say one of the officers who signed it wasn't a registered Designated Examiner. So I needed another captain's signature, or another trip as an AB.
+Then it broke on the part I'd been most elated about. The TOAR, the Towing Officer Assessment Record, is the set of sign-offs that says you've actually docked a tug, hipped up to a barge and made the calls with cargo on the wire. I didn't expect a captain to let the cook do that. Mine did, on the chip runs to Ketchikan, a few boxes a trip. Two months after I filed, an assessor in Virginia called to say one of the officers who signed it wasn't a registered Designated Examiner. So I needed another captain's signature, or another trip as an AB. The good news, she said, was that she'd process my AB ticket right away.
 
 <figure class="mag-figure sea-fig"><img src="/static/photos/sea-log/chip-dawn.jpg" alt="Dawn over the water from the tug, a barge on the horizon" loading="lazy" decoding="async"><figcaption>Dawn on the chip run, March 2007, the trip the TOAR boxes got checked.</figcaption></figure>
 
-I don't blame her. She put my AB ticket through right away, and she was doing what her job allowed.
+The same week the status page wasn't moving, I learned something at the airport. I mixed up my flight times and missed a 6 a.m. departure. US Airways on the phone wanted $1,200 to fix it. The agent at the counter rebooked me for free, because I'd obviously tried and the phone agent had put a note on my reservation saying so. The phone people could only do what their screens let them. The counter could decide.
 
-The airport taught me more that same month. I mixed up my flight times and missed a 6 a.m. departure. US Airways on the phone wanted $1,200 to fix it. The agent at the counter rebooked me for free, because I'd obviously tried and the phone agent had put a note on my reservation saying so. The phone people could only do what their screens let them. The counter could decide.
-
-I think about that a lot when I build processes for other people. Can the person waiting tell where they are, and roughly when it ends? Is there somebody in the chain who's allowed to look at it and just say go? If not, that's the first thing I fix.
-
-I got the license in the end. The posts from that fall are below, as I wrote them.
+The posts from that fall are below, as I wrote them.
 
 <figure class="mag-figure sea-fig"><img src="/static/photos/sea-log/hero-ready-schooner.jpg" alt="A schooner at anchor in fog off a dark forested shore" loading="lazy" decoding="async"><figcaption>A schooner in the fog, August 13, 2008, the month the application went in.</figcaption></figure>
 
