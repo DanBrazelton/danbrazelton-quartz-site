@@ -41,26 +41,35 @@ export async function onRequestPost({ request, env }) {
     return page(400, "That message is too long", "Please shorten it and try again.")
   }
 
-  const { CF_ACCOUNT_ID, CF_EMAIL_TOKEN, CONTACT_TO, CONTACT_FROM } = env
+  // Trim: a pasted secret often carries a trailing newline, which makes an invalid header.
+  const [CF_ACCOUNT_ID, CF_EMAIL_TOKEN, CONTACT_TO, CONTACT_FROM] = [
+    env.CF_ACCOUNT_ID, env.CF_EMAIL_TOKEN, env.CONTACT_TO, env.CONTACT_FROM,
+  ].map((v) => String(v ?? "").trim())
   if (!CF_ACCOUNT_ID || !CF_EMAIL_TOKEN || !CONTACT_TO || !CONTACT_FROM) {
     console.error("contact: missing configuration")
     return page(503, "The form is not set up yet", "Your message was not sent. Please use one of the links on the contact page.")
   }
 
   const clean = (s) => s.replace(/[\r\n]+/g, " ")
-  const res = await fetch(
-    `https://api.cloudflare.com/client/v4/accounts/${CF_ACCOUNT_ID}/email/sending/send`,
-    {
-      method: "POST",
-      headers: { authorization: `Bearer ${CF_EMAIL_TOKEN}`, "content-type": "application/json" },
-      body: JSON.stringify({
-        to: CONTACT_TO,
-        from: { address: CONTACT_FROM, name: "danbrazelton.com contact form" },
-        subject: `Website message from ${clean(name).slice(0, 80)}`,
-        text: `From: ${clean(name)} <${clean(email)}>\n\n${message}\n\n(Sent from the contact form on danbrazelton.com. Reply to the address above, not to this email.)`,
-      }),
-    },
-  )
+  let res
+  try {
+    res = await fetch(
+      `https://api.cloudflare.com/client/v4/accounts/${CF_ACCOUNT_ID}/email/sending/send`,
+      {
+        method: "POST",
+        headers: { authorization: `Bearer ${CF_EMAIL_TOKEN}`, "content-type": "application/json" },
+        body: JSON.stringify({
+          to: CONTACT_TO,
+          from: { address: CONTACT_FROM, name: "danbrazelton.com contact form" },
+          subject: `Website message from ${clean(name).slice(0, 80)}`,
+          text: `From: ${clean(name)} <${clean(email)}>\n\n${message}\n\n(Sent from the contact form on danbrazelton.com. Reply to the address above, not to this email.)`,
+        }),
+      },
+    )
+  } catch (err) {
+    console.error("contact: request failed", String(err))
+    return page(502, "That didn't go through", "Your message was not sent. Please try again later or use one of the links on the contact page.")
+  }
   if (!res.ok) {
     console.error("contact: send failed", res.status, (await res.text()).slice(0, 500))
     return page(502, "That didn't go through", "Your message was not sent. Please try again later or use one of the links on the contact page.")
