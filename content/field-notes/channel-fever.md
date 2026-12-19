@@ -14,7 +14,7 @@ created: 2026-12-19
 
 In April 2008 the Mike O'Leary was coming south through the Inside Passage with a barge, two weeks after we'd spent six hours with sledges and a fire axe knocking ice off her. The Gulf was behind us. Flat water, 10 knots, Seattle on the 8th.
 
-<mark>That's when it started.</mark> The AB woke me up yelling GOOD MORNING DAN over and over and slapping me on the back. Two days later his bags were packed at 0400. The refer tech had been aboard only ten days and said he had it bad. I'd been aboard since March 6. I wrote that I'd probably have to kill the AB, and then woke up without an alarm myself.
+The AB was feeling channel fever. He woke me up yelling GOOD MORNING DAN over and over and slapping me on the back. Two days later his bags were packed at 0400. The refer tech had been aboard only ten days and said he had it bad. I'd been aboard since March 6. I wrote that I'd probably have to kill the AB, and then woke up without an alarm myself.
 
 <figure class="mag-figure sea-fig"><img src="/static/photos/sea-log/oleary-inside-passage-fog.jpg" alt="Low fog along a forested shore under a grey sky, snow on the peaks behind" loading="lazy" decoding="async"><figcaption>Inside Passage, April 3, 2008.</figcaption></figure>
 
