@@ -28,6 +28,8 @@ modified: 2026-06-23T14:54:05.487Z
   <button class="contact-send" type="submit" style="margin-top: 10px;">Send</button>
 </form>
 
+<script src="/static/contact.js" defer></script>
+
 <br>
 
 [Linkedin](https://www.linkedin.com/in/dan-brazelton/)

@@ -30,6 +30,54 @@ function extractToken(raw) {
   return runs.sort((x, y) => y.length - x.length)[0] || ""
 }
 
+// --- Spam checks ---------------------------------------------------------
+// 1. Hidden "company" field: bots that fill every field are dropped.
+// 2. Signed page token: /static/contact.js asks this function (GET) for a
+//    time-stamped token when the contact page loads and puts it in the form.
+//    A post with no valid token, or one sent under MIN_SECONDS after the page
+//    loaded, did not come from a person using the page.
+// 3. Messages that are mostly links are dropped.
+const MIN_SECONDS = 4
+const MAX_SECONDS = 24 * 60 * 60
+
+async function sign(secret, text) {
+  const enc = new TextEncoder()
+  const key = await crypto.subtle.importKey("raw", enc.encode("contact-form:" + secret), { name: "HMAC", hash: "SHA-256" }, false, ["sign"])
+  const sig = new Uint8Array(await crypto.subtle.sign("HMAC", key, enc.encode(text)))
+  return Array.from(sig.slice(0, 16), (b) => b.toString(16).padStart(2, "0")).join("")
+}
+
+function secretOf(env) {
+  return extractToken(String(env.CF_EMAIL_TOKEN ?? "").trim())
+}
+
+// Seconds since the token was issued, or null if it is missing or forged.
+async function tokenAge(env, token) {
+  const m = /^(\d{10,13})\.([0-9a-f]{32})$/.exec(token)
+  const secret = secretOf(env)
+  if (!m || !secret) return null
+  if ((await sign(secret, m[1])) !== m[2]) return null
+  return (Date.now() - Number(m[1])) / 1000
+}
+
+function mostlyLinks(name, message) {
+  const links = message.match(/(https?:\/\/|www\.)\S+|\[url|<a\s/gi) || []
+  if (/(https?:\/\/|www\.)/i.test(name)) return true
+  if (links.length >= 3) return true
+  if (links.length === 0) return false
+  const words = message.replace(/(https?:\/\/|www\.)\S+/gi, " ").split(/\s+/).filter(Boolean).length
+  return words < 8 * links.length
+}
+
+export async function onRequestGet({ env }) {
+  const secret = secretOf(env)
+  const now = String(Date.now())
+  const token = secret ? `${now}.${await sign(secret, now)}` : ""
+  return new Response(JSON.stringify({ token }), {
+    headers: { "content-type": "application/json", "cache-control": "no-store" },
+  })
+}
+
 export async function onRequestPost({ request, env }) {
   let form
   try {
@@ -45,7 +93,20 @@ export async function onRequestPost({ request, env }) {
   })
 
   // Hidden field real visitors never fill in. Bots do; drop those quietly.
-  if (field("company")) return done
+  if (field("company")) {
+    console.log("contact: dropped, hidden field filled")
+    return done
+  }
+
+  const age = await tokenAge(env, field("token"))
+  if (age === null || age > MAX_SECONDS) {
+    console.log("contact: refused, no valid page token")
+    return page(400, "Please try that again", "The form expired or could not be checked. Go back to the contact page, reload it and send your message again. JavaScript needs to be on.")
+  }
+  if (age < MIN_SECONDS) {
+    console.log("contact: dropped, sent", age, "seconds after page load")
+    return done
+  }
 
   const name = field("name")
   const email = field("email")
@@ -55,6 +116,11 @@ export async function onRequestPost({ request, env }) {
   }
   if (name.length > MAX.name || email.length > MAX.email || message.length > MAX.message) {
     return page(400, "That message is too long", "Please shorten it and try again.")
+  }
+
+  if (mostlyLinks(name, message)) {
+    console.log("contact: dropped, mostly links")
+    return done
   }
 
   // Trim: a pasted secret often carries a trailing newline, which makes an invalid header.
