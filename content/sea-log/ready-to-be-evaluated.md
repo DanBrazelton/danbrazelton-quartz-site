@@ -32,7 +32,7 @@ Still no word on when I can test for my license.  Still says  "READY TO BE EVA
 
 In the meantime, my traveling continues.   I have had a great week in San Francisco.  What a difference from LA.  JB visited while I house sat JH's house in Oakland.  Got some biking in, some hiking in and some great eats.  Chez Penisse, Farina and all the regular great hole in the walls.  God I love this town.  The market for mariners doesn't seem very hot.  Met with a local captain and got the idea that I am better off working up North as I am doing, and visit SF.
 
-Got down to the White Holly for a brief visit.  They are doing some cool work with sharks.  I may have to skip [LoveFest](http://www.sflovefest.org/) and crew for Captain Vince.  Giving up VIP tix to do so…. but man…. sharks.
+Got down to the White Holly for a brief visit.  They are doing some cool work with sharks.  I may have to skip [LoveFest](https://web.archive.org/web/20081217192052/http://www.sflovefest.org/) and crew for Captain Vince.  Giving up VIP tix to do so…. but man…. sharks.
 
 And then we get to the DOH.  I confused my flights and thought I was sposed to fly out at 0900.  No.  0600.  Damn.  Learned an important lesson.  On the phone - US Airways wanted $1200 to fix things.  In person at the airport, I was able to get tickets out tomorrow.  No charge.  The gist is that the people on the phone are data entry, and have no discretion.  They can only do what the machines tell them.  Which by the speed they work at are probably TRS-80's strung together with barb wire.  No complaint to the people.  They can only do what they are set up for.  But the guys at the counter at the airport can make it go.  But, the policy is that you have to do it within 2 hours.  They were kind because it was obvious I tried, and the person on the phone put in a note on my reservation that said so.  So, next time I miss a flight, it's straight to the ticket counter with me.   Off to North Carolina tomorrow morning!
 
@@ -48,7 +48,7 @@ Yesterday I arrived in North Carolina. It is so great to visit with C. and S. It
 
 The mysterious and honorable office of the Coast Guard Maritime Licensing Wizards have changed my status from TO BE EVALUATED to BEING EVALUATED.   What does this mean?  I dunno.  Except it's progress.  Still no idea on the timing, but at least it may be that someone is actually looking at my application.
 
-In other news, I have been invited to give a talk to [The Abundance League](http://abundanceleague.org/ "The Abundance League") in Denver on Tuesday.  I shall wax philisophical about my experience with non-confrontational conflict mediation, how it isn't all about me and the power of [Leporidae](http://en.wikipedia.org/wiki/Leporidae) in tight situations.
+In other news, I have been invited to give a talk to [The Abundance League](https://web.archive.org/web/20081230172559/http://abundanceleague.org/ "The Abundance League") in Denver on Tuesday.  I shall wax philisophical about my experience with non-confrontational conflict mediation, how it isn't all about me and the power of [Leporidae](https://en.wikipedia.org/wiki/Leporidae) in tight situations.
 
 ## Application Delayed
 

@@ -95,7 +95,7 @@ Then staged all the boxes on the cap rail
 
 So we schlepped thru the galley of the second boat,
 
-And then on to our boat… the [Suiattle. ](http://dunlaptowing.com/suiattle.htm "Suiattle")
+And then on to our boat… the [Suiattle. ](https://web.archive.org/web/20080819193311/http://dunlaptowing.com/suiattle.htm "Suiattle")
 
 So, this takes a bunch of guys an hour or so.
 

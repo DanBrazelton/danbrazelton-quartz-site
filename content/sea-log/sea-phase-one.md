@@ -14,13 +14,13 @@ tags:
 
 I would need to get 60 days of seatime on vessels greater that 200 tons going "beyond the boundry" - meaning that we would need to be ocean going, not inland. The 200 ton requirement is virtually impossible to achieve, so the Coast Guard allowed that vessels below 200 tons could be accepted on a case by case basis.
 
-PMI set me up with [Dunlap Towing](http://dunlaptowing.com/ "Dunlap Towing"). When I interviewed with their training director and the port captain it was pretty clear that we were all making this up as we went along. What was my role to be, did I stand watches? How was this supposed to work? None of us knew. But I am pretty happy setting a trail. I was pretty confident that whatever happened, I would make the best out of the experience.
+PMI set me up with [Dunlap Towing](https://web.archive.org/web/20081227094321/http://dunlaptowing.com/ "Dunlap Towing"). When I interviewed with their training director and the port captain it was pretty clear that we were all making this up as we went along. What was my role to be, did I stand watches? How was this supposed to work? None of us knew. But I am pretty happy setting a trail. I was pretty confident that whatever happened, I would make the best out of the experience.
 
-I left right away on the [PHYLLIS DUNLAP](http://dunlaptowing.com/phyllis_dunlap.htm "Phyllis Dunlap") to Hawaii with a container barge.
+I left right away on the [PHYLLIS DUNLAP](https://web.archive.org/web/20080819193700/http://dunlaptowing.com/phyllis_dunlap.htm "Phyllis Dunlap") to Hawaii with a container barge.
 
-After I got back, I spent a week on land, then I got on the [TAURUS](http://dunlaptowing.com/taurus.htm "The TAURAS") to San Francisco with a dredge barge.
+After I got back, I spent a week on land, then I got on the [TAURUS](https://web.archive.org/web/20080819193524/http://dunlaptowing.com/taurus.htm "The TAURAS") to San Francisco with a dredge barge.
 
-A couple of weeks on land and then, right when I was thinking I wasn't going to get my 60 days, I got on the [SNOHOMISH](http://dunlaptowing.com/snohomish.htm "SNOHOMISH") to Alaska. We were gone 34 days, bringing my professional seatime to 69 days.
+A couple of weeks on land and then, right when I was thinking I wasn't going to get my 60 days, I got on the [SNOHOMISH](https://web.archive.org/web/20080819193233/http://dunlaptowing.com/snohomish.htm "SNOHOMISH") to Alaska. We were gone 34 days, bringing my professional seatime to 69 days.
 
 ## Madness…..
 

@@ -59,11 +59,11 @@ learn in the water survival techniques
 Basic First Aid and CPR
 
 Basic Fire Fighting:  Put out fires in a fire simulation facility and learn fundamental fire fighting skills
-Well, I actually did my BST in October at [Clatsop Community College](http://www.clatsopcc.edu/merts/index.html "Clatsop Community College"), because PMI wasn't sure that the Mates Program was going to happen. I had decided, that I was going to have to do the hawspipe route, and needed to get myself BST done so I could be employable.
+Well, I actually did my BST in October at Clatsop Community College, because PMI wasn't sure that the Mates Program was going to happen. I had decided, that I was going to have to do the hawspipe route, and needed to get myself BST done so I could be employable.
 
 This was a great course. We learned a great deal about survival at sea, first aid, and cpr. We got into gumby suits and jumped into a pool and got in and out of a survival raft.
 
-It was an extremely informative course, and I believe significantly increases my chances of survival [if it all goes to shit at sea.](http://www.maib.dft.gov.uk/home/index.cfm "UK Maritime Incidents")
+It was an extremely informative course, and I believe significantly increases my chances of survival if it all goes to shit at sea.
 
 Plus, we got to fight fires in a simulated building/ship. All in all very much worth the price of admission.
 

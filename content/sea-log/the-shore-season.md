@@ -48,7 +48,7 @@ Not all that thrilled with this feature - but I am loving Aperture in general. H
 
 <p class="mag-cap mag-muted sea-date">November 10, 2007</p>
 
-Yesterday I went to the [Center On Creative Arts 15 Annual 24 Hour Painting Marathon](http://www.cocaseattle.org/marathon2007.html) where my friend [Amy Harris](http://www.playfulnwart.com/) was a participating artist. The idea is that a bunch of artists are invited to work for 24 hours straight, at the end of which the paintings are auctioned off. It's a cool event and a lot of fun.
+Yesterday I went to the [Center On Creative Arts 15 Annual 24 Hour Painting Marathon](https://web.archive.org/web/20081121003528/http://www.cocaseattle.org/marathon2007.html) where my friend [Amy Harris](https://web.archive.org/web/20080725101751/http://www.playfulnwart.com/) was a participating artist. The idea is that a bunch of artists are invited to work for 24 hours straight, at the end of which the paintings are auctioned off. It's a cool event and a lot of fun.
 
 To get the full feel, I visited a couple of times during the event (although I missed the middle of night skinny dipping).
 
@@ -62,7 +62,7 @@ It was a great collection of some amazing Seattle Talent.
 
  "coca24hour4.jpg")
 
-I found a lot of work that I wanted to bid on. Even the artists walking around where lusting after each others work. Here [Patricia Hagen](http://www.plhagen-art.com/) works on another of her fantastic worlds inspired by diatoms.
+I found a lot of work that I wanted to bid on. Even the artists walking around where lusting after each others work. Here [Patricia Hagen](https://web.archive.org/web/20090305121432/http://www.plhagen-art.com/) works on another of her fantastic worlds inspired by diatoms.
 
  "coca24hour9.jpg")
 
@@ -104,13 +104,13 @@ I am a senior designer, I don't have time to play games.   I have my assistant
 
 <p class="mag-cap mag-muted sea-date">December 11, 2007</p>
 
-**[ARPA](http://en.wikipedia.org/wiki/Automatic_Radar_Plotting_Aid)** - Automatic Radar Plotting Aid
+**[ARPA](https://en.wikipedia.org/wiki/Automatic_Radar_Plotting_Aid)** - Automatic Radar Plotting Aid
 
-[**Eating crow**](http://en.wikipedia.org/wiki/Eating_crow) (archaically, **eating boiled crow**) is an English idiom meaning humiliation by admitting wrongness or having been proven wrong after taking a strong position.
+[**Eating crow**](https://en.wikipedia.org/wiki/Eating_crow) (archaically, **eating boiled crow**) is an English idiom meaning humiliation by admitting wrongness or having been proven wrong after taking a strong position.
 
 So, those of you who have been reading this log for a while, may remember me poo-pooing the ARPA class - before I had taken it. Part of this came from what I felt was a fairly underwhelming electronic navigation course. For some sailors, the computer technology is pretty arcane, and I understand the need to bring them up to speed, but I felt we could have spent 2 days on it, and we really didn't fill 5 days. Plus, the state of electronic navigation is in major flux right now, so much of the information was tentative or irrelevant. All in all, it was an ok course, but should have been an elective - it's not required by the Coasties.
 
-However, I am prepared to eat crow on ARPA. It was a great course. In fact, one of the best courses I have had at [PMI](http://www.workboatacademy.com/ "Workboat Academy"). Ok, the first day was annoying - because it was a one day radar renewal course - which I had just taken in the spring — but it was a good refresher. The next four days where intense. Each day I learned a little tidbit of information that helped understand some of the nuances of ARPA and cleared some misunderstandings.
+However, I am prepared to eat crow on ARPA. It was a great course. In fact, one of the best courses I have had at [PMI](https://web.archive.org/web/20081225082213/http://www.workboatacademy.com/ "Workboat Academy"). Ok, the first day was annoying - because it was a one day radar renewal course - which I had just taken in the spring — but it was a good refresher. The next four days where intense. Each day I learned a little tidbit of information that helped understand some of the nuances of ARPA and cleared some misunderstandings.
 
 I knew about steady state tracking, and that the inputs had to be good to get good data but I learned some other important nuances: trial functions, how CPA/TCPA alarms really work, and how to get false Ground Stabilization (which I believe is really common).
 
@@ -128,7 +128,7 @@ I got lucky and partnered with an apprentice pilot - so I learned as much from h
 
 I hope your amateur night went well. Remember - it's not a good party unless something broken or pregnant.
 
-For you drinking pros - here's good news. Researchers at UC San Diego have made progress in [stopping and possibly reversing cirrhosis of the liver](http://www.eurekalert.org/pub_releases/2007-12/uoc--rst121707.php). I'll [drink](http://imbibemagazine.blogspot.com/ "Imbibe") to that!
+For you drinking pros - here's good news. Researchers at UC San Diego have made progress in [stopping and possibly reversing cirrhosis of the liver](https://web.archive.org/web/20081201225024/http://www.eurekalert.org/pub_releases/2007-12/uoc--rst121707.php). I'll [drink](https://web.archive.org/web/20080527060323/http://imbibemagazine.blogspot.com/ "Imbibe") to that!
 
 ## Upgrading….
 
@@ -178,9 +178,9 @@ It's a great subject, and I would like to take the advanced course.
 
 I have flashing light on Saturday — and I am not ready.
 
-[AddictedtoLearning.com](http://www.addictivelearning.com/learn/ccc8b787-8e1a-907d-2456-7d75da8b32c5 "Addicted to Learning") has a great learning tool for it though — so hopefully I'll get it down by then.
+[AddictedtoLearning.com](https://web.archive.org/web/20081121031552/http://www.addictivelearning.com/learn/ccc8b787-8e1a-907d-2456-7d75da8b32c5 "Addicted to Learning") has a great learning tool for it though — so hopefully I'll get it down by then.
 
-I modified the test to have it ask the [code first](http://www.addictivelearning.com/learn/53efd09d-e7f3-249f-6287-e099265d1346). You will need Flash — if you don't see the buttons, then get the latest version of [Flash Player](http://www.adobe.com/shockwave/download/download.cgi?P1_Prod_Version=ShockwaveFlash).
+I modified the test to have it ask the [code first](https://web.archive.org/web/20081121030812/http://www.addictivelearning.com/learn/53efd09d-e7f3-249f-6287-e099265d1346). You will need Flash — if you don't see the buttons, then get the latest version of Flash Player.
 
 Here's an interesting learning chart:
 

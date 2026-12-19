@@ -20,7 +20,7 @@ This class had some review of BST but with some new info. And lots of rowing. I 
 
 "This 15-day course covers every aspect of traditional navigation. Subjects include: charts and chart work, compass correction, plotting and position lines, tides and currents, logbooks and voyage planning. It also covers the theory of the earth's magnetism and the application of variation and deviation to courses and bearings and general gyro and autopilot operating procedures."
 
-Ok….This class was intense.  I would say this could have easily been a 5 week course.  I was lucky in that I had already taken the [US Sailing Coastal Navigation](http://www.ussailing.org/commercial/navigationcoastal.htm) course.  So, I had a leg up.  Even still, I had to study everyday to feel comfortable with all that was crammed into 3 weeks.
+Ok….This class was intense.  I would say this could have easily been a 5 week course.  I was lucky in that I had already taken the US Sailing Coastal Navigation course.  So, I had a leg up.  Even still, I had to study everyday to feel comfortable with all that was crammed into 3 weeks.
 
 ## Starting classes again…lifeboat
 
@@ -72,8 +72,8 @@ Katy is now playing rock paper scissor for a buck with a bum.
 
 <p class="mag-cap mag-muted sea-date">October 20, 2006</p>
 
-[Drinking from a firehose…](http://stillshelearns.blogspot.com/2006/07/etymology-part-iii-drinking-from.html)
+[Drinking from a firehose…](https://web.archive.org/web/20231123080904/http://stillshelearns.blogspot.com/2006/07/etymology-part-iii-drinking-from.html)
 
-Another week - another certificate. I have to take a moment to say that [Freemont Maritime Services](http://www.sea-safety.com/) did a great job - enthusiastic, knowledgeable instructors, good facilities and a well prepared curriculum.
+Another week - another certificate. I have to take a moment to say that [Freemont Maritime Services](https://web.archive.org/web/20081001021338/http://www.sea-safety.com/) did a great job - enthusiastic, knowledgeable instructors, good facilities and a well prepared curriculum.
 
 Last day of fire training - and we got to run our own drills. It was cool. Our scenerio was of course over complicated and got chaotic in implimentation. Not as complicated and chaotic as say….burning a giant pyre for an audience of 40k while 2000 stilt walking fire dancers play inside the burn perimeter…luckily I have never had to deal with anything like that. For our drillI stood back and took photos. When I was fighting fire for Team Charlies drill, I handed the camera off. You can see it all here.

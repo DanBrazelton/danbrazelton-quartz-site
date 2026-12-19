@@ -10,10 +10,10 @@ tags:
 
 <p class="mag-cap mag-muted sea-date">November 16, 2006</p>
 
-DIVE is a film that I made with Renata Foucre for the [SlowMo Film Festival](http://www.slomovideo.com/) in 2006. It was made using the JFDI methodology in relatively few hours.
+DIVE is a film that I made with Renata Foucre for the [SlowMo Film Festival](https://web.archive.org/web/20081216052542/http://www.slomovideo.com/) in 2006. It was made using the JFDI methodology in relatively few hours.
 
 1 minute
-©[creative commons](http://creativecommons.org/) 2005
+©[creative commons](https://creativecommons.org/) 2005
 
 *The video that went with this post is lost.*
 
@@ -222,17 +222,17 @@ Counter Space
 
 <p class="mag-cap mag-muted sea-date">November 21, 2006</p>
 
-For last nights dinner, A. and I put together a harvest bouquet. We included wheat and millet grain, because they were in her flower shop. She used to live in Niger with the [Tuareg](http://en.wikipedia.org/wiki/Tuareg) (not a car, but a ancient culture of people). Millet is so central to the Tuaregs, it's on the [Niger coat of arms](http://en.wikipedia.org/wiki/Coat_of_arms_of_Niger). She said said "I used to feel bad that I couldn't tell the people in my village that their stable food was what we fed birds. But I've heard now we aren't supposed to feed birds millet to birds because it's too fattening…. and now we use the food that is the cornerstone of their civilization for…. decoration."
+For last nights dinner, A. and I put together a harvest bouquet. We included wheat and millet grain, because they were in her flower shop. She used to live in Niger with the [Tuareg](https://en.wikipedia.org/wiki/Tuareg) (not a car, but a ancient culture of people). Millet is so central to the Tuaregs, it's on the [Niger coat of arms](https://en.wikipedia.org/wiki/Coat_of_arms_of_Niger). She said said "I used to feel bad that I couldn't tell the people in my village that their stable food was what we fed birds. But I've heard now we aren't supposed to feed birds millet to birds because it's too fattening…. and now we use the food that is the cornerstone of their civilization for…. decoration."
 
 In other news….
 
-Scientist have worked out a way to genetically manipulate [cottonseed](http://www.newscientist.com/article/dn10612-edible-cotton-breakthrough-may-help-feed-the-world.html) so that it's not toxic to humans. Keerti Rathore of Texas A & M University stated goal is for the seed to be "used to fight food shortages".
+Scientist have worked out a way to genetically manipulate [cottonseed](https://web.archive.org/web/20080725143829/http://www.newscientist.com/article/dn10612-edible-cotton-breakthrough-may-help-feed-the-world.html) so that it's not toxic to humans. Keerti Rathore of Texas A & M University stated goal is for the seed to be "used to fight food shortages".
 
 Danny Llewellyn, a plant biologist at CSIRO in Australia who has also been trying to remove gossypol from cottonseed, says the research will "allow cottonseed to be used more widely as an animal feed…and extend its uses as a substitute for other high-value oils, like canola (rapeseed) oil."
 
 Now…. I hope we are all on the same page and recognize this as unadulterated bullshit. Both of these twits, and the money behind them, are seeking high profits from the seeds, that are efficient money makers, even though they are high impact crops requiring heavy use of pesticides and water. They are thinking that we can get textiles and food from the same crop, not - hey there are starving children in India.
 
-I guess I would be more understanding if they weren't so fucking smug about "[solving world hunger](http://www.globalissues.org/TradeRelated/Poverty/Hunger.asp)" which is well understood to be caused by poverty and social unrest — not production. More food production will not solve this complex economic/social problem.
+I guess I would be more understanding if they weren't so fucking smug about "[solving world hunger](https://web.archive.org/web/20080608110634/http://www.globalissues.org/TradeRelated/Poverty/Hunger.asp)" which is well understood to be caused by poverty and social unrest — not production. More food production will not solve this complex economic/social problem.
 
 This is about profit. Hey… I am not against profit. But profit disguised as philanthropy is….well disgusting. Also, I am disturbed by the arrogance pervasive in this race to fix cottonseed. Using science to improve on our most fundamental human activity…the production of food…is admirable…but new ideas need to be done with respect of how things got done in the last 5 thousand years, before inventing problems to fit solutions.
 
