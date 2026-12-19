@@ -118,10 +118,9 @@ export function essays(allFiles) {
   var list = (allFiles || [])
     .filter((f) => isEssay(slugOf(f)) && !(f.frontmatter && (f.frontmatter.draft === true || f.frontmatter.publish === false)))
     .sort((a, b) => dateOf(b) - dateOf(a));
-  // The Sea Log index rides along as an entry, second after the newest essay,
-  // so it leads "In this issue" on the home page without taking the cover story.
+  // The Sea Log index rides along as an entry, always last.
   var log = (allFiles || []).find((f) => slugOf(f) === "sea-log/index" && !(f.frontmatter && f.frontmatter.publish === false));
-  if (log) list.splice(Math.min(1, list.length), 0, log);
+  if (log) list.push(log);
   return list;
 }
 
