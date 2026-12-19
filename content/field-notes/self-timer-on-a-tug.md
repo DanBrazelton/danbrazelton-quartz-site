@@ -10,7 +10,7 @@ cover_caption: "Aboard the Mike O'Leary, March 19, 2008."
 created: 2026-12-19
 ---
 
-<p class="mag-cap" style="border:1px dashed currentColor;padding:10px 14px">DRAFT, not published. Dashed-underlined text is Claude's, not from Dan's writing. Quotes are from the 2008 Sea Log as written. Captions give the date in each photo's file.</p>
+<div class="mag-cap" style="border:1px dashed currentColor;padding:10px 14px;margin-bottom:24px">DRAFT, not published. Dashed-underlined text is Claude's, not from Dan's writing. Quotes are from the 2008 Sea Log as written. Captions give the date in each photo's file.</div>
 
 <span style="text-decoration:underline dashed;text-underline-offset:4px">In March 2008 I crewed on the tug Mike O'Leary, towing a Northland container barge from Seattle to Dutch Harbor and back. I had my Nikon along. The frames I'm in, I shot on the self-timer. The rest are the boat, the crew, and the ice.</span>
 
@@ -26,7 +26,7 @@ created: 2026-12-19
 
 <figure class="mag-figure sea-fig"><img src="/static/photos/self-timer/dsc1306.jpg" alt="A snow-covered mountain under dark cloud, an iced rail in the foreground" loading="lazy" decoding="async"><figcaption>Iced rail, March 18, 2008.</figcaption></figure>
 
-<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px;align-items:start;margin:28px 0 32px"><figure class="mag-figure sea-fig" style="margin:0"><img src="/static/photos/self-timer/dsc1314.jpg" alt="A deckhand in a brown hood and orange bibs with a red mallet on the iced side deck at dusk" loading="lazy" decoding="async"><figcaption>Side deck, March 19, 2008.</figcaption></figure><figure class="mag-figure sea-fig" style="margin:0"><img src="/static/photos/sea-log/oleary-portrait.jpg" alt="Dan in orange bibs leaning on the tow wire on the iced stern, a Northland container barge behind him" loading="lazy" decoding="async"><figcaption>On the stern, March 19, 2008.</figcaption></figure></div>
+<figure class="mag-figure sea-fig"><img src="/static/photos/self-timer/dsc1314.jpg" alt="A deckhand in a brown hood and orange bibs with a red mallet on the iced side deck at dusk" loading="lazy" decoding="async"><figcaption>Side deck, March 19, 2008.</figcaption></figure>
 
 <figure class="mag-figure sea-fig"><img src="/static/photos/self-timer/dsc1359.jpg" alt="Dan in a green shirt in the wheelhouse chair, windows behind him crusted with ice" loading="lazy" decoding="async"><figcaption>The wheelhouse, March 20, 2008.</figcaption></figure>
 
